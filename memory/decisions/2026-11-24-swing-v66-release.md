@@ -337,3 +337,11 @@ term as a source of "some extra return" (not market-beating). An income study wa
   - **Pre-registration amendment 3 is fixed at 10.8 bp** and can only go up.
   - **Switch row 6** stays open: K-6 is pending the 2022 list. Real money: do not deploy.
   - **Doc follow-up:** V1-e and V1-f go into the README and checklist with the next Owner package (翻譯官, then the Ai 管理層 L-009 check). They bind only before real money.
+- **2026-12-03: AVGO G-2 price check and CRO addendum** (`reports/risk/2026-12-03-avgo-price-check.md`, addendum by John, CRO). Asked by the Owner: "Check AVGO price at current to check need to change the action or not."
+  - **Price** (Webull read-only, pulled 3 Dec 10:56 UTC): 2 Dec close US$340.36; earnings 2026-12-09 (unchanged).
+  - **老詹's stop is filed** (`reports/technical/2026-12-03-avgo-close-stop.md`): a daily close below US$300.00 → sell all AVGO at the next US open; never lowered. **The CRO rules it VALID for G-2.** It applies to whatever AVGO is kept.
+  - **The cap tightens to the tail formula** (CRO 17 Nov §5.2 item 4, left out of his 25 and 26 Nov restatements; "the omission is mine"): tail exit 300 × 0.85 = US$255; cap = 1% ÷ (1 − 255 ÷ close) = 3.99% at 340.36. **LNW needed = shares × (3 Dec close − 255) × 100.** At the 2 Dec close: 2 shares ≥ US$17,072; 1 share ≥ US$8,536. This supersedes the 6.6% figures (US$10,314 / 5,157; front page US$9,200 / 4,600).
+  - **Binding mark:** the 3 Dec close (16:00 ET = 05:00 HKT 4 Dec). The cap is re-tested at every close up to the print; if over, reduce in the next session (last: 9 Dec, before the print).
+  - **Options unchanged:** keep 2 / sell 1 / sell both. If LNW is not disclosed by the 3 Dec close, the CRO recommends exiting before the 9 Dec print. No adds. The Owner places every order.
+  - **Still missing:** the Owner's LNW figure; the thesis in the Owner's words; **the Owner's written commitment to the US$300.00 stop, to be recorded here verbatim** (`stop_required` passes only then).
+  - **Front page** (`strategy/v6.6/先睇我.pdf`) corrected with the replacement figures, per L-009.

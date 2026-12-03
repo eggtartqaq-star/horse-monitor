@@ -43,3 +43,15 @@ Derived estimates at the 2 Dec close. **The binding check uses the 3 Dec close**
 **老詹's AVGO close-basis stop has never been filed** (`reports/risk/2026-11-25-v66-4-verification.md:302`, "AVGO has no stop — FAIL until 老詹's stop is filed"). The Owner cannot commit to a stop the firm has not issued. 老詹 is dispatched today, and the CRO reads it.
 
 *Research and decision support, not financial advice. No agent of this firm places orders.*
+
+---
+
+## Addendum 2026-12-03 (AVGO) — John, CRO
+
+1. **Stop: VALID for G-2.** 老詹's US$300.00 close-basis stop (`reports/technical/2026-12-03-avgo-close-stop.md`, commit `b0b9f2f`) is the stop "on file before 9 Dec": it is 老詹's own, dated, and states the level, the close basis, the action, and the never-lowered rule. Two conditions: it applies to **whatever AVGO is kept** (1 or 2 shares), and the Owner's commitment to it goes verbatim into the decision record, which is still missing. `stop_required` passes once he commits. The "Gap on the firm's side" above is closed.
+2. **Mark: yes, the 3 Dec close** (16:00 ET = 05:00 HKT 4 Dec) is the binding mark. The cap is then re-tested at every close up to the print. If a close puts AVGO over the cap, reduce in the next session. The last such session is 9 Dec, before the print.
+3. **Yes, and the cap gets tighter. 6.6% was the no-stop interim.** My 17 Nov ruling (§5.2 item 4) says that once 老詹 sets a stop, "the cap is recomputed with the tail formula". My 25 and 26 Nov restatements of G-2 left that clause out. The omission is mine.
+   - **The stop sits inside the planning gap.** At −11.86% from 340.36, a 15% gap (to 289.31) or the June −14.66% gap goes straight through it. Tail exit = 300 × 0.85 = **US$255.00**, so cap = 1% ÷ (1 − 255 ÷ close) = **3.99% of LNW** at 340.36.
+   - **LNW needed = shares × (3 Dec close − 255) × 100.** At the 2 Dec close: **2 shares ≥ US$17,072 (≈ HK$133,200)**; **1 share ≥ US$8,536 (≈ HK$66,600)**. Each US$1 on the close adds US$200 for 2 shares or US$100 for 1. This supersedes the US$10,314 / 5,157 above and the front page's US$9,200 / 4,600.
+   - **The options are otherwise unchanged.** Keep 2 only if LNW clears the 2-share line. Sell 1 if it clears only the 1-share line. Sell both if it clears neither, or if LNW is not disclosed by the 3 Dec close; my recommendation to exit before the 9 Dec print stands. No adds. Reducing risk is allowed at any time. The Owner places every order.
+   - **For 排版師 and Ai 管理層 (L-009):** the front page's 6.6% figures must be replaced by these, not summarised. *Limit of the AI: this is arithmetic on a planning gap, not a forecast of the print.*
