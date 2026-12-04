@@ -90,7 +90,9 @@ Derived estimates at the 2 Dec close. **The binding check uses the 3 Dec close**
 
 ## Addendum 2026-12-04 (AVGO late LNW) — John, CRO
 
-1. **A late LNW figure revives keep-1 / keep-2, but only if it arrives before the 9 Dec US open (22:30 HKT), together with the Owner's thesis in the Owner's own words and the Owner's verbatim commitment to the US$300.00 close-basis stop.** If any is missing, sell both before the print.
+1. **A late LNW figure revives keep-1 / keep-2, but only if it arrives before the 9 Dec US open (22:30 HKT), together with the Owner's thesis in [the Owner's] own words and [the Owner's] verbatim commitment to the US$300.00 close-basis stop.** If any is missing, sell both before the print.
 2. **Test:** use the last close before the figure arrives. The 3 Dec lines are the floor: 2 shares need LNW ≥ US$17,816, 1 share ≥ US$8,908. If that close is above 344.08, use shares × (close − 255) × 100 instead. A lower price gives no relief for lateness. Then the cap is re-tested at every close up to the print (item 2). No adds.
 3. **The CEO's line** is incomplete. This ruling replaces it on Owner documents.
 4. Until all three arrive, my recommendation to exit stands. The Owner places every order.
+
+*[the Owner's]: the CEO's edit of a pronoun in John's text; the meaning is unchanged.*
