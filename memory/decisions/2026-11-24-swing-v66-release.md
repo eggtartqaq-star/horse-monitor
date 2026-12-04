@@ -345,3 +345,8 @@ term as a source of "some extra return" (not market-beating). An income study wa
   - **Options unchanged:** keep 2 / sell 1 / sell both. If LNW is not disclosed by the 3 Dec close, the CRO recommends exiting before the 9 Dec print. No adds. The Owner places every order.
   - **Still missing:** the Owner's LNW figure; the thesis in the Owner's words; **the Owner's written commitment to the US$300.00 stop, to be recorded here verbatim** (`stop_required` passes only then).
   - **Front page** (`strategy/v6.6/先睇我.pdf`) corrected with the replacement figures, per L-009.
+- **2026-12-04: AVGO G-2 deadline passed with no LNW figure** (`reports/risk/2026-12-03-avgo-price-check.md`, section "4 Dec: the binding mark").
+  - **Binding mark:** 3 Dec close US$344.08 (Webull read-only). Cap 3.86% of LNW. Keep 2 shares: LNW ≥ US$17,816. Keep 1 share: LNW ≥ US$8,908.
+  - **Standing CRO recommendation** (addendum item 3): sell both before the 9 Dec print, because LNW was not disclosed by the 3 Dec close.
+  - **If the Owner sends LNW later,** the cap is re-tested at every close up to the print; the last session to reduce is 9 Dec.
+  - **Still missing:** the Owner's LNW, thesis, and verbatim commitment to the US$300.00 stop. The Owner places every order.

@@ -55,3 +55,33 @@ Derived estimates at the 2 Dec close. **The binding check uses the 3 Dec close**
    - **LNW needed = shares × (3 Dec close − 255) × 100.** At the 2 Dec close: **2 shares ≥ US$17,072 (≈ HK$133,200)**; **1 share ≥ US$8,536 (≈ HK$66,600)**. Each US$1 on the close adds US$200 for 2 shares or US$100 for 1. This supersedes the US$10,314 / 5,157 above and the front page's US$9,200 / 4,600.
    - **The options are otherwise unchanged.** Keep 2 only if LNW clears the 2-share line. Sell 1 if it clears only the 1-share line. Sell both if it clears neither, or if LNW is not disclosed by the 3 Dec close; my recommendation to exit before the 9 Dec print stands. No adds. Reducing risk is allowed at any time. The Owner places every order.
    - **For 排版師 and Ai 管理層 (L-009):** the front page's 6.6% figures must be replaced by these, not summarised. *Limit of the AI: this is arithmetic on a planning gap, not a forecast of the print.*
+
+---
+
+## 4 Dec: the binding mark (CEO, for the record)
+
+**Asked by:** the Owner, 4 Dec: "Check current targets".
+**Source:** Webull MCP, read-only, pulled 2026-12-04 10:19 UTC:
+- `get_stock_bars_single`, daily;
+- `get_stock_snapshot` with extended hours;
+- `get_analyst_target_price`.
+
+| Item | Value |
+|---|---|
+| **Close, 3 Dec (binding mark, CRO addendum item 2)** | **US$344.08** (open 343.57, high 345.67, low 337.81) |
+| Pre-market, 4 Dec 05:19 ET | 330.36, −3.99% vs the 3 Dec close (bid 330.24 / ask 330.58). The cause was not checked; none is assumed. |
+| Distance to the US$300.00 stop | +10.1% from pre-market. Only a close below it triggers the stop. |
+
+**G-2 at the 3 Dec close** (CRO addendum item 3 formula; arithmetic, not an estimate):
+- **cap:** 1% ÷ (1 − 255 ÷ 344.08) = **3.86% of LNW**;
+- **2 shares:** LNW ≥ 2 × (344.08 − 255) × 100 = **US$17,816** (≈ HK$139,000 at 7.8);
+- **1 share:** LNW ≥ **US$8,908** (≈ HK$69,500).
+
+**Position:** (344.08 − 353.16) × 2 = −US$18.16 at the 3 Dec close; −US$45.60 at pre-market (estimate).
+
+**The deadline has passed. No LNW figure reached the firm by the 3 Dec close** (05:00 HKT on 4 Dec). Under CRO addendum item 3, "sell both … if LNW is not disclosed by the 3 Dec close; my recommendation to exit before the 9 Dec print stands."
+- If the Owner sends the figure later, the cap is re-tested at the next close, then at every close up to the print.
+- The last session to reduce is 9 Dec, before the print.
+- The Owner places every order.
+
+**Analyst targets** (Webull consensus, effective 2026-12-02): mean US$521.05, median 520, low 398.47, high 660. These are third-party forecasts, not the firm's view. They play no part in G-2. *Limit of the AI: neither they nor the firm can predict the 9 Dec print.*
