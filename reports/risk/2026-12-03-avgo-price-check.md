@@ -70,7 +70,7 @@ Derived estimates at the 2 Dec close. **The binding check uses the 3 Dec close**
 |---|---|
 | **Close, 3 Dec (binding mark, CRO addendum item 2)** | **US$344.08** (open 343.57, high 345.67, low 337.81) |
 | Pre-market, 4 Dec 05:19 ET | 330.36, −3.99% vs the 3 Dec close (bid 330.24 / ask 330.58). The cause was not checked; none is assumed. |
-| Distance to the US$300.00 stop | +10.1% from pre-market. Only a close below it triggers the stop. |
+| Distance to the US$300.00 stop | The stop is 9.2% below the pre-market price (老詹's convention). Only a close below it triggers the stop. |
 
 **G-2 at the 3 Dec close** (CRO addendum item 3 formula; arithmetic, not an estimate):
 - **cap:** 1% ÷ (1 − 255 ÷ 344.08) = **3.86% of LNW**;
@@ -80,7 +80,7 @@ Derived estimates at the 2 Dec close. **The binding check uses the 3 Dec close**
 **Position:** (344.08 − 353.16) × 2 = −US$18.16 at the 3 Dec close; −US$45.60 at pre-market (estimate).
 
 **The deadline has passed. No LNW figure reached the firm by the 3 Dec close** (05:00 HKT on 4 Dec). Under CRO addendum item 3, "sell both … if LNW is not disclosed by the 3 Dec close; my recommendation to exit before the 9 Dec print stands."
-- If the Owner sends the figure later, the cap is re-tested at the next close, then at every close up to the print.
+- **Pending a CRO ruling:** what happens if the Owner sends the figure after the deadline. The addendum does not cover late disclosure. The CEO's reading, that the cap would then be re-tested at every close, is not a ruling. It stays off Owner documents until John rules.
 - The last session to reduce is 9 Dec, before the print.
 - The Owner places every order.
 
