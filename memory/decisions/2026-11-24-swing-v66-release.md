@@ -354,3 +354,11 @@ term as a source of "some extra return" (not market-beating). An income study wa
   - **A late figure revives keep-1 / keep-2 only if it arrives before the 9 Dec US open (22:30 HKT),** together with the thesis in the Owner's words and the Owner's verbatim commitment to the US$300.00 stop. If any is missing: sell both before the print.
   - **The test** uses the last close before the figure arrives. The 3 Dec lines (US$17,816 / US$8,908) are the floor. Then the cap is re-tested at every close. No adds.
   - **Until all three arrive,** the CRO's recommendation to exit stands. The Owner places every order.
+- **2026-12-04: AVGO SOLD by the Owner. G-2 is closed.** Verified through a Webull read-only order-history pull on 4 Dec.
+  - **Fill:** SELL 2 AVGO, limit US$330.22, DAY order, filled 2026-12-04 10:19:23 UTC (18:19 HKT, pre-market).
+  - **Realised:** (330.22 − 353.16) × 2 = **−US$45.88**, plus about US$0.04 in fees (estimate: the cash credited is US$660.40 against a gross of US$660.44).
+  - **For the record, not as a lesson:** the same session traded at 317.68 intraday (−7.7%). The firm does not credit or blame the timing; one exit is not evidence.
+  - **No longer needed:** the LNW / thesis / stop-commitment items for AVGO. The US$300.00 stop lapses with the position.
+  - **Account after the sale** (read-only): no positions; USD cash 660.40, of which 660.42 is unsettled; **settled USD −0.02** until the sale settles. G-3 (no new position while the margin account shows a debit) applies until settled USD ≥ 0.
+  - **Next:** the Owner asked to compare MRVL and AMD for a swing trade or a long-term holding. The pipeline is running; see that decision record when it is filed.
+  - A `/post-mortem` on AVGO is available on request.

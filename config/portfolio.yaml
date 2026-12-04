@@ -24,6 +24,9 @@ rebalance_cadence: quarterly
 #     cost_basis: 0.00        # per share
 #     opened: 2026-01-01
 #     decision_record: memory/decisions/YYYY-MM-DD-nvda-long.md
-holdings: []
+holdings: []            # 2026-12-04: AVGO (2 sh) sold by the Owner at 330.22; no open positions
+                        # (Webull read-only pull 2026-12-04; memory/decisions/2026-11-24-swing-v66-release.md)
 
-cash_balance: 0.00      # REPLACE WITH REAL DATA
+cash_balance: 660.40    # USD, WEBULL ONLY (read-only pull 2026-12-04; 660.42 unsettled, settled -0.02).
+                        # Other brokers unknown: the Owner's total liquid assets (LNW) has not been
+                        # disclosed, so every percentage limit is still a fraction of an unknown NAV.
