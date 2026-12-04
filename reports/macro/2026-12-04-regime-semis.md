@@ -22,8 +22,9 @@
 | CPI, October | +0.4% m/m, core +0.3%. No 12-month change was published (October 2025 data was not collected). September: 3.7% y/y | 2026 | [BLS](https://www.bls.gov/news.release/cpi.nr0.htm) |
 | PCE, October | 3.8% y/y; core 3.3% (Aug 3.0%) | rel. 25 Nov | [BEA](https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026) |
 | Q3 GDP, second estimate | +4.3% annualised (Q2 2.2%) | rel. 25 Nov | [BEA](https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026) |
-| ISM, November | Manufacturing 55.4 (prices 70.2); services 55.8 (employment 48.9) | 1 and 3 Dec | [ISM](https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html) |
+| ISM, November | Manufacturing 55.4 (prices 70.2); services 55.8 (employment 48.9) | 1 and 3 Dec | [ISM mfg](https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html), [ISM svcs](https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html) |
 | 10Y yield | About 5.00–5.03%, down 5–7bp after payrolls | 4 Dec | [CNBC](https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html) |
+| Odds for 9 Dec | +25bp 87.5%, +50bp 12.5% after payrolls (3 Dec: 91.5% / 8.5%) | 4 Dec | CNBC citing CME FedWatch (same link) |
 | AI demand | WSJ reports OpenAI's revenue running about 20% below its internal Q4 target; chip stocks sold off | 4 Dec | [CNBC](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html) |
 | Valuation | P/E: MRVL 97.5, AMD 98.6. From their 52-week highs: −53% and −31% (my computation) | 4 Dec, intraday | Webull read-only |
 
