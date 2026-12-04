@@ -80,8 +80,17 @@ Derived estimates at the 2 Dec close. **The binding check uses the 3 Dec close**
 **Position:** (344.08 − 353.16) × 2 = −US$18.16 at the 3 Dec close; −US$45.60 at pre-market (estimate).
 
 **The deadline has passed. No LNW figure reached the firm by the 3 Dec close** (05:00 HKT on 4 Dec). Under CRO addendum item 3, "sell both … if LNW is not disclosed by the 3 Dec close; my recommendation to exit before the 9 Dec print stands."
-- **Pending a CRO ruling:** what happens if the Owner sends the figure after the deadline. The addendum does not cover late disclosure. The CEO's reading, that the cap would then be re-tested at every close, is not a ruling. It stays off Owner documents until John rules.
+- **Late disclosure:** see the CRO's ruling below ("Addendum 2026-12-04 (AVGO late LNW)"). It replaces the CEO's earlier line.
 - The last session to reduce is 9 Dec, before the print.
 - The Owner places every order.
 
 **Analyst targets** (Webull consensus, effective 2026-12-02): mean US$521.05, median 520, low 398.47, high 660. These are third-party forecasts, not the firm's view. They play no part in G-2. *Limit of the AI: neither they nor the firm can predict the 9 Dec print.*
+
+---
+
+## Addendum 2026-12-04 (AVGO late LNW) — John, CRO
+
+1. **A late LNW figure revives keep-1 / keep-2, but only if it arrives before the 9 Dec US open (22:30 HKT), together with the Owner's thesis in the Owner's own words and the Owner's verbatim commitment to the US$300.00 close-basis stop.** If any is missing, sell both before the print.
+2. **Test:** use the last close before the figure arrives. The 3 Dec lines are the floor: 2 shares need LNW ≥ US$17,816, 1 share ≥ US$8,908. If that close is above 344.08, use shares × (close − 255) × 100 instead. A lower price gives no relief for lateness. Then the cap is re-tested at every close up to the print (item 2). No adds.
+3. **The CEO's line** is incomplete. This ruling replaces it on Owner documents.
+4. Until all three arrive, my recommendation to exit stands. The Owner places every order.

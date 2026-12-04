@@ -350,3 +350,7 @@ term as a source of "some extra return" (not market-beating). An income study wa
   - **Standing CRO recommendation** (addendum item 3): sell both before the 9 Dec print, because LNW was not disclosed by the 3 Dec close.
   - **If the Owner sends LNW later,** the cap is re-tested at every close up to the print; the last session to reduce is 9 Dec.
   - **Still missing:** the Owner's LNW, thesis, and verbatim commitment to the US$300.00 stop. The Owner places every order.
+- **2026-12-04: CRO ruling on late LNW** (`reports/risk/2026-12-03-avgo-price-check.md`, "Addendum 2026-12-04 (AVGO late LNW) — John, CRO"). It replaces the CEO's earlier line on late disclosure.
+  - **A late figure revives keep-1 / keep-2 only if it arrives before the 9 Dec US open (22:30 HKT),** together with the thesis in the Owner's words and the Owner's verbatim commitment to the US$300.00 stop. If any is missing: sell both before the print.
+  - **The test** uses the last close before the figure arrives. The 3 Dec lines (US$17,816 / US$8,908) are the floor. Then the cap is re-tested at every close. No adds.
+  - **Until all three arrive,** the CRO's recommendation to exit stands. The Owner places every order.
