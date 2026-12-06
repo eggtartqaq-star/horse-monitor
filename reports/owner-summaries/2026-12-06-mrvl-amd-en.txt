@@ -1,0 +1,88 @@
+# Layout (English): MRVL vs AMD committee result, one A4 page. 排版師, 2026-12-06.
+# Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
+# Order: 翻譯官 translates the text after each TAB (keep tags, tabs and every "|" banner divider) -> Ai 管理層 checks the CRO lines -> CEO renders.
+# Page order: block 1 = what to do now (top block, 6 printed rows); block 2 = why; block 3 = price levels; block 4 = the AMD swing, only if the Owner still wants it.
+#
+# NOTES FOR 翻譯官
+# - Terms: swing trade = 短線 (pick one word and use it in all four places). long-term = 長線. long-term holding = 長線持股.
+#   total liquid assets = 流動資產淨值. Gloss it once, in block 1 only, as on 先睇我: 「(所有戶口加埋)」. No English in brackets.
+#   edge = 優勢. veto = 否決. cash account = 現金戶口. margin = 孖展. stop = 止蝕. results = 業績公佈. trading day = 交易日.
+#   committee record = 委員會紀錄. Webull = 微牛. holding = 持股. "not now" = 暫時唔買. "not recommended" = 唔建議.
+# - "the next US open" = 下一個美股開市. Keep 「美股」: it must not read as Webull's overnight session (夜盤).
+# - Copy exactly, untranslated: MRVL, AMD, AVGO, CRO, AI, and every number and price.
+#   The full list: US$451.14, US$151.91, US$115, US$60, US$75, US$61, US$36, US$70, US$12,926, US$400.00, US$660, 30.
+# - Dates and times: 12月18日(星期五), 12月19日(星期六), 12月21日(星期一). Give Hong Kong time first, then New York (美東).
+#   Times in Chinese brackets are fine; they are not English in brackets.
+# - Aim for about 25 characters a line. These four lines will run longer; keep each on one printed line (about 34 full-width characters at most):
+#   block 2 row 4 (AMD swing trade), block 4 rows 1 (18 Dec), 4 (21 Dec) and 5 (stop).
+# - Never drop words from: the three "the CRO vetoes it" case lines; the AMBER $70 line;
+#   every row of block 4, including its banner's "not the firm's"; the C line and the pointer G line under it.
+#   Shorten other lines first.
+#
+# NOTES FOR Ai 管理層 (CRO mapping; sources: reports/risk/2026-12-04-mrvl-amd-cro-prereview.md §1 :13-18, §2 :24-29, §6 :76-94, §7 :96-106, addendum :125-138;
+#   reports/committee/2026-12-06-mrvl-amd-verdict.md; memory/decisions/2026-12-06-mrvl-amd-review.md)
+# - No CRO condition is quoted in full on this page. The AMD-swing conditions are not something the Owner must act on today, so per the template they are a POINTER:
+#   block 4 C line + G line -> the sheet "AMD swing: all the CRO's conditions". That sheet must carry §6 A-1 to A-10, addendum items 1-2 and the §2 dates, verbatim.
+# - Block 4 rows shown as "main points only", each faithful to its source and none weaker:
+#   A-2 / §2 :29: earliest buy 21 Dec open (row 4). The setup, dated note, limit orders only and the 1-ATR gap rule are left to the pointer.
+#   A-3: "cash account or margin disabled" (row 3). Settled cash >= order value and settled cash >= 0 on a read-only pull: pointer.
+#   A-4: discloses LNW and every holding first (row 2); min LNW US$12,926 for 1 share (§1 :17, verdict :61). Sizing formula and the addendum's cash, sector and ADV limits: pointer.
+#   A-5: close < 400.00 -> sell all at next US open; never lowered; Owner commitment recorded (rows 5-6). "Only 老詹 raises it": pointer.
+#   A-6: in full in plain words (rows 7-8): earlier of the 30th-session close or the close of the last session before the report day. "Date from AMD IR": firm step, left out.
+#   A-7: first bullet only (row 9). No averaging down, no adds, no options: pointer.
+#   A-1, A-8, A-9, A-10: pointer only. Open point (decision record :164): how A-1 is met under an Owner override is for the CRO to rule.
+#   Committee, not CRO: "ask only after the 18 Dec close, with LNW disclosed" (verdict :87). The C line says "main points", so the list is not labelled as CRO-only.
+# - Vetoes, block 2 rows 1-3: CRO §1 :15, :16, :18 ("valuation gate"). "Price far above value" = the valuation gate.
+# - Block 3 levels (CRO §7; verdict :82-86) leave out two alternatives: "or a documented re-rating" and AMD "<= $80 at 30%".
+#   Both only make a level easier to reach, so leaving them out makes the page stricter, not weaker.
+#
+# NUMBER SOURCES
+# - 4 Dec closes 451.14 and 151.91: verdict :7. Value: AMD central $115 (verdict :66; valuation vote :13). MRVL central $60 carried (CRO §7 :99; watchlist :47).
+# - Levels: AMD <= $115 committee, <= $75 entry (verdict :86); MRVL <= $61 committee, <= $36 entry "today" (verdict :82-83). July ~$70 retired (verdict :81).
+#   The July Owner PDF printed "Price near $70 (fair value)" (reports/owner-summaries/_generator.py :101), hence the AMBER line.
+# - US$12,926: CRO §1 :17, verdict :61. US$400.00: A-5. 30 trading days: A-6. ~US$660: verdict :101 (config: US$660.40).
+# - Times, derived: December is EST (UTC-5) and HKT is UTC+8. 18 Dec 16:00 ET = 19 Dec 05:00 HKT. 21 Dec 09:30 ET = 21 Dec 22:30 HKT (CRO §2 :29).
+#   Weekdays: 3 Dec 2026 is a Thursday (28 Nov audit), so 18 Dec is a Friday, 19 Dec a Saturday and 21 Dec a Monday (matches CRO §1 "Mon 21 Dec").
+# - "Same kind of risk as AVGO, only bigger": verdict :49 (correlation 0.62-0.90, about 1.5x the volatility).
+# - "No edge": verdict :44-48. "Cannot check any trade" without LNW: CRO §4 :61-62 (NOT COMPUTABLE); decision record :171.
+
+B1	MRVL or AMD? Swing or long-term? | Committee result, 6 Dec
+LEAD	The committee recommends buying neither stock now, as a swing trade or long-term.
+BOX	What you need to do
+N	When you can, send the AI your total liquid assets and every holding.
+G	No deadline. Without them, the firm cannot check any trade for you.
+ENDBOX
+T	The ~US$660 in Webull stays as cash for now. No need to move it.
+
+B2	Why not now? | 4 Dec close: AMD US$451.14, MRVL US$151.91
+N	MRVL swing trade: not now. Price far above value; the CRO vetoes it.
+N	MRVL long-term: not now. Price far above value; the CRO vetoes it.
+N	AMD long-term: not now. Price far above value; the CRO vetoes it.
+N	AMD swing trade: not recommended, although the CRO would allow it with conditions.
+T	Nothing shows the firm has an edge in short trades.
+T	It is the same kind of risk as the AVGO you just sold, only bigger.
+G	The firm's estimate of value: AMD about US$115 a share, MRVL about US$60.
+
+B3	At what price would the firm look again? | Today's levels; they can change. The AI cannot predict prices.
+N	AMD long-term, at US$115 or below: the committee looks again.
+N	AMD long-term, at US$75 or below: low enough to consider buying.
+N	MRVL at US$61 or below: the committee looks again.
+N	MRVL at US$36 or below: low enough to consider buying.
+G	At any of these levels the firm reviews first. None is a signal to buy.
+AMBER	The old MRVL level of about US$70, from July, is cancelled.
+
+B2	Still want the AMD swing trade? | Your decision. It would be your trade, not the firm's.
+C	Main points only. All the CRO's conditions apply, in full.
+G	Full text: the sheet "AMD swing: all the CRO's conditions", sent with this page.
+N	Ask the AI only after the US close on Fri 18 Dec (5 am Sat 19 Dec, HK time).
+N	By then, the AI must have your total liquid assets and every holding.
+G	You need at least US$12,926 in total liquid assets to buy even 1 share.
+N	Use a cash account, or turn margin off.
+N	Earliest buy: Mon 21 Dec, 10:30 pm HK time (9:30 am New York).
+N	Stop: any day AMD closes below US$400.00, sell it all at the next US open.
+G	The stop is never lowered. You promise this in writing first.
+N	Sell by the close of the 30th trading day at the latest.
+G	If AMD's next results come sooner, sell at the close the trading day before.
+G	It never becomes a long-term holding.
+
+FOOT	6 Dec 2026. Detail: the 6 Dec committee record. Research and decision support, not investment advice. You place every order; the AI places none.
