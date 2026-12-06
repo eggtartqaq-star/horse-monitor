@@ -125,3 +125,7 @@ Research and decision support, not financial advice.
 ---
 
 **Correction 2026-12-06 (CEO, per Ai 管理層 audit `reports/committee/2026-12-04-mrvl-amd-research-audit.md`):** MRVL's FCF figures sourced from the geminiq blog are third-party and **unverified**. They must not carry weight until they are checked against the 10-Q, which needs www.sec.gov or investor.marvell.com to be reachable. The −6 score adjustment that rests on them is provisional.
+
+---
+
+**Correction 2026-12-06 (CEO, per Ai 管理層 audit `reports/committee/2026-12-04-mrvl-amd-research-audit.md`): Lumentum closing date.** The 2 Nov release says **H1 2028**. A 1 Dec search extract has the CEO aiming for end-2027. The S-4 outside date is reportedly 1 Nov 2027, extendable to Aug 2028 (search extract, unverified). Read every closing-date mention in this report this way.
