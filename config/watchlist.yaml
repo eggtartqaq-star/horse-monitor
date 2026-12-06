@@ -5,7 +5,14 @@ ai:
   - NVDA
   - MSFT
   - GOOGL
-  - AMD
+  - AMD     # COMMITTEE 2026-12-06 (MRVL vs AMD, 4 cases): NO CASE APPROVED, no ticket.
+            # Record: memory/decisions/2026-12-06-mrvl-amd-review.md
+            # LONG-TERM: CRO VETO (42/100), valuation gate. 4 Dec close 451.14 = 3.92x central $115, MoS -292%.
+            #   TRIGGER: entry <= $75 (35%; <= $80 at 菲比斯's 30%). Committee re-review at <= $115.
+            # SWING: REJECTED by committee (CRO approved w/ conditions). NOT a standing trigger: returns to
+            #   committee only if the Owner asks, after the 18 Dec close, with LNW disclosed and A-3 resolved.
+            #   If the Owner overrides: CRO §6 A-1..A-10 + 6 Dec addendum apply in full, see
+            #   reports/risk/2026-12-04-mrvl-amd-cro-prereview.md (do not paraphrase; L-009).
   - PLTR
 
 technology:
@@ -35,7 +42,14 @@ research:
           # Downtrend: lower high $827.58, supports $650/$598. Memory = one cluster with SKHY/000660 (<=5% LNW).
           # Path A: committee <=$350-400, buy $280/$210. Path B (trade): close >$827.58 + stop + committee, <=3-4% LNW.
           # Results ~16 Dec (unconfirmed). Plan: reports/committee/2026-11-17-trading-plan.md
-  - MRVL  # full pipeline 2026-07-19; reports/*/2026-07-19-mrvl*; CRO veto, ~2.7x fair value
+  - MRVL  # full pipeline 2026-07-19 (CRO veto). COMMITTEE 2026-12-06 (vs AMD): swing + long-term REJECTED,
+          # CRO VETO (35 / 34), valuation gate. Record: memory/decisions/2026-12-06-mrvl-amd-review.md
+          # 4 Dec close 151.91 = 2.53x post-Lumentum central $60 (MoS -153% vs 40% required).
+          # July ~$70 trigger RETIRED (superseded). TRIGGER: entry <= 60% of 𢦀鳩仔's latest post-Lumentum
+          #   central (today $36), or a documented re-rating on new revenue/margin facts (not a higher
+          #   multiple) reaching a 40% MoS. Committee re-review at <= $61.
+          # 40% resets when Lumentum closes or fails, or the Owner rules on the MoS schedule.
+          # KILL: a third lost socket. July risk review §5.2-5.9 stays in force. Lumentum ~+49% shares.
   - KLAC  # full pipeline 2026-07-19; reports/*/2026-07-19-klac*; CRO veto on valuation only;
           # STRONGEST candidate — wide moat, A/91 financials; re-entry alerts ~$130 / ~$95-105
   - BE    # reduced-core pipeline 2026-07-19; reports/*/2026-07-19-be*; CRO VETO 18/100;

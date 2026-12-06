@@ -46,3 +46,5 @@ is price, not business quality — see the firm-level finding below.
 
 ## Lessons routed
 To `memory/lessons.md` and 床狗: five audit findings across the batch (bad price feed; a report that failed to save while the CEO recorded it as filed; analyst-level narrative lock-in; a false profit figure crossed by four analysts; and the scorecard weighting defect). Highest-value recurring pattern: **no analyst cross-checks another analyst's headline figure.**
+
+**2026-12-06 (appended, 腦大裝草):** the MRVL "~$70, or a documented re-rating" trigger above is RETIRED and superseded by `memory/decisions/2026-12-06-mrvl-amd-review.md` (new trigger ≤ 60% of the latest post-Lumentum central, today $36; committee at ≤ $61); the third-lost-socket kill carries forward, and nothing above is edited.
