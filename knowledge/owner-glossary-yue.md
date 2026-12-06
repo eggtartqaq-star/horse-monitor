@@ -150,3 +150,22 @@ brackets in the long detail files only. In Owner front pages and PDFs, give no E
 | resume paper | 恢復模擬盤 | |
 | real account (app) | 真戶口 | as in 電腦待辦清單 G3 |
 | cap A | 上限 A | the 10% notional cap; not B1 (A), the account choice |
+
+## Added 2026-12-06 (MRVL vs AMD committee brief, `reports/owner-summaries/2026-12-06-mrvl-amd.txt`)
+
+| English | Cantonese | Note |
+|---|---|---|
+| swing trade | 短線 | one word in every place; "short trades" = 做短線, never 沽空 |
+| long-term (investment) | 長線 | |
+| long-term holding | 長線持倉 | 排版師 proposed 長線持股; 持倉 keeps "holding" as broad as the English (see next row) |
+| holding / every holding | 持倉 / 全部持倉 | as in 電腦待辦清單 (「睇餘額、持倉」). Not 持股, which can read as shares only and narrow what the Owner discloses |
+| total liquid assets (Owner-page wording for LNW) | 流動資產淨值 | front pages and PDFs: gloss once, in the top block only, as 流動資產淨值(所有戶口加埋), as on 先睇我; no "LNW" |
+| the next US open | 下一個美股開市 | keep 「美股」: it must not read as Webull's overnight session (夜盤) |
+| "not now" (committee verdict) | 暫時唔買 | |
+| "not recommended" | 唔建議 | |
+| price level (committee trigger) | 價位 | "the committee looks again" = 委員會會再睇; "low enough to consider buying" = 先低到可以考慮買 |
+| buy signal | 買入訊號 | |
+| estimate of value | 公司估算嘅價值 | |
+| trading day | 交易日 | "the 30th trading day" = 第30個交易日 |
+| addendum (CRO) | 補充 | as in 電腦待辦清單 (「CRO 12-3 補充」) |
+| CRO review (4 Dec MRVL/AMD) | CRO 12月4日檢討 | CEO wording, 6 Dec; the file is a pre-review, which 電腦待辦清單 B3 calls 預審 |
