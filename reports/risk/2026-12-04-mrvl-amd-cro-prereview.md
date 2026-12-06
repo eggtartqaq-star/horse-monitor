@@ -119,3 +119,20 @@
 - **Dates:** the AMD and MRVL report dates, and the HSR expiry (~21 Dec, unverified).
 
 *Limit of the AI: this is risk arithmetic on past prices, not a forecast. Research and decision support, not financial advice. No agent places orders.*
+
+---
+
+## Addendum 2026-12-06 — John, CRO
+
+This answers flag 9 of the Ai 管理層 audit (`reports/committee/2026-12-04-mrvl-amd-research-audit.md`). Nothing else changes.
+
+1. **Method.** The planning tail for weekly-close stops in §3 is a **new CRO method, first used here**. It takes the worst weekly close-to-close fall. The 16 Nov standard uses the worst single day. A weekly stop can sit below its line for a week before it fires. At the §3 prices, the 16 Nov method would give minimums of US$5,411 (MRVL) and US$15,180 (AMD). The stricter figures stand.
+2. **A-4, added:**
+   - cash ≥ 10% of LNW after the trade (`cash_floor: 0.10`);
+   - Information Technology across all holdings ≤ 35% of LNW (`max_sector: 0.35`);
+   - order value ≤ 5% of AMD's average daily dollar volume (`max_adv_participation: 0.05`).
+
+   **ADV check:** 1 share at 451.14 is ~0.000003% of the 60-session average of ~US$15.7bn (Webull bars to 3 Dec [D]). PASS.
+3. **Attribution.** The CEO ran the corr-vol note (`reports/quant/2026-12-04-mrvl-amd-corr-vol.md`), not Tom. [Q] means the CEO in §5 and Tom in §8.
+
+**Final closes** (MRVL 151.91, AMD 451.14) change no verdict, gate or binding minimum. The long-term minimums were quoted at intraday prices; at the closes they become US$6,564 and US$16,111. Both cases stay vetoed.
