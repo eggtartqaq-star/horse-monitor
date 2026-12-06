@@ -89,7 +89,7 @@ These are [C], from the Webull bars and `strategy/v6.6/data/AVGO.csv` (last bar 
 
 ## 7. Swing trade vs long-term holding (industry lens only)
 **Swing trade:**
-- Both stocks trade on rates and the capex outlook, not on their own results; MRVL's beat-and-raise netted +0.2%.
+- Both stocks trade on rates and the capex outlook, not on their own results; MRVL's in-line quarter with a raised FY28 outlook netted +0.2% (corrected 2026-12-06; was "beat-and-raise").
 - The catalysts are macro: FOMC 9 Dec, MU 17 Dec (after the close), and the hyperscalers' 2027 guides in late Jan–Feb.
 - Next prints are ~early Feb (AMD) and ~early Mar (MRVL) [E].
 - With a daily standard deviation of 8–9%, stops must be wide.

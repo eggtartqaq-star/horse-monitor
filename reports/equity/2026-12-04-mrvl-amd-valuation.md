@@ -135,3 +135,11 @@ July's $70 re-entry level now sits above central (−17% margin of safety). The 
 - Firm files: the 2026-12-04 reports; `2026-11-17-nvda-earnings.md`; `2026-11-17-mu-valuation-refresh-vs-skhy.md`; the Webull pack.
 
 Research and decision support, not financial advice.
+
+---
+
+**Correction 2026-12-06 (CEO, per Ai 管理層 audit `reports/committee/2026-12-04-mrvl-amd-research-audit.md`):**
+- **MRVL post-deal central:** the stated rule (standalone central × 61/64) gives **about $61**. The table's $60 is rounded down. The buy-below is 61 × 0.60 = $36.6, carried as **$36** (rounded down, the conservative direction). No verdict changes.
+- **Beta:** the 12.0% rate uses the firm's β 1.5 convention. The vcpscanner betas (undated, third party) are a sensitivity note only and are **unverified**. Do not cite them as load-bearing.
+- **Omitted output:** the model script computed a **26.2× forward P/E for MRVL**. Like for like, MRVL trades at about 1.45× AVGO's multiple, not "2–3× peers".
+- **Final 4 Dec closes:** MRVL 151.91 (2.53× the $60 central; margin of safety −153%); AMD 451.14 (3.92× the $115 central; margin of safety −292%). No conclusion changes.

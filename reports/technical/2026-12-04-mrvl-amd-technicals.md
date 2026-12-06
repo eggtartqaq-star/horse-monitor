@@ -55,7 +55,7 @@
 | **S 130.9–133.6** | closes 5, 24, 25 Nov; 78.6% retracement of the rebound | **S 404.4–413.3** | double bottom; 24 Nov close |
 | Low | 122.28 close / 117.80 intraday | Low | 370.40 intraday |
 
-## 3. Swing horizon (entry no earlier than 18 Dec)
+## 3. Swing horizon (earliest entry: Mon 21 Dec open — see CRO pre-review §2)
 
 **No setup today in either name.** Both closed on 3 Dec into resistance and gave most of that back intraday on 4 Dec. A setup would need:
 
@@ -121,3 +121,7 @@
 **Limit** (`knowledge/ai-limitations.md`): this is past prices and arithmetic, not a prediction.
 
 Research and decision support, not financial advice.
+
+---
+
+**Correction 2026-12-06 (CEO, per Ai 管理層 audit `reports/committee/2026-12-04-mrvl-amd-research-audit.md`):** the earliest entry is set by the CRO, not here. E-2 ends at the 18 Dec close because MU reports on 17 Dec after the close, so the earliest entry is **Mon 21 Dec, 09:30 ET** (`reports/risk/2026-12-04-mrvl-amd-cro-prereview.md` §2). An 18 Dec close can still serve as a confirmation close. Final 4 Dec closes (Webull read-only, pulled 6 Dec): MRVL 151.91, AMD 451.14. MRVL closed just below the 152.2 shelf, inside the 145–155 zone.

@@ -51,3 +51,7 @@ Indicators Q3'26: debt/assets 0.279 (0.204 in Q2'26); book value/share 41.70; op
 ## Firm memory
 - MRVL: full pipeline 2026-07-19 (`reports/*/2026-07-19-mrvl*`); CRO VETO at US$188.68; firm fair value US$55–105; re-entry "~$70, or a documented re-rating"; a third lost socket (Trainium 4 / Maia 300 / Merope) kills it (`memory/decisions/2026-07-28-five-name-review-no-action.md`).
 - AMD: watchlist only, no full pipeline. In the V6.6 38-name universe; a top-5 hindsight riser (`reports/quant/2026-11-27-v66-robustness.md`).
+
+## Final 4 Dec closes (added 2026-12-06; Webull read-only snapshot pulled 6 Dec)
+- MRVL **151.91** (−5.9% vs 161.45); AMD **451.14** (−8.0% vs 490.43).
+- The daily CSVs (MRVL, AMD to the 3 Dec close; AVGO to the 2 Dec close) are now in this folder: `MRVL_daily_webull_2026-12-04.csv`, `AMD_daily_webull_2026-12-04.csv`, `AVGO_daily_webull_2026-12-02.csv`.

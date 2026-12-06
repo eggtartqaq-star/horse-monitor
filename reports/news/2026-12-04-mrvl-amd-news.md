@@ -25,7 +25,7 @@ Prior: `reports/news/2026-07-19-mrvl.md`, `memory/decisions/2026-07-28-five-name
    - [OUTLET, contradictory] A Bloomberg headline on 2 Dec says "Marvell Miss" ([Bloomberg](https://bloomberg.com/news/articles/2026-12-02/nasdaq-futures-fall-with-chips-under-pressure-after-marvell-miss)). I could not open the article. The company figures show a beat. Unresolved.
 2. **Lumentum all-stock acquisition, 2 Nov. Materiality: HIGH.**
    - [FACT] Terms: 4.5 MRVL shares per LITE share, about $115B implied enterprise value. MRVL holders would own about 67% of the combined company. Close expected in H1 2028 ([Marvell IR](https://investor.marvell.com/news-events/press-releases/detail/1040/marvell-and-lumentum-to-combine-creating-a-category-leader-in-ai-connectivity)).
-   - [FACT] The S-4 filed on 1 Dec targets a close by end-2027 ([S-4](https://www.sec.gov/Archives/edgar/data/0001835632/000110465926133358/tm2630233-1_s4.htm)).
+   - [SEARCH EXTRACT, UNVERIFIED — corrected 2026-12-06] Close timing: the 2 Nov release says H1 2028; a 1 Dec search extract has the CEO aiming for end-2027; the S-4 outside date is reportedly 1 Nov 2027, extendable to Aug 2028. Earlier wording: "The S-4 filed on 1 Dec targets a close by end-2027" ([S-4](https://www.sec.gov/Archives/edgar/data/0001835632/000110465926133358/tm2630233-1_s4.htm)).
    - [FACT, Webull] MRVL fell 13.2% on 29 Oct, after Bloomberg reported the talks ([Motley Fool](https://www.fool.com/investing/2026/10/29/why-marvell-stock-is-down-today/)).
    - [OUTLET] Bernstein expects China's SAMR approval to be difficult ([TechFlow Post](https://www.techflowpost.com/en-US/article/35898/bernstein-lumentum-s4-deal-doubts-tp-700)).
    - ESTIMATE: the deal adds about 408M shares, per an aggregator's reading of the S-4. That is about 47% more than the 873.7M outstanding.
@@ -97,3 +97,9 @@ MRVL FQ4 (ESTIMATE early March) falls outside the window.
 - Sockets, Lumentum accretion and AMD dilution → Dept 2.
 
 Research and decision support, not financial advice.
+
+---
+
+**Correction 2026-12-06 (CEO, per Ai 管理層 audit `reports/committee/2026-12-04-mrvl-amd-research-audit.md`):**
+- **MRVL FQ3:** revenue beat consensus by about US$3M (+0.1%); non-GAAP EPS $1.11 vs $1.10 expected. The GAAP EPS beat rests on about US$185M of non-operating gains. Read it as **in line**, not a beat.
+- **Final 4 Dec moves** (Webull read-only): MRVL −5.9% to 151.91, AMD −8.0% to 451.14.

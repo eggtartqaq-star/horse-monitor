@@ -121,3 +121,7 @@ Financial debt is still only 7,079/94,812=7.5% of assets, up from 3.8% in Q2.
 - Webull read-only data pack, pulled 2026-12-04. July MRVL work: reports/equity/2026-07-19-mrvl-financials.md
 
 Research and decision support, not financial advice.
+
+---
+
+**Correction 2026-12-06 (CEO, per Ai 管理層 audit `reports/committee/2026-12-04-mrvl-amd-research-audit.md`):** MRVL's FCF figures sourced from the geminiq blog are third-party and **unverified**. They must not carry weight until they are checked against the 10-Q, which needs www.sec.gov or investor.marvell.com to be reachable. The −6 score adjustment that rests on them is provisional.
