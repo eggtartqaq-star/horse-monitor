@@ -31,7 +31,8 @@ FORBIDDEN = ("place_order", "modify_order", "cancel_order", "unlock_trade", "sen
 
 def self_audit() -> None:
     src = pathlib.Path(__file__).read_text(encoding="utf-8")
-    body = src.split("FORBIDDEN = (", 1)[1].split(")", 1)[1]
+    head, rest = src.split("FORBIDDEN = (", 1)
+    body = head + rest.split(")", 1)[1]      # audit the whole file except the list itself (Tom, 10 Dec)
     hits = [w for w in FORBIDDEN if re.search(re.escape(w), body)]
     if hits:
         print(f"SELF-AUDIT FAILED: forbidden calls in this file {hits}. Refusing to run.")
@@ -73,6 +74,8 @@ def main():
     spy["MA200"] = spy["Close"].rolling(200).mean()
     s = spy.iloc[-1]
     bar_date = spy.index[-1]
+    if pd.isna(s["MA200"]):
+        print("SPY MA200 not available: no scan (same as daily_scan_v66)."); sys.exit(1)
     is_bull = bool(s["Close"] > s["MA200"])
     gap = (s["Close"] - s["MA200"]) / s["MA200"] * 100
     print(f"SPY {bar_date.date()}: close {s['Close']:.2f}, MA200 {s['MA200']:.2f}, gap {gap:+.2f}% -> "
@@ -82,8 +85,8 @@ def main():
     rows, skipped = [], []
     for tk in universe:
         df = data.get(tk)
-        if df is None or len(df) < 210:
-            skipped.append(f"{tk}(no data or <210 bars)")
+        if df is None or len(df) < 100:                      # same minimum as daily_scan_v66
+            skipped.append(f"{tk}(no data or <100 bars)")
             continue
         ind = calc_indicators(df)
         if ind.index[-1] != bar_date:

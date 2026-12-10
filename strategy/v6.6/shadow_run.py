@@ -44,7 +44,8 @@ FORBIDDEN = ("place_order", "modify_order", "cancel_order", "unlock_trade", "sen
 def self_audit() -> None:
     """讀自己個源碼,確認冇傳訊息、讀 token 或者落單嘅呼叫。有就即刻停(同 scripts/futu_export.py 一樣)。"""
     src = pathlib.Path(__file__).read_text(encoding="utf-8")
-    body = src.split("FORBIDDEN = (", 1)[1].split(")", 1)[1]      # 跳過定義自己嗰幾行
+    head, rest = src.split("FORBIDDEN = (", 1)
+    body = head + rest.split(")", 1)[1]      # audit the whole file except the list itself (Tom, 10 Dec)
     hits = [w for w in FORBIDDEN if re.search(re.escape(w), body)]
     if hits:
         print(f"★ 自我審計失敗:呢個檔案入面有禁止嘅呼叫 {hits}。拒絕執行。")
