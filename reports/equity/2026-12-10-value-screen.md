@@ -6,9 +6,9 @@
 
 Written by the CEO on 2026-12-10, before any snapshot or financial data for the universe was pulled. The SPY bars pulled the same morning are used only for the model's market gate.
 
-**Universe** (100 names). This is a hand-picked list, not an index: Webull's fund-holdings data returns only the top 10.
+**Universe** (102 names; corrected 10 Dec: the list below has 64 added names, not the 62 first written, and the list itself is what binds). This is a hand-picked list, not an index: Webull's fund-holdings data returns only the top 10.
 - **The Owner's 38-name pool:** `strategy/v6.6/rules_v642.py` `TICKERS`.
-- **62 large US names chosen by the CEO across sectors:**
+- **64 large US names chosen by the CEO across sectors:**
   - **Financials:** WFC, MS, C, BLK, SCHW, AXP, SPGI, CB, PGR, BRK.B
   - **Health care:** ABBV, MRK, TMO, ABT, DHR, AMGN, GILD, BMY, CVS, MDT, ISRG, ELV, CI
   - **Staples:** PG, KO, PEP, PM, MO, CL, MDLZ, TGT
