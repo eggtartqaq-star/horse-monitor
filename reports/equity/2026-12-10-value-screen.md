@@ -47,4 +47,43 @@ Written by the CEO on 2026-12-10, before any snapshot or financial data for the 
 
 ## Part 2: results
 
-*(to be filled in after the data pull)*
+Run on 2026-12-10, after part 1 was committed (`7f1058c`).
+- **Script:** `reports/equity/models/2026-12-10-value/screen.py`.
+- **Outputs:** `filters.csv` (every name, pass/fail and why) and `ranked.csv`.
+- **Inputs:** Webull read-only snapshots, quoted 18:05–18:06 UTC on 10 Dec. These are **intraday prices**, during the US session. Quarterly indicators were pulled at 18:07 UTC.
+  - The indicator pull was done by a helper agent. The CEO spot-checked CMCSA and CI against direct pulls: an exact match.
+
+**Count:** 102 names.
+- **Excluded before ranking: 11.**
+  - The 10 AI-cluster names.
+  - BRK.B: Webull's snapshot gives P/E 0.010 and P/B 0.001, which are per-A-share figures set against the B price, so they can't be used.
+- **Passed every filter: 28 of 91.** Failed: 63 (`filters.csv`).
+
+### Shortlist: top 8
+
+| # | Ticker | Sector | Price (10 Dec, intraday) | P/E | P/B | ROE, 4 quarters | Debt/assets | Earnings-yield pct | Book-yield pct | Score |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | OXY | Energy | 53.20 | 7.2 | 1.23 | 20.5% | 0.45 | 100 | 100 | **100.0** |
+| 2 | HON | Industrials | 229.70 | 10.4 | 3.25 | 41.9% | 0.57 | 100 | 100 | **100.0** |
+| 3 | WFC | Financials | 77.07 | 10.9 | 1.32 | 12.7% | 0.92 | 100 | 100 | **100.0** |
+| 4 | MDT | Health care | 90.32 | 17.4 | 2.34 | 13.5% | 0.47 | 100 | 100 | **100.0** |
+| 5 | INTU | Technology | 274.01 | 15.6 | 3.98 | 24.6% | 0.49 | 80 | 100 | **90.0** |
+| 6 | QCOM | Technology | 154.21 | 12.1 | 5.44 | 54.4% | 0.50 | 100 | 60 | **80.0** |
+| 7 | CB | Financials | 367.11 | 12.8 | 1.92 | 14.1% | 0.72 | 67 | 83 | **75.0** |
+| 8 | TMO | Health care | 676.83 | 35.7 | 4.58 | 13.4% | 0.52 | 75 | 75 | **75.0** |
+
+- **Tie:** CB and TMO both score 75.0. CB ranks first on the tie-break, the higher earnings yield.
+- **Next 7:** EOG 70.0, ACN 70.0, PGR 66.7, RTX 66.7, NKE 62.5, CVX 60.0, SCHW 58.3.
+
+### Oddities, reported and not fixed (the rule stands as written)
+
+1. **JPM, GS and MS fail on operating cash flow.** Their 4-quarter operating cash flow per share is negative: JPM −31.65, GS −127.65, MS −37.17.
+   - For banks and brokers, operating cash flow swings with trading assets and deposits, so the filter is not meaningful for them.
+   - The bank exception was written only for debt-to-assets.
+   - **Lesson for the next screen:** extend the exception to the cash-flow filter.
+2. **C (Citigroup) fails on EPS.** Webull's snapshot shows `eps_ttm` 0.0000 next to `eps` 6.99, which looks like a data error.
+3. **Percentiles in small groups are coarse.** With 3–6 passing names per sector, a single name can reach 100. That is why four names tie at 100 (OXY, HON, WFC, MDT).
+4. **QCOM is in the shortlist.** It is not in the CRO's 17 Nov §4.3 AI list, so the rule keeps it. But the Owner's checklist lists QCOM among the AI-blackout names. The CRO must rule on its window.
+5. **A filter rewards high leverage.** Debt-to-assets ≤ 0.60 removes many quality names that carry buyback-driven negative or thin equity: AAPL, V, MA, KO, MCD, HD and others. This is a known limit of a balance-sheet ratio, not a finding about those companies.
+
+**What the screen shows:** these 8 are cheap **against their sector peers in this list** on earnings and book. It does not show they are below fair value; that is the next step (𢦀鳩仔).
