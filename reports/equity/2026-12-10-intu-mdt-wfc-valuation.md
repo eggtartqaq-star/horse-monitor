@@ -13,7 +13,7 @@
 | | INTU | MDT | WFC |
 |---|---|---|---|
 | **Range** | **$320–410** | **$70–100** | **$75–100** |
-| **Central (target)** | **$356** | **$84.5** | **$84** |
+| **Central fair value** | **$356** | **$84.5** | **$84** |
 | Model / comps | $397 / $274 | $84.5 / not used | $88 / $75 |
 | Margin of safety now | 23.0% | −6.9% | 7.9% |
 | Required [Mo] | 35% | 30% | 35% |
@@ -123,3 +123,20 @@ Terminal value is 45–61% of each DCF value.
   - [ABG](https://abg-analytics.com/stock-betas.shtml)
 
 Research and decision support, not financial advice.
+
+---
+
+**Correction 2026-12-11 (CEO, per Ai 管理層 audit `reports/committee/2026-12-10-scan-and-picks-audit.md`, and the CRO pre-review `reports/risk/2026-12-10-value-picks-cro.md` §5):**
+- **Method wording.** This is the 4 Dec formula, but an own beta replaces the house β 1.5. It is not "the 4 Dec convention". The betas are **unverified**: search extracts from pages that were never opened. A Webull-computed beta with a stated window is needed (the same finding as the 4 Dec audit).
+- **The binding column is the 12% house rate.** The CRO's veto lifts only at the 12% buy-below, until the CIO rules on the discount rate.
+
+| | Central at own β | Buy-below at own β | **Central at 12% (blended ⅔ model / ⅓ peers)** | **Buy-below at 12% (binding)** | Price score at 12% |
+|---|---|---|---|---|---|
+| INTU | $356 | $231 | **$289** | **$188** | 53 |
+| MDT | $84.5 | $59 | **$55** | **$39** | 30 |
+| WFC | $84 | $54 | **$66** | **$43** | 43 |
+
+- **What $296 / $55 / $62 were:** model values before the blend, not central values. The CEO's brief repeated them; the blended figures are above.
+- **Anchoring flag.** INTU's central is $0.52 from the Webull consensus mean ($356.21, `webull/INTU_targets.json`). That mean was read before the rules were set, and the rules were not committed separately from the results. "Fixed before the first run" therefore cannot be verified, unlike the screen.
+- **WFC comparables.** The 3-peer minimum is reached only by including C, whose EPS field the screen rejected. Without C: central $88, buy-below $57. The gate is still NO.
+- **Final 10 Dec closes:** INTU 279.31, MDT 89.86, WFC 76.81. Margin of safety at own β: 21.5%, −6.3% and 8.2%. **The gate is NO for all three at either rate.**

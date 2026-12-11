@@ -24,6 +24,8 @@ These are the rules with the gate forced open: 26 rows on 19 names. **NOT A SIGN
 - **E2 (trend):** the stock is in a strong uptrend. The model rides it with a stop that only rises.
 - **Paths:** "bt" is the trading path; for E2 it also needs a new 20-day high that day. "scan" is the old rule and is logged only.
 
+**Every row below is NOT A SIGNAL: the SPY gate is closed. The model has no proven edge, and the 64 added names were never tested with it.**
+
 | Name | Pool | Engine | Path | Score | Close | Stop (−%) | Target (R) |
 |---|---|---|---|---|---|---|---|
 | TSLA | yes | E1 | bt | 0.750 | 349.02 | 309.21 (11.4) | 430.50 (2.05) |
@@ -49,7 +51,7 @@ These are the rules with the gate forced open: 26 rows on 19 names. **NOT A SIGN
 - All 19 pass the guardrails only because the earnings check is off.
 - ⚠️ means speculative: ORCL's 6-month high is at least twice its low.
 - None of the 19 is in the AI cluster.
-- At HK$10,000 with the 10% cap, only WFC, MDT, CMCSA and T on the trading path can buy one share.
+- At HK$10,000 with the 10% cap, only WFC, MDT, ORCL (⚠️ stop 14%), CSCO, CMCSA and T on the trading path can buy one share (corrected 11 Dec, per Ai 管理層 audit; the tool's `one_share_le_128usd` column).
 
 ## 4. Code review
 

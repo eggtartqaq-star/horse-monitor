@@ -19,3 +19,10 @@
 **Prior:** only INTU has a clear chance of clearing a margin of safety; MDT and WFC may land near fair value. The AI cannot predict prices.
 
 **Sources:** [S1](https://www.rttnews.com/3647756/occidental-q1-profit-surges-on-gain-from-oxychem-sale.aspx), [S1b](https://www.oxy.com/news/news-releases/occidental-completes-sale-of-oxychem/), [S2](https://247wallst.com/cards/honeywell-q3-2026-earnings-hon-01m5hh9p75pskmzmtmna1ygmc7), [S3](https://www.webull.com/news/15978519657735168), [S4](https://longbridge.com/news/304333852), [S5](https://finviz.com/news/425503/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons), [S6](https://www.reinsurancene.ws/chubb-posts-record-5-79bn-pc-underwriting-income-for-first-nine-months-of-2026/), [S7](https://finviz.com/news/419545/occidental-announces-third-quarter-2026-results), [S8](https://honeywell.gcs-web.com/reverse-stock-split).
+
+---
+
+**Correction 2026-12-11 (CEO, per Ai 管理層 audit `reports/committee/2026-12-10-scan-and-picks-audit.md`): the one-off standard was applied unevenly.**
+- MDT passes the screen's ROE filter only with the MiniMed gain. Its ex-gain ROE is **9.4%**, per 巴爺爺's financials; that supersedes the ~10.3% above.
+- OXY was dropped for a one-off, but MDT was kept on a non-GAAP basis.
+- **Under one standard, MDT would have failed the screen's 12% ROE filter.** Its reports are therefore informational only. It is vetoed in any case (CRO, 10 Dec).

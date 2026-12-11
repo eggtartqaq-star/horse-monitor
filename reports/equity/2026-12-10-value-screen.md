@@ -6,9 +6,9 @@
 
 Written by the CEO on 2026-12-10, before any snapshot or financial data for the universe was pulled. The SPY bars pulled the same morning are used only for the model's market gate.
 
-**Universe** (102 names; corrected 10 Dec: the list below has 64 added names, not the 62 first written, and the list itself is what binds). This is a hand-picked list, not an index: Webull's fund-holdings data returns only the top 10.
+**Universe** (100 names). This is a hand-picked list, not an index: Webull's fund-holdings data returns only the top 10.
 - **The Owner's 38-name pool:** `strategy/v6.6/rules_v642.py` `TICKERS`.
-- **64 large US names chosen by the CEO across sectors:**
+- **62 large US names chosen by the CEO across sectors:**
   - **Financials:** WFC, MS, C, BLK, SCHW, AXP, SPGI, CB, PGR, BRK.B
   - **Health care:** ABBV, MRK, TMO, ABT, DHR, AMGN, GILD, BMY, CVS, MDT, ISRG, ELV, CI
   - **Staples:** PG, KO, PEP, PM, MO, CL, MDLZ, TGT
@@ -87,3 +87,12 @@ Run on 2026-12-10, after part 1 was committed (`7f1058c`).
 5. **A filter rewards high leverage.** Debt-to-assets ≤ 0.60 removes many quality names that carry buyback-driven negative or thin equity: AAPL, V, MA, KO, MCD, HD and others. This is a known limit of a balance-sheet ratio, not a finding about those companies.
 
 **What the screen shows:** these 8 are cheap **against their sector peers in this list** on earnings and book. It does not show they are below fair value; that is the next step (𢦀鳩仔).
+
+---
+
+**Deviations from part 1, declared 2026-12-11** (per Ai 管理層 audit `reports/committee/2026-12-10-scan-and-picks-audit.md`):
+1. **Count.** Part 1 says "100 names" and "62 added names", but its own list has **64 added names, so 102 in all**. The list binds, and the screen ran on all 102.
+   - Part 1 is restored above to its wording at commit `7f1058c`.
+   - Ai 管理層 checked the correction: `git diff 7f1058c` shows only the count text changed. PLD and LIN, the last two names, were quoted after the rule commit, and neither reaches the top 8.
+2. **BRK.B excluded for bad data.** Part 1 excludes only names with missing data. BRK.B's snapshot figures exist but are per-A-share figures, so they can't be used. Citigroup's data error was instead kept as a fail. No effect on the top 8.
+3. **Sector mapping.** The mapping of the 38 pool names was not fixed in part 1. It follows GICS, and no effect was found.
