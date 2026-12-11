@@ -1,3 +1,7 @@
+# CEO UPDATE 2026-12-11 (after the audit re-issue; supersedes every figure in the notes below):
+#   value US$381 (valuation re-issue b054bb4, 12% binding); veto lifts at a daily close <= US$247
+#   (菲比斯 ruled 35%; CRO lowest-open-reading rule; Ai 管理層 PASS); best case about US$623 (CRO addendum);
+#   after the new share: value about US$191, trigger US$123 (half, rounded down). Old 284/198/627/142/99 are void.
 # Layout (English): answer to the Owner's 11 Dec request to buy META for its AI, one A4 page. 排版師, 2026-12-11.
 # Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
 # Order: 翻譯官 translates the text after each TAB (keep tags, tabs and every "|" divider in B1, B2 and TILE rows) -> Ai 管理層 checks the CRO lines -> CEO renders.
@@ -91,10 +95,10 @@ B1	Buy META for its AI? | Answer, 11 Dec
 LEAD	The firm does not recommend buying META now.
 T	A strong business with real AI potential, but today's price already counts on it.
 TILE	META, 11 Dec, mid-session | about US$664
-TILE	The firm's estimate of value, per share | about US$284
-TILE	Daily close that can lift the veto | US$198 or below
+TILE	The firm's estimate of value, per share | about US$381
+TILE	Daily close that can lift the veto | US$247 or below
 C	The CRO has vetoed META, at any size and in any account.
-G	Even at US$198, all the CRO's conditions still apply. It is not a buy signal.
+G	Even at US$247, all the CRO's conditions still apply. It is not a buy signal.
 BOX	What you need to do
 N	Do not place the META order for now. Nothing else to do.
 ENDBOX
@@ -105,7 +109,7 @@ T	Its ad prices rose 14% in a year. Meta says its AI helped.
 G	So its AI earns money through the ads. Meta reports no AI sales of its own yet.
 
 B2	So why not buy now? | Webull: US$649.34 at the 10 Dec close
-T	Today's price is above even the firm's best case, about US$627.
+T	Today's price is above even the firm's best case, about US$623.
 N	In Jul-Sep, building AI data centres cost more than all the cash its business made.
 N	So far this year, after building costs and staff share pay, its cash flow is negative.
 N	It is selling new shares and borrowing to pay for the building.
@@ -114,8 +118,8 @@ N	90% of analysts already say buy, so the good news is already expected.
 
 B2	Does Meta's planned new share change this? | Not confirmed. A lawsuit may delay it.
 T	Meta plans one new non-voting share for each share. It works like a 2-for-1 split.
-T	If it happens, the firm's value becomes about US$142 a share.
-T	The veto could then lift only at a daily close of US$99 or below, for either share.
+T	If it happens, the firm's value becomes about US$191 a share.
+T	The veto could then lift only at a daily close of US$123 or below, for either share.
 G	One share would then cost about US$332, within your cash. That does not lift the veto.
 
 B2	What if you still want META later? | Main points only. Levels and dates can change.
