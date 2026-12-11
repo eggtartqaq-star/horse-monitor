@@ -192,3 +192,40 @@ brackets in the long detail files only. In Owner front pages and PDFs, give no E
 | CRO review (10 Dec value picks) | CRO 12月10日檢討 | as for 4 Dec |
 | AI stocks | AI 股 | the CRO's AI list; 電腦待辦清單 also says AI 相關股 |
 | left out (of a screen) | 冇計埋 | |
+
+## Added 2026-12-11 (META brief, `reports/owner-summaries/2026-12-11-meta.txt`)
+
+| English | Cantonese | Note |
+|---|---|---|
+| mid-session (price) | 盤中 | "META, 11 Dec, mid-session" = META,12月11日盤中; not a close |
+| daily close (trigger tile) | 收市價 | "US$X or below" = US$X 或以下; see "a daily close at or below" above |
+| best case (valuation) | 最好情況 | "the firm's best case" = 公司估算嘅最好情況 |
+| "at any size and in any account" (veto) | 買幾多都唔得,用邊個戶口都唔得 | |
+| "already counts on it" (price) | 已經計埋 | name what is counted: 已經計埋呢個潛力 |
+| building AI data centres | 起 AI 數據中心 | plain words for AI capex; don't print 資本開支 on front pages |
+| the cash its business made | 業務賺返嚟嘅現金 | plain words for operating cash flow; don't print 經營現金流 |
+| building costs | 建設開支 | |
+| staff share pay | 員工股票薪酬 | plain words for stock-based pay |
+| cash flow | 現金流 | don't print 自由現金流 on front pages |
+| selling new shares (to raise money) | 發新股 | not Meta's planned Class C share: see next row |
+| planned new share (Meta's Class C) | 新一類股 | **not 新股**: in Hong Kong 新股 reads as an IPO. Not 發新股 either (raising money) |
+| non-voting share | 冇投票權嘅股 | |
+| 2-for-1 split | 一拆二 | |
+| "for either share" (old or new class) | 兩種股都一樣 | |
+| lawsuit | 官司 | "a lawsuit may delay it" = 有單官司可能令佢延遲 |
+| legal bills | 官司開支 | |
+| young users | 年輕用戶 | |
+| analysts | 分析員 | |
+| ad prices | 廣告價錢 | |
+| apps (Meta's) | App | as in 電腦待辦清單 (「模擬盤嘅 App」) |
+| "turn margin off" | 關咗孖展 | |
+| part of a share (fractional share) | 唔夠一股嘅碎股 | 碎股 alone can read as a Hong Kong odd lot; always gloss it |
+| options | 期權 | |
+| "does not get round the veto" | 都避唔開否決 | |
+| "the firm pauses all new AI-stock buys" (front pages) | 公司暫停買入任何 AI 股 | plain words for the E-2 window. 禁止開倉期 can read as new positions only; the English also covers adding to a holding |
+| results pause / "the pause" | 暫停期 | "until the first full trading day after its results has closed" = 要到業績公佈後第一個完整交易日收市先結束. Never shorten to 業績後一日 |
+| "the earliest date, not a buy date" | 最早日期,唔係買入日期 | |
+| "Main points only" | 只列重點 | as on the 6 Dec page |
+| CRO review (11 Dec META) | CRO 12月11日檢討 | as for 4 and 10 Dec |
+| New York (time) | 紐約 | Hong Kong time first: 香港時間晚上10:30(紐約早上9:30). Times stay as digits |
+| "3.6 billion" | 36億 | the only unit change on the META page |
