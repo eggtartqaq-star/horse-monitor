@@ -189,3 +189,7 @@ Receivables are clean: DSO 32.4 days, flat quarter on quarter [C].
 All R sources are search extracts. Wikipedia and tradingkey.com were not used.
 
 Research and decision support, not financial advice.
+
+---
+
+**Correction 2026-12-11 (CEO, per Ai 管理層 audit `reports/committee/2026-12-11-meta-audit.md`, finding 4):** on a consistent basis, normalised TTM EPS is **$30.22**, not $30.96. Q4'25 is taken at $8.15, which excludes Webull's separate +$1.9B tax item, the same way Q1'26's tax benefit is excluded. META then trades at 22.0× at $664. The valuation re-issue (`b054bb4`) uses $30.22.

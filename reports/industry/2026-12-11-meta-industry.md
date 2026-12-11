@@ -77,7 +77,7 @@
 ## 5. Inflection points and the cycle
 - **Late Jan 2027:**
   - The Q4 call gives the first 2027 capex and expense guide [P2].
-  - Class C shares trade from 19 Jan, and the at-the-market programme follows [S17].
+  - Class C: charter effective 19 Jan (search extract); distribution not dated; possibly not before the trial (unverified). The at-the-market programme follows [S17]. *(Corrected 2026-12-11 per Ai 管理層 audit; was "Class C shares trade from 19 Jan".)*
 - **Ad recession:**
   - In 2022, revenue fell 1.1% and operating income 38%, while capex rose 69% [D, C].
   - Today's fixed cost base is heavier, so a similar stall would cut deeper [E].

@@ -110,3 +110,28 @@ Point to CRO §7 in full (L-009).
    - CRO: re-state the trigger after fixes 1–3.
 
 **For 床狗:** two repeat patterns to fix in prompts: statements that rules were "applied as written" while relabelling departures as gap-fills; and "not obtained" treated as "not valid".
+
+---
+
+## Re-check of the valuation re-issue, 2026-12-11 (Ai 管理層 ruling, recorded verbatim in substance by the CEO)
+
+**Verdict: PASS.**
+
+**Pre-registration holds.**
+- **Test narrowed.** The test "any change beyond wording means FAIL" is narrowed to its purpose: catching rule edits made after the results were seen. There were none.
+  - The rules file is unchanged since `9991a1e`.
+  - All three draft versions were committed within 86 seconds (14:56:22–14:57:48 UTC), before 巴爺爺's inputs (`4d94137`, 15:00:59) and before the first computation (`1db6626`).
+- **Drafts disclosed.** The drafts are pre-commit iterations, now disclosed. The committed text governs, so draft 1's "GAAP" margin is **not** an open reading. The final rule's "Apps margin" is silent on GAAP vs ex-items: log ex-items as a gap-fill [A], and keep the $328 central as a sensitivity row.
+- **Unverifiable claim.** "No META figure read before the rules" remains 𢦀鳩仔's own statement.
+
+**Corrections 1–4 applied.**
+- **Fix 1:** recomputed. 19.37 × $30.22 = $585.4; ⅔ × 279.1 + ⅓ × 585.4 = $381.2. $266 and $247 check.
+- **Fix 2:** legal $67.9B.
+- **Fix 3:** departures recompute (−$3.4, −$11.9, −$1.3, +$6.7).
+- **Fix 4:** the re-issue's own model run must also be filed.
+
+Fix 5 (financials EPS and industry Class C wording) was applied by the CEO after this ruling.
+
+**New point.** The P/E leg carries no legal costs and assumes capex near D&A, so both of 菲比斯's 35% conditions are partly engaged. 菲比斯 must rule. Under the CRO's lowest-open-reading rule, **the trigger is $247 until he does.** This supersedes the CRO's $212, which relied on the draft reading.
+
+**Gate:** NO under every reading.
