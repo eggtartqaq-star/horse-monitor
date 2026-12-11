@@ -1,0 +1,104 @@
+# Layout (English): answer to the Owner's 10 Dec request (undervalued stocks, or a signal from his model), one A4 page. 排版師, 2026-12-11.
+# Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
+# Order: 翻譯官 translates the text after each TAB (keep tags, tabs and every "|" divider in B2 and TILE rows) -> Ai 管理層 checks the CRO lines -> CEO renders.
+# Page order: block 1 = what to do now (top block, 10 printed lines incl. banner and box label); block 2 = why not buy the three; block 3 = price levels;
+#   block 4 = the model's what-if list. No setup or reference on this page.
+# Height estimate (not rendered; 排版師 has no shell): about 265 mm of the 289 mm usable. Run owner_pdf_render.js; it exits 1 if the page overflows.
+#   If it overflows, cut in this order: block 2 G "Five other stocks"; then merge block 1's G SPY line into the T line above it. Never cut a CRO line.
+#
+# NOTES FOR 翻譯官
+# - Terms (glossary first; new ones marked NEW, please add them to knowledge/owner-glossary-yue.md):
+#   undervalued = 被低估 (NEW; the Owner's own word). buy signal = 買入訊號. veto = 否決; "vetoes ... for now" = 暫時否決; "the veto lifts" = 解除否決 (NEW).
+#   200-day line = 200 日線 (NEW here; the Owner's checklist uses it, 電腦待辦清單 line 154). Not 200日平均線.
+#   flagged (block 4) = 揀出 (NEW). Never 訊號: these are NOT signals, and the page says so twice.
+#   "the firm values it at" = 公司估算嘅價值 (glossary: estimate of value). consider buying = 可以考慮買 (glossary).
+#   "less strict / stricter method" = 較寬鬆 / 較嚴格嘅計法 (NEW). Pick one pair and use it in all three places (block 2 G, block 3 T and G).
+#     Do not add 折現率 unless you gloss it once in plain words; the page deliberately replaces the jargon.
+#   daily close = 收市價; "a daily close at or below" = 收市價等於或低過. ordinary trade = 普通交易 (NEW). committee vote = 委員會批准.
+#   decision record = 決策紀錄. stop = 止蝕. results-date check = 業績公佈日檢查 (NEW). edge = 優勢; "no proven edge" = 冇證明到有優勢.
+#   stock pool = 股票池 (the Owner's word). "after checks" = 查核後. what-if list = 假設清單 (NEW). review (CRO, 10 Dec) = CRO 12月10日檢討 (as for 4 Dec).
+#   total liquid assets = 流動資產淨值. Gloss it once, in block 1 only: 「(所有戶口加埋)」. every holding = 全部持倉. Webull = 微牛.
+# - Copy exactly, untranslated: INTU, MDT, WFC, SPY, CRO, CIO, AI, and every number and price.
+#   The full list: US$703.50, 4%, 100, US$660, US$279.31, US$89.86, US$76.81, US$356, US$84.50, US$84, US$188, US$39, US$43, US$231, US$59, US$54, 19, 64, 13.
+#   "about" before a price = 大約. Small counts (three, two, five, eight) may be written in Chinese.
+# - CIO: copy as is, like CRO. It is a title, not an internal code, and it names who must rule. Do not replace it with 「公司」.
+# - Dates: 12月9日, 12月10日, 12月11日. No times and no weekdays on this page.
+# - Aim for about 25 characters a line. These two lines will run longer; keep each on one printed line (about 34 full-width characters at most),
+#   or split it into two lines with the same tag, but never drop words: block 3 T "Until he rules in writing..." and block 4 C "CRO: no real money...".
+#   The block 4 G "ordinary trade" line may print as two lines: G is smaller type.
+# - Never drop words from: block 2 T (CRO veto); block 3, every row from the tiles to the pointer G; block 4 C, G "ordinary trade", G "MDT and WFC",
+#   T "no proven edge", G "never tested", and the pointer G. Shorten block 1's G SPY line and block 2's G lines first.
+#
+# NOTES FOR Ai 管理層 (CRO mapping; source: reports/risk/2026-12-10-value-picks-cro.md; line numbers are that file's)
+# - No red box. Nothing on this page is a CRO condition the Owner must act on today (template: box only for those).
+#   Block 1's action (send total liquid assets and every holding) answers CRO §6 :95 "Not obtained: LNW, holdings"; it is not a CRO condition.
+# - QUOTED IN FULL, in plain words:
+#   §5 :81 interim rule -> block 3 T "Until he rules in writing, for all stocks, the CRO's veto lifts only at these prices." "These prices" = the 12% tiles.
+#     :82 (how the 12% figures are blended) is arithmetic, not a condition: left out.
+#   §5 :76-78 ruling on the 19 names -> block 4 C (:76, incl. "even if the gate reopens") + G "ordinary trade" (:78, all six items:
+#     own pipeline = its own research; committee; stop; decision record; my review = CRO review; E-3 check = results-date check; and "All 19 passed with the earnings check off").
+#     :77's grounds (28 Nov veto, 4 Dec §8) are the reasons, not extra conditions; the C line carries their effect.
+#   §1 :21 "The scan's MDT and WFC rows are NOT A SIGNAL" -> block 4 G "MDT and WFC are on this list too...".
+# - STATED (verdict, not condition): §1 :13 VETOED x3 and :19 ground "valuation gate not met" -> block 2 T. "none is far enough below its value" = the valuation gate
+#   (margins at close 21.5% / -6.3% / 8.2% vs required 35% / 30% / 35%, :14). "Veto at any size" (:19) is not printed; a veto stated with no exception is not weaker.
+# - POINTER: block 3 C + G -> "the CRO's review of 10 Dec" (whole file); block 4 G -> part "Rulings". Covered by pointer only:
+#   §1 :20 also failing (committee, decision record, leverage/Webull margin); §2 :27-34 the seven "then all of" items; §2 :36-39 per-name items
+#   (INTU 40% / $213 only if the central assumes re-acceleration, which today's base case does not (valuation §6 :78); MDT stock-based pay obtained, 35% if non-GAAP EPS;
+#   WFC revalued on Q4 tangible book, 40% if target ROTCE capitalised); §3 minimum LNW; §4 windows (E-2 INTU out; WFC E-3 7-15 Jan; INTU/MDT dates not obtained);
+#   §5 :72-75 QCOM; §6 limits. The C line says all the CRO's conditions apply even at the tile prices, so the page does not present the trigger as the whole test.
+# - Trigger (§2 :25): "a daily close at or below the buy-below in force" -> block 3 G "It takes a daily close at or below the price."
+#   Left out: "or a documented re-rating by 𢦀鳩仔". It only makes the trigger easier to reach, so leaving it out makes the page stricter, not weaker.
+# - Own-beta buy-belows ($231 / $59 / $54, §1 :15) are printed only as conditional on the CIO's ruling (block 3 G), per §5 :79-81.
+#
+# NUMBER SOURCES
+# - 10 Dec closes INTU 279.31, MDT 89.86, WFC 76.81, SPY 703.50 and "about -4% vs MA200": CRO :4 (Webull read-only, pulled 11 Dec). 0 real signals: CRO :4; scan :17.
+# - Values: central INTU $356, MDT $84.5, WFC $84 (valuation :16). They use own betas (valuation :28-29, :97). "Stricter gives lower": at 12% INTU $296, MDT $55, WFC $62 (valuation :97).
+# - Levels: 12% buy-belows ~$188 / ~$39 / ~$43 and own-beta $231 / $59 / $54: CRO §1 :15; interim rule CRO §5 :81.
+# - "About 100 large US stocks": 102 names (screen :9, :56). "Cheapest eight": shortlist (screen :64-73). Five dropped: OXY, HON, QCOM, CB, TMO (value picks :13-17).
+#   "Cheapest after checks": OXY and HON ranked above WFC, MDT and INTU (screen :66-67) but were dropped as a value trap and an artefact (value picks :13-14).
+# - 19 names: scan §3 :21 (26 rows on 19 names, 9 Dec data, gate forced open). 13 of them are outside the pool (scan table :27-47, column "Pool" = no).
+#   6 of the 19 are on the old logged-only "scan" path (MA, COST, MCD, AMGN, PG, MMM); hence "flagged", not "would trade".
+# - 64 added stocks never tested: scan :107; screen :9-19. No proven edge: scan :106. Earnings check off: scan :49; CRO :78.
+# - ~US$660: config/portfolio.yaml :30 (US$660.40, read-only pull 4 Dec).
+
+B1	Any undervalued stocks? Any signal from your model? | Answer, 11 Dec
+LEAD	The firm finds nothing to buy today.
+T	Your model gives no buy signal: SPY is below its 200-day line.
+G	SPY closed at US$703.50 on 10 Dec, about 4% below that line.
+T	Of about 100 large US stocks, the three cheapest after checks are INTU, MDT and WFC.
+T	None of the three is cheap enough to buy at today's price.
+BOX	What you need to do
+N	When you can, send the AI your total liquid assets and every holding.
+G	No deadline. The size of any future trade is worked out from them.
+ENDBOX
+T	Otherwise, just wait. The ~US$660 in Webull stays as cash.
+
+B2	Why not buy INTU, MDT or WFC? | Prices: 10 Dec close
+N	INTU closed at US$279.31. The firm values it at about US$356.
+N	MDT closed at US$89.86. The firm values it at about US$84.50.
+N	WFC closed at US$76.81. The firm values it at about US$84.
+T	The CRO vetoes all three for now: none is far enough below its value.
+G	These values use the less strict of the firm's two methods. The stricter one gives lower values.
+G	Five other stocks in the cheapest eight were dropped after checks.
+
+B2	At what price could the firm consider buying? | Today's levels; they can change. The AI cannot predict prices.
+TILE	INTU | about US$188
+TILE	MDT | about US$39
+TILE	WFC | about US$43
+G	It takes a daily close at or below the price.
+T	The CIO has not yet chosen between the firm's two methods.
+T	Until he rules in writing, for all stocks, the CRO's veto lifts only at these prices.
+G	If the CIO picks the less strict method: INTU US$231, MDT US$59, WFC US$54.
+C	Even at these prices, all the CRO's conditions apply. None is a buy signal.
+G	All the conditions in full: the CRO's review of 10 Dec.
+
+B2	Your model: what if the market turns? | A what-if list, not a buy list
+T	Had SPY been above its 200-day line on 9 Dec, your model would have flagged 19 stocks.
+C	CRO: no real money on them because of your model, even if SPY goes back above the line.
+G	Any of them could only be an ordinary trade: its own research, committee vote, stop, decision record, CRO review and results-date check. All 19 passed with your model's results-date check off.
+G	MDT and WFC are on this list too. The CRO says that is still not a signal.
+T	Your model has no proven edge.
+G	It was never tested on the 64 stocks the firm added, and 13 of these 19 are among them.
+G	Full ruling: the same CRO review, part "Rulings". Ask, and the AI will translate the review in full.
+
+FOOT	11 Dec 2026. Detail: the 10 Dec model scan, value reports and CRO review. Research and decision support, not investment advice. You place every order; the AI places none.
