@@ -169,3 +169,26 @@ brackets in the long detail files only. In Owner front pages and PDFs, give no E
 | trading day | 交易日 | "the 30th trading day" = 第30個交易日 |
 | addendum (CRO) | 補充 | as in 電腦待辦清單 (「CRO 12-3 補充」) |
 | CRO review (4 Dec MRVL/AMD) | CRO 12月4日檢討 | CEO wording, 6 Dec; the file is a pre-review, which 電腦待辦清單 B3 calls 預審 |
+
+## Added 2026-12-11 (model and value brief, `reports/owner-summaries/2026-12-11-model-and-value.txt`)
+
+| English | Cantonese | Note |
+|---|---|---|
+| undervalued | 被低估 | the Owner's own word (10 Dec request) |
+| 200-day line | 200 日線 | as in 電腦待辦清單 (「SPY 喺 200 日線下面」). Not 200日平均線. "above / below the line" = 喺 200 日線上面 / 下面 |
+| flagged (by the model) | 揀出 | **never 訊號**: names the model flags with its market gate closed are not signals |
+| what-if list | 假設清單 | "not a buy list" = 唔係買入清單 |
+| less strict / stricter method (valuation) | 較寬鬆嘅計法 / 較嚴格嘅計法 | "the firm's two methods" = 公司兩種計法. Use the same pair everywhere on a page. Don't print 折現率 unless it is glossed once in plain words |
+| the veto lifts | 解除否決 | "vetoes ... for now" = 暫時否決. "lifts only at" = 淨係可以喺…解除否決 (can, not will) |
+| ordinary trade | 普通交易 | a trade through the firm's full process, not because of a model signal |
+| results-date check | 業績公佈日檢查 | the firm's check for earnings blackouts |
+| CIO | CIO | a title: copy it as is, like CRO. Never 「公司」 |
+| rule in writing (CIO) | 書面決定 | |
+| no proven edge | 冇證明到有優勢 | see "edge" above |
+| a daily close at or below | 收市價等於或低過 | |
+| committee vote | 委員會批准 | |
+| decision record | 決策紀錄 | |
+| after checks | 查核後 | |
+| CRO review (10 Dec value picks) | CRO 12月10日檢討 | as for 4 Dec |
+| AI stocks | AI 股 | the CRO's AI list; 電腦待辦清單 also says AI 相關股 |
+| left out (of a screen) | 冇計埋 | |

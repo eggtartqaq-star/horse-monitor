@@ -1,0 +1,50 @@
+# 翻譯官, 2026-12-11. Cantonese of reports/owner-summaries/2026-12-11-model-and-value-en.txt (排版師's layout). Lines starting with # are never printed.
+# CEO decisions applied: block 1 action adds the account type (T sub-line in the box, line 16); AI-stocks line added to block 1 as two G rows (lines 12-13;
+#   source reports/equity/2026-12-10-value-screen.md :22, "until the 18 Dec close", so both time zones are given); pointer G keeps the translation offer (line 48).
+# Source :98 (block 4 G "ordinary trade") is split into two G rows, one per sentence, no words dropped (lines 43-44). Block 1 is now 13 printed rows (template: <= 12).
+
+B1	有冇被低估嘅股?你個模型有冇訊號? | 答覆,12月11日
+LEAD	公司今日搵唔到可以買嘅股。
+T	你個模型冇買入訊號:SPY 喺 200 日線下面。
+G	12月10日 SPY 收市 US$703.50,低過條線大約 4%。
+T	大約 100 隻美國大型股之中,查核後最平嘅三隻係 INTU、MDT 同 WFC。
+T	以今日嘅價錢,三隻都唔係平到可以買。
+G	AI 股冇計埋:美東12月18日收市(香港12月19日朝早5點)前唔准買。
+G	12月6日委員會亦判斷咗 MRVL 同 AMD 太貴。
+BOX	你要做
+N	得閒時,將流動資產淨值(所有戶口加埋)同全部持倉傳畀 AI。
+T	同埋話畀 AI 知,每個戶口係現金戶口定孖展戶口。
+G	冇死線。將來任何交易買幾多,都係用呢啲資料計。
+ENDBOX
+T	除咗呢樣,等就得。微牛入面大約 US$660 繼續留做現金。
+
+B2	點解唔買 INTU、MDT 或者 WFC? | 價錢:12月10日收市價
+N	INTU 收市 US$279.31。公司估算嘅價值大約 US$356。
+N	MDT 收市 US$89.86。公司估算嘅價值大約 US$84.50。
+N	WFC 收市 US$76.81。公司估算嘅價值大約 US$84。
+T	CRO 暫時否決晒三隻:冇一隻嘅股價比價值低得夠多。
+G	公司有兩種計法,呢啲價值用較寬鬆嘅計法。較嚴格嘅計法計出嚟嘅價值更低。
+G	最平嘅八隻入面,另外五隻查核後剔走咗。
+
+B2	去到咩價,公司先可以考慮買? | 今日嘅價位,之後可能會變。AI 預測唔到價錢。
+TILE	INTU | 大約 US$188
+TILE	MDT | 大約 US$39
+TILE	WFC | 大約 US$43
+G	要有一日收市價等於或低過上面嘅價。
+T	公司兩種計法用邊種,CIO 仲未揀。
+T	CIO 未就全部股票書面決定之前,CRO 淨係可以喺呢啲價位解除否決。
+G	如果 CIO 揀較寬鬆嘅計法:INTU US$231,MDT US$59,WFC US$54。
+C	就算去到呢啲價,CRO 嘅全部條件都適用。冇一個價係買入訊號。
+G	全部條件嘅全文:CRO 12月10日檢討。
+
+B2	你個模型:如果大市轉勢,會點? | 假設清單,唔係買入清單
+T	如果12月9日 SPY 喺 200 日線上面,你個模型就會揀出 19 隻股。
+C	CRO:唔可以因為你個模型就用真錢買佢哋,就算 SPY 返上條線都唔得。
+G	佢哋任何一隻都只可以做普通交易:要有嗰隻股自己嘅研究、委員會批准、止蝕、決策紀錄、CRO 檢討同業績公佈日檢查。
+G	全部 19 隻過關嗰陣,你個模型嘅業績公佈日檢查係關咗嘅。
+G	MDT 同 WFC 都喺呢張清單入面。CRO 話,咁都仍然唔係訊號。
+T	你個模型冇證明到有優勢。
+G	佢從來冇喺公司加入嘅 64 隻股測試過;呢 19 隻有 13 隻喺其中。
+G	完整裁決:同一份 CRO 檢討入面「裁決」嗰部分。你問,AI 就會將成份檢討全文譯成廣東話。
+
+FOOT	2026年12月11日。詳情:12月10日嘅模型掃描、估值報告同 CRO 檢討。研究同決策支援,唔係投資建議。每一張單都由你自己落,AI 一張都唔會落。
