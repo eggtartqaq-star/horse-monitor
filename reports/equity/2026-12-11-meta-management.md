@@ -14,7 +14,7 @@ Peter, Dept 2 Equity Research. Research only; the committee and the Owner decide
 | Insider/pay alignment | 15 | 7 |
 | Governance/integrity | 15 | 4 |
 
-A first-rate operator and a weak steward of minority capital. For comparison, firm files score MSFT 74 and AAPL 72.
+A first-rate operator and a weak steward of minority capital (firm files: MSFT 74, AAPL 72).
 
 ## 1. Guidance credibility
 
@@ -27,8 +27,8 @@ A first-rate operator and a weak steward of minority capital. For comparison, fi
 | Q4 26 | $73–76B (2026-10-21) [5] | Due ~late Jan 2027 |
 
 - **FY25:** expenses guided $116–118B, actual $117.69B; capex guided $70–72B, actual $72.22B [1][2].
-- **FY26 expenses:** guidance rose from $162–169B to $175–179B, the increase covering the legal charges of $2.4B (Q2) and $9.89B (Q3) [2–5].
-- **FY26 capex raised three times:** $115–135B → $125–145B → $130–145B → $135–145B [2–5]. Nine-month spend was $85.83B, which implies $49–59B in Q4 [C].
+- **FY26 expenses:** $162–169B → $175–179B, covering the legal charges of $2.4B (Q2) and $9.89B (Q3) [2–5].
+- **FY26 capex raised three times:** $115–135B → $125–145B → $130–145B → $135–145B [2–5]. Nine-month spend of $85.83B implies $49–59B in Q4 [C].
 - **Moved goalpost:** the pledge of operating income above 2025 ($83.3B [2]) gained "excluding the Q3 legal charge" in October [5].
 
 Revenue guidance is reliable; cost guidance only drifts up.
@@ -37,23 +37,23 @@ Revenue guidance is reliable; cost guidance only drifts up.
 
 | Lever | Record |
 |---|---|
-| AI capex | $72.22B (2025), guided $135–145B (2026) [2][5]. FCF $0.78B (Q2 26), −$2.12B (Q3 26) [4][5]. New debt: $15B US notes (2026-11-03) and ~€9B euro notes [8]. Returns unproven |
-| Reality Labs | Losses $17.7B (2024) and $19.2B (2025) [6]. Guided $18–19B (2026) and ~$15B (2027) [5] |
-| Buybacks, then issuance | Bought back $26.26B in 2025 (adjusted closes Jan–Sep 2025: $482–787 [W]); none since [2][W]. 2026-10-27: $25B Class A forward sale at $625 plus $12.5B 6.50% mandatory convertible preferred; ~$60B Class C ATM planned [7]. Repurchased and reissued in a similar price range: no evident value created [E] |
+| AI capex | $72.22B (2025), guided $135–145B (2026) [2][5]. FCF $0.78B (Q2 26), −$2.12B (Q3 26) [4][5]. Debt: $15B US notes (2026-11-03), ~€9B euro notes [8]. Returns unproven |
+| Reality Labs | Losses $17.7B (2024), $19.2B (2025) [6]; guided $18–19B (2026), ~$15B (2027) [5] |
+| Buybacks, then issuance | Bought back $26.26B in 2025, at adjusted closes of $482–787 (Jan–Sep 2025); none since [2][W]. On 2026-10-27, sold $25B of Class A forward at $625 plus $12.5B of 6.50% mandatory convertible preferred; a ~$60B Class C ATM is planned [7]. Repurchased and reissued in a similar price range, so no evident value [E] |
 | Dividend | $0.525/quarter at every 2026 declaration through 2026-12-03; not raised [9] |
-| Talent and M&A | Scale AI stake of 49% for $14.3B (2025-06-13); outcome unproven [10]. Pay is the "second-largest contributor to total expense growth, driven by investments in technical talent" [2]. ~8,000 layoffs in May 2026 [22]; headcount 66,775 at 2026-09-30, −15% YoY [5] |
-| SBC and dilution | SBC $20.43B (2025) vs $16.69B (2024). Class A+B shares fell only from 2,534M to 2,530M during 2025, so buybacks merely offset SBC [11][C]. Diluted shares 2,562M (Q4 25) → 2,573M (Q3 26) [W]. The $97.5B raise is ~5.7% of the US$1.697T market value on 2026-12-11 [7][W][C] |
+| Talent and M&A | Scale AI: 49% stake for $14.3B (2025-06-13) [10]. Pay is the "second-largest contributor to total expense growth, driven by investments in technical talent" [2]. ~8,000 layoffs (May 2026) [22]; headcount 66,775 at 2026-09-30, −15% YoY [5] |
+| SBC and dilution | SBC $20.43B (2025) vs $16.69B (2024). Class A+B shares were 2,534M → 2,530M over 2025, so buybacks merely offset SBC [11][C]. Diluted shares 2,562M (Q4 25) → 2,573M (Q3 26) [W]. The $97.5B raise is ~5.7% of the US$1.697T market value on 2026-12-11 [7][W][C] |
 
 ## 3. Governance flags
 
 - **Control:** Zuckerberg holds ~60.6% of votes [12] on ~14% of the economics [13]. He "refused to consider any changes to his voting shares, including sunset provisions" [12].
-- **Board:** 11 of 12 nominees are independent, and each received ≥82% at the 2026-05-27 AGM. A one-vote-per-share proposal drew ~26%; on my arithmetic, that is most of the votes he does not control [13][E].
-- **Class C (declared 2026-10-19; charter effective 2027-01-19):** each A or B share receives one non-voting C share. Meta's filing says this "could substantially prolong the duration of Mr. Zuckerberg's voting control" [14].
+- **Board:** 11 of 12 nominees are independent; each got ≥82% at the 2026-05-27 AGM. One-vote-per-share drew ~26%, most of the votes he does not control [13][E].
+- **Class C (declared 2026-10-19; charter effective 2027-01-19):** one non-voting share per A or B share, which Meta's filing says "could substantially prolong the duration of Mr. Zuckerberg's voting control" [14].
   - It followed his threat to leave California over Prop 40. The special committee said that without it he would "effectively be paying to serve as the Company's chief executive officer while residing in California" [12].
   - Prop 40 failed in November 2026 [15], but the plan stands.
-  - 20% of his Class C would be saleable immediately (~$23.8B, per plaintiffs) [16].
-  - A Delaware Chancery suit is pending; no Class C will be issued before trial, which is proposed for 2027-04-19 [16].
-- **Integrity:** settlement with the state attorneys general over teen harms (2026-08-26), up to ~$18.59B [5][17]. No restatement or abrupt CFO exit found.
+  - 20% of his Class C would be saleable at once (~$23.8B, per plaintiffs) [16].
+  - A Delaware Chancery suit is pending. No issuance before trial, proposed for 2027-04-19 [16].
+- **Integrity:** state attorneys-general settlement over teen harms (2026-08-26), up to ~$18.59B [5][17]. No restatement or abrupt CFO exit found.
 
 ## 4. Insider activity (2026-06-11 to 2026-12-11; all 10b5-1 sales)
 
@@ -62,7 +62,7 @@ Revenue guidance is reliable; cost guidance only drifts up.
 | Zuckerberg entities, incl. CZI Holdings | 2026-09-24 | ~$21.4M; plan adopted 2026-01-31 [18] |
 | R. Kimmitt, director | 2026-08-03 | 500 shares at $561.56 [19] |
 | C. Mahoney, CLO | 2026-11-17 | 1,559 shares at $625 [20] |
-| M. Andreessen, director | Aug–Nov 2026 | $13.0M; a conflicting extraction says $19.2M [18] |
+| M. Andreessen, director | Aug–Nov 2026 | $13.0M (conflicting extraction: $19.2M) [18] |
 
 In the 12 months to 2026-12-08, 11 insiders sold $261.7M and **none bought** [18]. Zuckerberg's sale is under 0.01% of his stake [E]. **Signal: neutral.**
 
