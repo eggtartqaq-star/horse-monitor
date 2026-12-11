@@ -1,0 +1,132 @@
+# Layout (English): answer to the Owner's 11 Dec request to buy META for its AI, one A4 page. 排版師, 2026-12-11.
+# Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
+# Order: 翻譯官 translates the text after each TAB (keep tags, tabs and every "|" divider in B1, B2 and TILE rows) -> Ai 管理層 checks the CRO lines -> CEO renders.
+# Page order: block 1 = what to do now (top block: 8 printed rows incl. banner, tile row and box label); block 2 = what is good; block 3 = why not now;
+#   block 4 = Meta's planned new share; block 5 = if the Owner still wants META later (main points + pointer). No setup or reference on this page.
+# Height estimate (not rendered; 排版師 has no shell). Method calibrated on the rendered 2026-12-11-模型同低估股.pdf, which it puts at 289 mm (page full):
+#   this page is about 275 mm of the 289 mm usable. Run owner_pdf_render.js; it exits 1 if the page overflows.
+#   If it overflows, cut in this order: block 2's G line; then the "Detail" sentence of FOOT; then turn block 3's T line into a G. Never cut a CRO line.
+#
+# NOTES FOR 翻譯官
+# - Terms (glossary first; new ones marked NEW, please add them to knowledge/owner-glossary-yue.md):
+#   "does not recommend ... now" = 唔建議 + 暫時 (glossary). veto = 否決. "can lift the veto" = 可以解除否決: CAN, not will (glossary note). daily close = 收市價.
+#   "US$198 or below" = US$198 或以下. estimate of value = 公司估算嘅價值; per share = 每股. buy signal = 買入訊號.
+#   mid-session = 盤中 (NEW). best case = 最好情況 (NEW). "at any size and in any account" = 買幾多都唔得,用邊個戶口都唔得 (NEW).
+#   building AI data centres = 起 AI 數據中心 (NEW). "the cash its business made" = 業務賺返嚟嘅現金 (NEW; plain words for operating cash flow).
+#   building costs = 建設開支 (NEW). staff share pay = 員工股票薪酬 (NEW). cash flow = 現金流.
+#     Do not print 資本開支, 經營現金流 or 自由現金流: the page deliberately replaces the jargon.
+#   selling new shares = 發新股 (NEW). legal bills = 官司開支 (NEW). young users = 年輕用戶 (NEW). analysts = 分析員.
+#   non-voting share = 冇投票權嘅股 (NEW). 2-for-1 split = 一拆二 (NEW). lawsuit = 官司.
+#   settled cash = 已交收現金. margin account = 孖展戶口. cash account = 現金戶口. "turn margin off" = 關咗孖展 (NEW).
+#   part of a share = 碎股 (NEW). options = 期權 (NEW). "does not get round the veto" = 都避唔開否決 (NEW).
+#   AI stocks = AI 股. "the firm pauses all new AI-stock buys" = AI 股禁止開倉期 (glossary: blackout = 禁止開倉期). results = 業績公佈. trading day = 交易日.
+#   "Rivals find that very hard to match" = 對手好難追. Do not print 護城河: the page replaces "moat".
+#   Main points only = 只列重點. CRO's review of 11 Dec = CRO 12月11日檢討 (as for 4 and 10 Dec). Webull = 微牛.
+# - Copy exactly, untranslated: META, Meta, CRO, AI, and every number and price.
+#   The full list: US$664, US$284, US$198, US$627, US$649.34, US$142, US$99, US$332, US$660.40, 14%, 90%.
+#   "3.6 billion" = 36億 (the only unit change on the page). "about" before a figure = 大約. "2-for-1" = 一拆二. "Jul-Sep" = 7至9月.
+# - Dates and times: 12月10日, 12月11日, 12月21日(星期一), 1月20日(星期三). Hong Kong time first, then New York: 香港時間晚上10點半(紐約早上9點半).
+#   Times in Chinese brackets are fine; they are not English in brackets.
+# - Block 5, second N: the pause ends at the CLOSE of the first full trading day after the results. Do not shorten to "the day after":
+#   a buy during that day is still inside the pause.
+# - Tile labels: at most 13 characters each, or they wrap. Keep the big numbers short: 大約 US$664 / 大約 US$284 / US$198 或以下.
+# - Aim for about 25 characters a line. These lines will run longer; keep each on one printed line (about 34 full-width characters at most),
+#   or split it into two lines with the same tag, but never drop words: block 1 T; block 3 first and second N; block 4 third T; block 5 second N.
+# - Never drop words from: block 1 tiles, C and G; block 3 T "best case"; every row of blocks 4 and 5, including both banners' right-hand text; FOOT.
+#   Shorten block 2's G line first.
+#
+# NOTES FOR Ai 管理層 (CRO mapping; source: reports/risk/2026-12-11-meta-cro.md; line numbers are that file's)
+# - No 「CRO 嘅全部條件」 box. No CRO condition is one the Owner must act on today: the veto is in force and the trigger is 70% below today's price
+#   (CRO :12). The BOX holds the Owner's action (do not place the order), as on the 6 Dec and 11 Dec pages.
+# - VERDICT, stated in full: §1 :8 "VETOED (any size, any account)" -> block 1 C. Binding reason :10 (valuation gate; price above the $627 bull case)
+#   -> block 1 tiles + block 3 T. The margin of safety, -134% against 30% required (:10), is not printed; the tiles show the same gap as prices.
+# - §7 conditions (:62-69), each one QUOTED in plain words or a POINTER:
+#   M-1 (:62) trigger per §1 :12, $99 after a distribution -> QUOTED: block 1 tile 3 + G ("Even at US$198, all the CRO's conditions still apply");
+#     block 4 third T ($99, for either share). Left out of :12, both of which make the page stricter: "or a documented re-rating by 𢦀鳩仔"
+#     (an easier route) and "~$230 at 11.3%" (information only, not a trigger).
+#   M-2 (:63) committee approval and decision record before any ticket -> POINTER (block 5 C + G).
+#   M-3 (:64) new weekly stop; Owner's commitment recorded verbatim; never lowered -> POINTER.
+#   M-4 (:65) sizing formula; below 1 share, no trade; LNW and all holdings disclosed first -> POINTER. Its effect today is stated in block 5's third N
+#     (settled cash below 1 share, :11, :38).
+#   M-5 (:66) cash account or margin disabled -> QUOTED in full: block 5 fourth N, with :5 "margin account".
+#   M-6 (:67) outside E-2/E-3; E-4; limit orders ->
+#     E-2 QUOTED: block 5 first N + G (§2 :16: floor Mon 21 Dec, 22:30 HKT; "a floor, not an entry date" = "the earliest date, not a buy date").
+#     E-3 QUOTED: block 5 second N + G (§2 :17: from the open of Wed 20 Jan until Meta IR confirms the date). The end of the window follows the E-3 definition
+#       (reports/risk/2026-11-17-mu-skhy-style-cro.md :358: "before the close of the first full session after"). "If it comes earlier, the pause starts earlier"
+#       is the stricter side of a moving date; the later side is left out, which keeps 20 Jan binding, as :17 says.
+#     E-4 (1-ATR gap rule, :18) and limit orders only -> POINTER.
+#   M-7 (:68) Mo Peter and Mario filed; CRO re-score >= 40 -> POINTER.
+#   M-8 (:69) no averaging down -> POINTER.
+# - §4 :38 "Fractional shares and options are not routes around the veto" -> block 5 last G, QUOTED in plain words.
+#   The leverage breach (:38, one share at $664 borrows >= $3.60) is carried by block 5's third and fourth N together.
+# - §5 Class C -> block 4. :42 "premise not established" + Delaware suit -> banner right + first T. :45 figures halved, "whichever class is bought"
+#   -> second and third T. :50 "changes the lot size, not the risk ... veto unchanged" -> G.
+#   POINTER: :46 (old stop levels void; no ticket until re-filed), :47 (percentages unchanged; min LNW $2,505 at $99), :48 (A + C = one name), :52 (verify).
+# - §6 :58 "$198 stands until he rules" (it may fall to ~$195): the page prints US$198, today's binding figure, not "about US$198", so it cannot read
+#   as a looser trigger. Block 5's banner says levels can change; detail by POINTER.
+# - POINTER only (whole review, block 5 last G): §3 minimum LNW ($17,893 at $664; $5,009 floor at $198); §4 :35-37 cluster, band and sector; §6 legal;
+#   §8 limit table; §9 score 45. Block 5's banner says "Main points only" and its C line says all the CRO's conditions apply in full,
+#   so the page does not present its lines as the whole test.
+#
+# NUMBER SOURCES (Webull read-only unless stated; the non-Webull figures are search extracts of Meta's own releases)
+# - US$664 (11 Dec, mid-session, not a close) and US$649.34 (10 Dec close): CRO :4; valuation :4; technicals :5.
+# - Value US$284 (12% rate, binding): valuation :11, :50. Best case US$627: valuation :48; CRO :10. Trigger US$198: valuation :14, :79; CRO :12.
+# - After the new share: US$142 and US$99, either class: CRO :45; valuation :80. About US$332 a share: CRO :50 (estimate, half of US$664).
+# - Settled cash US$660.40, margin account, no positions: CRO :5 (Webull read-only, 11 Dec). Less than one share at US$664: CRO :38.
+#   At the 10 Dec close (US$649.34) the cash would cover one share. The line says "at today's price", and block 1's C ("any size") does not depend on it.
+# - Mon 21 Dec, 22:30 HKT: CRO :16 (09:30 ET; December is EST, UTC-5; HKT is UTC+8). Wed 20 Jan 2027: CRO :17. Results date not announced: news :71; CRO :17.
+# - 3.6 billion daily users (3.64B, Sep 2026): moat :40; industry :17. Ad prices +14% (Q3, year on year): moat :45; industry :16.
+#   "Meta says its AI helped": moat :53 (Meta credits its ranking models); industry :62 (the CFO credits ad performance and the economy).
+#   No AI sales of its own: industry :63 ("Direct AI revenue: none disclosed"); news :50.
+# - Jul-Sep building cost above the cash from the business: capex 33.94 vs operating cash flow 32.79, i.e. 104% (financials :86-89;
+#   106% including finance leases, industry :68). "Building AI data centres" is the plain gloss for capex, which the sources call AI capex (management :40).
+# - Cash flow negative this year after staff share pay: Jan-Sep 2026 free cash flow after stock pay, -US$7.2B (financials :12).
+# - New shares and borrowing: financials :9, :107-112; news :28-32. Legal bills, harm to young users, more trials: regulatory :11-12, :39-40; financials :48.
+# - 90% of analysts say buy: 57 of 63 (sentiment :8; Webull rating file, 10 Dec). "Good news expected": sentiment :28-33.
+# - "Already counts on it" (block 1, the CEO's wording): price above the firm's best case (valuation :48; CRO :10); US$664 needs the base case at an 8.2% rate
+#   (valuation :57); "Meta's AI has potential" is the Street's consensus view (sentiment :33). Block 3's T line carries the evidence.
+# - Non-voting share, 2-for-1, not confirmed, lawsuit: CRO :42; news :70, :73; management :51-55.
+
+B1	Buy META for its AI? | Answer, 11 Dec
+LEAD	The firm does not recommend buying META now.
+T	A strong business with real AI potential, but today's price already counts on it.
+TILE	META, 11 Dec, mid-session | about US$664
+TILE	The firm's estimate of value, per share | about US$284
+TILE	Daily close that can lift the veto | US$198 or below
+C	The CRO has vetoed META, at any size and in any account.
+G	Even at US$198, all the CRO's conditions still apply. It is not a buy signal.
+BOX	What you need to do
+N	Do not place the META order for now. Nothing else to do.
+ENDBOX
+
+B2	What is good about Meta? | Meta's own figures, Jul-Sep 2026
+T	About 3.6 billion people use its apps every day. Rivals find that very hard to match.
+T	Its ad prices rose 14% in a year. Meta says its AI helped.
+G	So its AI earns money through the ads. Meta reports no AI sales of its own yet.
+
+B2	So why not buy now? | Webull: US$649.34 at the 10 Dec close
+T	Today's price is above even the firm's best case, about US$627.
+N	In Jul-Sep, building AI data centres cost more than all the cash its business made.
+N	So far this year, after building costs and staff share pay, its cash flow is negative.
+N	It is selling new shares and borrowing to pay for the building.
+N	It faces big legal bills over harm to young users, with more trials ahead.
+N	90% of analysts already say buy, so the good news is already expected.
+
+B2	Does Meta's planned new share change this? | Not confirmed. A lawsuit may delay it.
+T	Meta plans one new non-voting share for each share. It works like a 2-for-1 split.
+T	If it happens, the firm's value becomes about US$142 a share.
+T	The veto could then lift only at a daily close of US$99 or below, for either share.
+G	One share would then cost about US$332, within your cash. That does not lift the veto.
+
+B2	What if you still want META later? | Main points only. Levels and dates can change.
+N	No buying before Mon 21 Dec, 10:30 pm HK time (9:30 am New York).
+G	Until then the firm pauses all new AI-stock buys. It is the earliest date, not a buy date.
+N	From Wed 20 Jan, no META buys until the first full trading day after its results has closed.
+G	Its results date is not announced yet. If it comes earlier, the pause starts earlier.
+N	Your settled cash, US$660.40, is less than one share at today's price.
+N	Your Webull account is a margin account. Use a cash account, or turn margin off.
+G	Buying part of a share, or options, does not get round the veto.
+C	All the CRO's conditions apply, in full.
+G	Full text: the CRO's review of 11 Dec. Ask, and the AI will translate it in full.
+
+FOOT	11 Dec 2026. The AI cannot predict prices. Research and decision support, not investment advice. You place every order; the AI places none. Detail: the 11 Dec META reports and CRO review.
