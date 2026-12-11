@@ -14,6 +14,10 @@ ai:
             #   If the Owner overrides: CRO §6 A-1..A-10 + 6 Dec addendum apply in full, see
             #   reports/risk/2026-12-04-mrvl-amd-cro-prereview.md (do not paraphrase; L-009).
   - PLTR
+  # QCOM (no watchlist entry; comment only). CRO 2026-12-10 (reports/risk/2026-12-10-value-picks-cro.md §5):
+  #   ADDED TO AI-CLUSTER TIER A (100%) and IN E-2 to the 18 Dec close ("18 Dec supersedes the
+  #   checklist's '~17 Dec'"). Changes the CRO's 17 Nov §4.3 list. Value screen #6, dropped by 𢦀鳩仔
+  #   (one-off tax release). No pipeline. Record: memory/decisions/2026-12-11-value-scan-no-action.md
 
 technology:
   - AAPL    # OWNER HOLDS (disclosed 2026-11-16), COST US$357.60/sh — NOT in the Webull account;
@@ -130,3 +134,28 @@ research:
              # (B)-prong survives the 1260H injunction); Delaware Middletown start-up Q4 2026;
              # next 1260H cycle Jun 2027 for 2269.HK / 2268.HK, neither of which has WuXi
              # AppTec's legal protection
+  # VALUE SCREEN 2026-12-10 (Owner's 10 Dec request: model signal or undervalued names): NO ACTION.
+  #   Model: SPY gate closed, 0 real signals; the 19-name "gate open" list is NOT A SIGNAL.
+  #   Record for all three below: memory/decisions/2026-12-11-value-scan-no-action.md
+  #   TRIGGER for each (CRO §2, verbatim): "a daily close at or below the buy-below in force (§5), or a
+  #   documented re-rating by 𢦀鳩仔", THEN all of CRO §2 incl. the name's own line:
+  #   reports/risk/2026-12-10-value-picks-cro.md L23-39 (do not paraphrase; L-009).
+  #   Buy-below IN FORCE = the 12% figure until the CIO rules in writing (CRO §5 interim, binding);
+  #   the own-beta buy-below does NOT lift the veto meanwhile. Stops below: CRO §2, "a new 老詹 weekly
+  #   stop (today's 265/88/75 and 250/85/72 are void below them)".
+  - INTU  # Screen #5. CRO VETO (51/100), valuation gate. 10 Dec close 279.31 vs central $356 (own beta,
+          #   CoE 9.7%): MoS 21.5% vs 35% required. Fin B+ 74 · Moat narrow, eroding 63 (QuickBooks wide).
+          # IN FORCE: <= ~$188 (12%). Own-beta $231 does not lift the veto in the interim.
+          # Stops (老詹): daily close <265 / weekly close <250. Not AI Tier A/B (CRO §4): moves with software,
+          #   not a hedge. E-3: FQ2 date NOT OBTAINED (est. 2H Feb 2027).
+  - MDT   # Screen #4. CRO VETO (55/100), valuation gate. 10 Dec close 89.86 vs central $84.5 (own beta
+          #   floored 0.80, CoE 8.8%): MoS -6.3% vs 30% required. Fin C+ 57 · Moat narrow, stable 57.
+          # Passed the screen's ROE filter only on the one-off MiniMed gain (ex-gain 9.4% / ~10.3% < 12%).
+          # IN FORCE: <= ~$39 (12%). Own-beta $59 does not lift the veto in the interim.
+          # Stops (老詹): daily close <88 / weekly close <85. Diversifier (beta 0.13). E-3: FQ3 NOT OBTAINED.
+  - WFC   # Screen #3 (rank is an artefact: ranked vs insurers/brokers; value it against banks).
+          # CRO VETO (50/100), valuation gate. 10 Dec close 76.81 vs central $84 (own beta, CoE 9.5%):
+          #   MoS 8.2% vs 35% required. Fin B- 63 · Moat narrow, stable 56.
+          # IN FORCE: <= ~$43 (12%). Own-beta $54 does not lift the veto in the interim.
+          # Stops (老詹): daily close <75 / weekly close <72. E-3: results 14 Jan 2027 (unconfirmed);
+          #   blackout 7 Jan open -> 15 Jan close, next session 19 Jan.

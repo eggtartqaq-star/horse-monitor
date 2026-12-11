@@ -84,7 +84,7 @@ Run on 2026-12-10, after part 1 was committed (`7f1058c`).
 2. **C (Citigroup) fails on EPS.** Webull's snapshot shows `eps_ttm` 0.0000 next to `eps` 6.99, which looks like a data error.
 3. **Percentiles in small groups are coarse.** With 3–6 passing names per sector, a single name can reach 100. That is why four names tie at 100 (OXY, HON, WFC, MDT).
 4. **QCOM is in the shortlist.** It is not in the CRO's 17 Nov §4.3 AI list, so the rule keeps it. But the Owner's checklist lists QCOM among the AI-blackout names. The CRO must rule on its window.
-5. **A filter rewards high leverage.** Debt-to-assets ≤ 0.60 removes many quality names that carry buyback-driven negative or thin equity: AAPL, V, MA, KO, MCD, HD and others. This is a known limit of a balance-sheet ratio, not a finding about those companies.
+5. **The leverage filter penalises buyback-heavy names.** Debt-to-assets ≤ 0.60 removes many quality names that carry buyback-driven negative or thin equity: AAPL, V, MA, KO, MCD, HD and others. This is a known limit of a balance-sheet ratio, not a finding about those companies.
 
 **What the screen shows:** these 8 are cheap **against their sector peers in this list** on earnings and book. It does not show they are below fair value; that is the next step (𢦀鳩仔).
 
