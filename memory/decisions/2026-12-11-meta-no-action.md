@@ -464,6 +464,13 @@ No committee voted, so there is no formal dissent. These are the disagreements a
 ## Updates (append-only, dated)
 
 - 2026-12-11 — Record created by 腦大裝草. In `config/watchlist.yaml`, a comment was added to the existing META line under `technology`. It holds the trigger and a pointer here. No other structure was changed.
+- 2026-12-12 — 腦大裝草 completed the record after the usage-limit stop. The coordinator had committed the partial file as WIP in `b60ec89`. The body above is as written on 11 Dec, including the CRO L76 / L77 citation fix (Open Owner items, 1). Nothing above was rewritten.
+- 2026-12-12 — **Correction by append (Open firm items, "The Owner-facing route is incomplete").**
+  - The line "No Cantonese text, no rendered PDF ... were on disk" was true when it was checked.
+  - It was then overtaken by commit `0ce6447` (11 Dec, 19:18:19 UTC; "Cantonese (翻譯官), rendered to one page; glossary additions (L-009 check pending)"). That commit added `reports/owner-summaries/2026-12-11-meta.txt`, `-meta.html` and `-META.pdf`.
+  - **The Ai 管理層 L-009 check of the META Owner page is still not on disk.** The 11 Dec `owner-page-audit.md` does not mention META.
+  - *Memory-desk grep:* the Cantonese text prints only US$381, US$247, US$623, US$191 and US$123 (L9-33). No superseded figure ($198, $195, $212, $229, $235, $284, $627, $142, $99 or $106) appears in the text or the HTML.
+  - The L-011 concern about the translator's "copy exactly" list is therefore resolved in the printed lines. The L-009 check remains open.
 
 *Limits of the AI:*
 - *The firm cannot predict prices.*

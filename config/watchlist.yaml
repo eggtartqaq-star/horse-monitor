@@ -29,7 +29,19 @@ technology:
             #   (老詹 to confirm by 21 Nov); no adds >$245; 2.4% cap if no stop; no margin.
             # Committee RECOMMENDED. Dated: Epic SCOTUS argument 11 Jan 2027; results late Jan.
   - AMZN
-  - META
+  - META    # /analyze 2026-12-11 (Owner: buy META for its AI models; long-term, research only): NO ACTION.
+            # Record: memory/decisions/2026-12-11-meta-no-action.md. No committee, no ticket.
+            # CRO VETO (any size, any account; 45/100), valuation gate NO. Central $381 at 12% (re-issue b054bb4)
+            #   vs 664 (11 Dec intraday): MoS -74% vs 35% required (菲比斯). Bull case $623.
+            # TRIGGER (CRO file, CEO status note, verbatim): "a daily close <= $247, then §7 in full."
+            #   After a Class C distribution: $123. Conditions M-1..M-8: reports/risk/2026-12-11-meta-cro.md
+            #   §7 + addendum + status note (do not paraphrase; L-009). §1 also names "a documented re-rating
+            #   by 𢦀鳩仔"; the addendum and status note omit it (CRO to confirm).
+            # SUPERSEDED, never quote as triggers: $198 (first issue), $212 (CRO interim), $99/$106 (Class C).
+            # Dates: E-2 (Tier B) to the 18 Dec close; floor Mon 21 Dec 09:30 ET. E-3 from the open of
+            #   Wed 20 Jan 2027 until Meta IR confirms the Q4 date (NOT ANNOUNCED). Class C charter effective
+            #   19 Jan; distribution NOT DATED (Delaware suit; trial proposed 19 Apr 2027).
+            # Webull: margin account; settled cash below 1 share at 664 (CRO §4). 600/555 stops void below them.
   - TSM
   - AVGO
 
