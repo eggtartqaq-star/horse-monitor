@@ -10,7 +10,7 @@
 2. Its AI pays today through ad ranking, not through the models themselves. Its Muse models are credible but not the leaders, and there is no disclosed AI revenue. A model lead is not a moat: open models trail the frontier by about 4 months (Elon Musk, 菲比斯).
 3. Building AI data centres absorbed more than all of the operating cash flow in Q3: capex was 104–106% of it. Nine-month free cash flow after stock pay was −US$7.2B, and Meta has switched from buybacks to issuing shares and borrowing (巴爺爺, Peter).
 4. On the firm's binding 12% rate, the re-issued fair value is **US$381** (range US$345–425). Today's price is 1.74× that, and above the US$623 bull case. The margin-of-safety gate fails by a wide margin (𢦀鳩仔, after the audit re-issue).
-5. The CRO has **vetoed** it at any size. The veto lifts only at a **daily close ≤ US$247** (35% margin, 菲比斯's ruling), and then only with every §7 condition met. Nothing is permitted before 21 Dec, and nothing from about 20 Jan until after the results.
+5. The CRO has **vetoed** it at any size. The veto lifts only at a **daily close ≤ US$247** (35% margin, 菲比斯's ruling), and then only with every §7 condition met. Nothing is permitted before 21 Dec (a floor, not an entry date), and nothing from the open of Wed 20 Jan until the close of the first full session after the results (CRO §2; earlier if the results date is earlier).
 
 ## Where the departments disagree
 
