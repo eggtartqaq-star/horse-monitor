@@ -8,19 +8,18 @@ The numbers reproduce and the NOT COMPUTABLE cells are honest. Five labels overs
 ## Findings
 1. **Reruns reproduce.** Every table figure in Part 1 and Part 2 matches the script output at printed precision. The META model rerun is byte-identical to `val_model_run_reissue.txt`.
 2. **Part 1 beta follows the prereg and the erratum.**
-   - Steps: weekly Mon–Fri closes, OLS, 0.67β + 0.33, floor 0.80.
-   - Only META has 104 weeks: raw 1.601, final 1.403. My ISO-week code agrees; 100- and 103-week windows give 1.41 and 1.40.
-   - Every other bar file on disk, tracked or not, has 300 rows (62 weeks). No hidden longer file; no split jumps.
+   - Weekly Mon–Fri closes, OLS, 0.67β + 0.33, floor 0.80. Only META has 104 weeks (final 1.403); my own code agrees, and 100- and 103-week windows give 1.41 and 1.40.
+   - Every other bar file on disk has 300 rows (62 weeks): no hidden longer file, no split jumps.
    - The 62-week betas feed nothing downstream: Part 2 asserts `used == 104`, META only.
 3. **Part 2.**
-   - **Option A** reproduces all six figures in force within $1. The cited lines and review closes match their sources.
+   - **Option A** reproduces all six figures in force within $1; the cited lines and closes match.
    - **NOT COMPUTABLE cells are honest.** No V is evaluated at any B, C or D rate.
    - **Break-even rates.** I re-solved all 24 r\* (residual < 1e-12). Each is a single root on a monotone curve, so "passes iff rf + 4.75β ≤ r\*" holds. META's 0.31%, −1.42% and 5.34% are correct.
 4. **Commit order.**
    - The prereg was never edited. The erratum changes no criterion and no option.
    - It struck the 52-week line after Part 1. That is stricter, and changes no Part 2 result, because rf alone blocks B and D.
    - The ranking names no stock.
-   - Timeline: ranking 14:26:58, CRO addendum 14:29:21, first Part 2 trace (saved-model bytecode) 14:29:23. This fits "no leak" but cannot prove it.
+   - Ranking 14:26:58, CRO addendum 14:29:21, first Part 2 trace (bytecode) 14:29:23: consistent with no leak, not proof.
 5. **Overstated.**
    - **a. The ranking file's order is superseded.** Its "D, B, C, A" and its reference to VB-1 (since withdrawn) no longer hold.
      - The CRO addendum, filed before Part 2, ranks B above D on guaranteed minimums. Under crux 1, that makes the order **B, D, C, A**.
@@ -34,6 +33,6 @@ The numbers reproduce and the NOT COMPUTABLE cells are honest. Five labels overs
 ## What would make this fail live
 - B and D need a fetched rf and 2-year betas; the 62-week standard errors are 0.20–0.54.
 - AMD's and MRVL's r\* sit 0.3–2.2 points above the 4% terminal growth, so they are very sensitive to it.
-- The rf and Q1 data hosts are still refused from this session (checked 13 Dec).
+- The rf and Q1 hosts are still refused here (13 Dec).
 
 *Research only. The committee and the Owner decide.*
