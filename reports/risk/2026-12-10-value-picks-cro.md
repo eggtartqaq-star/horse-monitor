@@ -95,3 +95,5 @@
 **Not obtained:** LNW, holdings and account types; INTU and MDT dates; MDT stock-based pay; WFC Q4 tangible book.
 
 *Risk arithmetic on past prices, not a forecast. Not financial advice. No agent places orders.*
+
+**Ruling 2026-12-13 — John, CRO (rounding).** A price trigger is the unrounded rule rounded down to the whole dollar, never up, as META $247, MRVL $36 and WFC $43 already are. INTU: daily close ≤ $187 (not $188). MDT: ≤ $38 (not $39). AMD long-term (4 Dec §7): ≤ $74 (not $75; unrounded $74.75–74.83).

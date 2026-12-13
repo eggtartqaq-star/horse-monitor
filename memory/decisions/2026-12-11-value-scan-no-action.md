@@ -451,3 +451,7 @@ All three follow the CRO §2 trigger quoted above: "a **daily close** at or belo
   - No other structure was changed.
 
 *Limits of the AI: the firm cannot predict prices, and its agents share one data pack, so their agreement is consistency, not independent confirmation (`knowledge/ai-limitations.md`). Fair values are models, not forecasts. Research and decision support, not financial advice.*
+
+---
+
+**Correction 2026-12-13 (CEO, per CRO rounding ruling in `reports/risk/2026-12-10-value-picks-cro.md`):** price triggers are the unrounded rule rounded **down** to the whole dollar, never up. INTU: daily close ≤ $187 (not $188). MDT: ≤ $38 (not $39). WFC stays $43. These are 12%-rate triggers; per the CRO's 13 Dec confirmation they lapse as buy triggers if the Owner picks option B or D.

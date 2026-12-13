@@ -8,7 +8,7 @@ ai:
   - AMD     # COMMITTEE 2026-12-06 (MRVL vs AMD, 4 cases): NO CASE APPROVED, no ticket.
             # Record: memory/decisions/2026-12-06-mrvl-amd-review.md
             # LONG-TERM: CRO VETO (42/100), valuation gate. 4 Dec close 451.14 = 3.92x central $115, MoS -292%.
-            #   TRIGGER: entry <= $75 (35%; <= $80 at 菲比斯's 30%). Committee re-review at <= $115.
+            #   TRIGGER: entry <= $74 (35%; rounded down per CRO 13 Dec; <= $80 at 菲比斯's 30%). Committee re-review at <= $115.
             # SWING: REJECTED by committee (CRO approved w/ conditions). NOT a standing trigger: returns to
             #   committee only if the Owner asks, after the 18 Dec close, with LNW disclosed and A-3 resolved.
             #   If the Owner overrides: CRO §6 A-1..A-10 + 6 Dec addendum apply in full, see
@@ -157,13 +157,13 @@ research:
   #   stop (today's 265/88/75 and 250/85/72 are void below them)".
   - INTU  # Screen #5. CRO VETO (51/100), valuation gate. 10 Dec close 279.31 vs central $356 (own beta,
           #   CoE 9.7%): MoS 21.5% vs 35% required. Fin B+ 74 · Moat narrow, eroding 63 (QuickBooks wide).
-          # IN FORCE: <= ~$188 (12%). Own-beta $231 does not lift the veto in the interim.
+          # IN FORCE: daily close <= $187 (12%; rounded down per CRO 13 Dec). Own-beta $231 does not lift the veto in the interim.
           # Stops (老詹): daily close <265 / weekly close <250. Not AI Tier A/B (CRO §4): moves with software,
           #   not a hedge. E-3: FQ2 date NOT OBTAINED (est. 2H Feb 2027).
   - MDT   # Screen #4. CRO VETO (55/100), valuation gate. 10 Dec close 89.86 vs central $84.5 (own beta
           #   floored 0.80, CoE 8.8%): MoS -6.3% vs 30% required. Fin C+ 57 · Moat narrow, stable 57.
           # Passed the screen's ROE filter only on the one-off MiniMed gain (ex-gain 9.4% / ~10.3% < 12%).
-          # IN FORCE: <= ~$39 (12%). Own-beta $59 does not lift the veto in the interim.
+          # IN FORCE: daily close <= $38 (12%; rounded down per CRO 13 Dec). Own-beta $59 does not lift the veto in the interim.
           # Stops (老詹): daily close <88 / weekly close <85. Diversifier (beta 0.13). E-3: FQ3 NOT OBTAINED.
   - WFC   # Screen #3 (rank is an artefact: ranked vs insurers/brokers; value it against banks).
           # CRO VETO (50/100), valuation gate. 10 Dec close 76.81 vs central $84 (own beta, CoE 9.5%):

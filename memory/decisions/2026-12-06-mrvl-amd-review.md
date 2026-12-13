@@ -223,3 +223,7 @@ The chair's text (verdict L58-62), verbatim:
 - 2026-12-06 — Record created by 腦大裝草. The July record got a one-line pointer at its end. The MRVL and AMD comments in `config/watchlist.yaml` now point here.
 
 *Limits of the AI: the firm cannot predict prices, and its agents share one data pack, so their agreement is consistency, not independent confirmation (`knowledge/ai-limitations.md`). Research and decision support, not financial advice.*
+
+---
+
+**Correction 2026-12-13 (CEO, per CRO rounding ruling in `reports/risk/2026-12-10-value-picks-cro.md`):** price triggers are the unrounded rule rounded **down** to the whole dollar, never up. AMD long-term: ≤ $74 (not $75; unrounded $74.75–74.83). MRVL stays $36. These are 12%-rate triggers; per the CRO's 13 Dec confirmation they lapse as buy triggers if the Owner picks option B or D.
