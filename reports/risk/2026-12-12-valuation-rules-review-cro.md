@@ -54,3 +54,5 @@ Re CIO ranking (`4b161f5`). No per-name figures.
 2. **Cushion ranking: B > D > C.** B is higher at narrow (30 v 25) and none/eroding (40 v 25), where permanent loss is likeliest; D only at wide (25 v 20).
 3. **A: FAILS criterion 1.** The test is "can": nothing in A stops a required return below the 10y. Remoteness is not a pass.
 4. **VB-1 withdrawn** (it rested on the ends reading); VB-2 now applies under every option. B's stop can fire above D's floor trigger only at wide moats (d < 6.25%). VR-1, VR-2 stand.
+
+**Confirmation 2026-12-13 — John, CRO.** Confirmed, one correction. The interim's 10 Dec terms (§5) ended it on the CIO's written ruling; my 12 Dec restatement (L3) moved that to the Owner's ruling, which governs; the CIO's paper does not end it. If the Owner picks B or D before the data exists, the interim and every 12% trigger lapse as buy triggers; my veto stands at any price until the first reset is committed, then VR-2. No 12% fallback.
