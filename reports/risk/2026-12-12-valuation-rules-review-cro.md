@@ -45,3 +45,12 @@ No option breaches the limits file; none is vetoed. B needs two compensating rul
 **Risk score:** not applicable (no position).
 
 *Limit of the AI: structural arithmetic, not evidence that any option loses less in practice. Not financial advice.*
+
+## Addendum 2026-12-13 — John, CRO
+
+Re CIO ranking (`4b161f5`). No per-name figures.
+
+1. **The guaranteed minimum per moat class governs**, not the schedule ends. No governing file maps 25–60% to moat classes (Part 1, `5d00fff`), so D guarantees only 25% per class. Discretion within a range is behavioural; this firm counts structural controls. Supersedes my §5 ranking.
+2. **Cushion ranking: B > D > C.** B is higher at narrow (30 v 25) and none/eroding (40 v 25), where permanent loss is likeliest; D only at wide (25 v 20).
+3. **A: FAILS criterion 1.** The test is "can": nothing in A stops a required return below the 10y. Remoteness is not a pass.
+4. **VB-1 withdrawn** (it rested on the ends reading); VB-2 now applies under every option. B's stop can fire above D's floor trigger only at wide moats (d < 6.25%). VR-1, VR-2 stand.
