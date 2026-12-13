@@ -57,3 +57,7 @@ To close: allow home.treasury.gov or fred.stlouisfed.org, and spglobal.com or ss
 7. One file per name by a fixed rule; no stitching.
 
 *Limits: betas are backward-looking estimates and predict nothing. Tom's re-run is an agent review, not independent. Research only; the CIO ranks, the Owner decides.*
+
+---
+
+**Note 2026-12-13 (CEO, per Ai 管理層 audit `reports/committee/2026-12-13-valuation-rules-review-audit.md`, correction 2):** after the erratum `58d363c`, the accurate wording for Q2 is "12% is **not shown to be a cost of capital**". The "hurdle rate" label comes only from the pre-registration's default clause (L16), not from a measurement.

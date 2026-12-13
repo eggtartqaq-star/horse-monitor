@@ -28,3 +28,7 @@ D, if the Owner and 菲比斯 map 25–60% to moat ratings, widening as moats na
 
 ## Research agenda changes
 Add: a permitted rf source reachable here (new pre-registration); the Owner's margin mapping. Hold: Q1 and 2-year betas pending access or Webull re-authorisation.
+
+---
+
+**Note 2026-12-13 (CEO, per Ai 管理層 audit `reports/committee/2026-12-13-valuation-rules-review-audit.md`, correction 1; the body above is left untouched):** superseded by the CRO addendum `45ff387`, which was committed before Part 2. The order is **B, D, C, A**, and VB-1 is withdrawn. See the options paper, §3.

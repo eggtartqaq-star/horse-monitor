@@ -64,3 +64,9 @@ r\* is the rate at which central × (1 − margin) equals the review close: a re
 5. The saved models were run unchanged before the script was written. META's output is byte-identical to the filed run.
 
 *Limits: these are model values, not forecasts; the AI cannot predict prices. Research only: the committee and the Owner decide.*
+
+---
+
+**Note 2026-12-13 (CEO, per Ai 管理層 audit `reports/committee/2026-12-13-valuation-rules-review-audit.md`, correction 3):**
+- **Deviation:** option D is shown at its range ends without the pre-registered add-ons (prereg L27). It has no effect while those cells are NOT COMPUTABLE.
+- **Figures in force:** the "Filed in force" column is superseded by the CRO rounding ruling (`e318ddf`): INTU $187, MDT $38, AMD $74. Triggers round down to the dollar.
