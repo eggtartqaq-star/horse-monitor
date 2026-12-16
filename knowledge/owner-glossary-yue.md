@@ -262,8 +262,8 @@ brackets in the long detail files only. In Owner front pages and PDFs, give no E
 | the last close | 上一個收市價 | |
 | cap on total risk | 總風險上限 | "may risk at most 5% of your total liquid assets" = 最多只可以冒你流動資產淨值5%嘅風險; "all open positions together" = 全部持倉加埋 |
 | environment settings (network) | 你個環境設定入面嘅網絡設定(允許嘅網站) | CEO wording, 13 Dec. "allow <host>" = 加入 <host> (the host names to add) |
-| connector | 連接器 | "sign in to the Webull connector again" = 喺 claude.ai 嘅連接器設定入面重新登入 Webull (CEO wording; Webull is the on-screen name there, 微牛 elsewhere) |
-| read-only | 只讀 | "read-only access" = 只讀權限 |
+| connector | 連接器 | "sign in to the Webull connector again" = 喺 claude.ai 嘅連接器設定入面重新登入 Webull (CEO wording). From 16 Dec (CEO): write "Webull" everywhere on Owner pages, never 微牛, so one app has one name |
+| read-only | 只讀 | "read-only access" = 只讀權限 only when a filed note shows the tool has no order function; otherwise "(只讀)" after the verb (Ai 管理層, 16 Dec) |
 | sign in again | 重新登入 | |
 | company filings | 公司申報文件 | |
 | extra conditions (菲比斯's add-ons) | 附加條件 | |

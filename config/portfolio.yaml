@@ -35,5 +35,5 @@ holdings:
     source: owner_chat
     decision_record: none       # bought by the Owner outside the committee process (rule 2: Owner is final authority)
 
-cash_balance: 1820.40   # USD, estimate: other account ~1,160 (Owner, 16 Dec) + Webull 660.40 (read-only pull 2026-12-11)
+cash_balance: 1820.40   # USD, estimate: other account ~1,160 (Owner, 16 Dec) + Webull 660.40 (read-only pulls 2026-12-11 and 2026-12-16; reports/portfolio/2026-12-16-webull-readonly-log.md)
 liquid_net_worth_usd_approx: 6460   # Owner, 16 Dec: "the Webull account and this account"; estimate until both are verified

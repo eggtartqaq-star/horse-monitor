@@ -1,4 +1,6 @@
 # Layout (English): the Owner's decision on the valuation-rules review, one A4 page. 排版師, 2026-12-13.
+# CEO edit 2026-12-16 (3): the fixes overflowed by 23 px; applied cuts (1) and (2) from lines 8-9 of these notes, in that order.
+# CEO edit 2026-12-16 (2), after Ai 管理層's audit (reports/committee/2026-12-16-rules-review-owner-page-audit.md): row 116 now states the cap's effect on the Owner's QQQ book (CRO 16 Dec :54, :59); row 138 carries the 10 Dec clause in full; footer dated 'updated 16 Dec'; pronouns removed from notes. 2 years of Webull prices confirmed: 520 daily bars, 2024-11-18 to 2026-12-15 (reports/equity/models/2026-12-16-googl-nvda/datapack.md).
 # CEO edit 2026-12-16: the Owner re-signed Webull on 16 Dec (read-only calls verified that day), so rows 117, 146, 148 now say Webull is done; row 135 'His' -> 菲比斯's (no inferred pronouns).
 # Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
 # Order: 翻譯官 translates the text after each TAB (keep tags, tabs, every "|" divider in B1, B2 and TILE rows, and every <<host>> exactly) -> Ai 管理層 checks the CRO lines -> CEO renders.
@@ -44,10 +46,10 @@
 # - Never drop words from: block 1 (every row); block 2 both G lines after the options, and the INTU G line; every row of block 3; FOOT's sentences before "Detail".
 #
 # NOTES FOR THE CEO (before rendering)
-# - I do not know the exact labels on the Owner's screen for "environment settings" and the "Webull connector". If he sees English labels, print them as they appear
+# - I do not know the exact labels on the Owner's screen for "environment settings" and the "Webull connector". If the Owner sees English labels, print them as they appear
 #   (the 27 Nov exception for menu labels) and tell 翻譯官. Otherwise use 環境設定 and 微牛連接器. Which menu and which field go in the checklist, not on this page.
-# - The grey boxes assume he types the host names into an allowed-domains list. If the setting is a toggle or a pick-list, drop the << >> and print the names as plain text.
-# - This page supersedes block 3 of the 11 Dec model-and-value page ("Until he [the CIO] rules in writing ..."). Box G 1 says so in plain words.
+# - The grey boxes assume the Owner types the host names into an allowed-domains list. If the setting is a toggle or a pick-list, drop the << >> and print the names as plain text.
+# - This page supersedes block 3 of the 11 Dec model-and-value page ("Until [the CIO] rules in writing ..."). Box G 1 says so in plain words.
 # - I wrote "a bigger discount" where the brief said "safer" (block 1, first T). B's rate is below 12% for beta under about 1.5 (audit F9), so "safer" without a qualifier overstates.
 #   The CRO's ranking measures the discount, and block 2's second G line states the trade-off.
 #
@@ -86,11 +88,11 @@
 # - F9 (:28): B is below D at a strong lead (block 2, first G); B and D lower the rate below 12% for beta under about 1.5 (block 2, second G).
 #   "B's 20/30/40% is as unsourced as 25-60% until the Owner rules" -> POINTER (options paper :38). Not printed, for space.
 # - Unanimity (options paper :56; belief 5) -> FOOT: "Its agents all back B, but they share the same inputs, so this is not independent agreement."
-# - 菲比斯's two conditions (his file :11-15) -> block 3's first two G lines, in plain words. His proposed test ("after-tax ROIC or gross margin down over the last two reported years,
-#   or measured share loss") -> POINTER. It is not final: 菲比斯 drafts the exact wording for the Owner (options paper :53, :60). The META example (his :14) -> POINTER.
+# - 菲比斯's two conditions (菲比斯's file :11-15) -> block 3's first two G lines, in plain words. 菲比斯's proposed test ("after-tax ROIC or gross margin down over the last two reported years,
+#   or measured share loss") -> POINTER. It is not final: 菲比斯 drafts the exact wording for the Owner (options paper :53, :60). The META example (菲比斯's :14) -> POINTER.
 #
 # NUMBER SOURCES
-# - B: 20/30/40% (prereg :23; options paper :21, :31). "Or more": 菲比斯's add-ons only raise the margin (his :15; prereg :27). Rate = 10y + beta x 4.75% (prereg :13-15).
+# - B: 20/30/40% (prereg :23; options paper :21, :31). "Or more": 菲比斯's add-ons only raise the margin (菲比斯's :15; prereg :27). Rate = 10y + beta x 4.75% (prereg :13-15).
 # - A: 12%, 25-60% (prereg :22). D: as B, 25-60% (prereg :25). C: 2/3/4 points over the higher market reading, and at least 10y + 3 (prereg :24; ranking :6).
 #   C's "at least 10y + 3" floor is not printed: it describes C and is not a condition.
 # - Guaranteed minimum of 25% for A and D; 20 v 25 at a strong lead: CRO :53-54, :43.
@@ -114,7 +116,7 @@ T	Where losses are likeliest, it asks for a bigger discount than today's rule.
 T	Today's rule fails the safety test: its 12% could end up below the 10-year US government bond rate.
 BOX	What you need to decide
 N	Pick an option; the firm recommends B — no deadline (about 5 minutes).
-N	Approve a 5% cap on total risk; it changes nothing today — no deadline (about 2 minutes).
+N	Approve a 5% cap on total risk; with your QQQ it leaves less than one 1%-risk trade (CRO, 16 Dec; estimate) — no deadline (about 2 minutes).
 N	Allow the data B needs; Webull is already done — no deadline (about 5 minutes).
 ENDBOX
 AMBER	Pick B now, and the firm can recommend no buys until B's first figures are filed.
@@ -127,8 +129,7 @@ N	A, today's rule: 12% for every stock; 25% to 60% below value.
 G	For a strong lead, B asks less: 20%. With no written rule, A and D promise only 25% at any lead.
 G	Against B: at recent bond rates, it asks less than 12% of any stock that swings less than about 1.5 times the market.
 T	Under A or B: most likely still nothing to buy among the six stocks reviewed.
-T	Under D: INTU might pass.
-G	Only at D's lowest discount, 25%, and if it swings about 0.9 times the market or less (so far: 0.84, over 62 weeks).
+G	Under D, INTU might pass, but only at D's lowest discount, 25%, and if it swings about 0.9 times the market or less (so far: 0.84, over 62 weeks).
 
 B2	What exactly are you deciding? | Three decisions. No deadline.
 N	Which option. The firm recommends B, with 菲比斯's two conditions:
@@ -136,7 +137,7 @@ G	A written test for when a lead counts as shrinking. 菲比斯 drafts it for yo
 G	菲比斯's extra conditions stay. They only ever raise a discount, and each report lists them.
 BOX	The CRO's ruling of 13 Dec, in full
 T	Today's 12% buy prices stay in force until you rule.
-G	Not until the CIO's written ruling: on 12 Dec the CRO made it yours, and that governs. The CIO's paper does not end them.
+G	The 10 Dec terms ended them on the CIO's written ruling. On 12 Dec the CRO made that your ruling, and that governs. The CIO's paper does not end them.
 T	Pick B or D before their data exists, and no 12% price counts as a buy price any more.
 T	The CRO's veto then holds at any price, until the first new figures are filed.
 G	Then the latest filed figures set the buy price. They are re-set every three months, so a buy price can move while the stock stands still. A re-set that lifts a buy price to or above the last close needs a new ruling from the CRO first.
@@ -148,4 +149,4 @@ T	Webull: done. You signed in again on 16 Dec, so its 2 years of prices can be r
 G	Optional: <<sec.gov>>, so the firm can check each lead label against company filings.
 G	Without the bond rate, B can never be worked out.
 
-FOOT	13 Dec 2026. The AI cannot predict prices. Its agents all back B, but they share the same inputs, so this is not independent agreement. No option is shown to earn more. Research and decision support, not investment advice. You place every order; the AI places none. Detail, and the CRO's other rules in full: the 13 Dec options paper and the CRO's ruling of 12 Dec.
+FOOT	13 Dec 2026, updated 16 Dec. The AI cannot predict prices. Its agents all back B, but they share the same inputs, so this is not independent agreement. No option is shown to earn more. Research and decision support, not investment advice. You place every order; the AI places none. Full text: the 13 Dec options paper and the CRO's ruling.
