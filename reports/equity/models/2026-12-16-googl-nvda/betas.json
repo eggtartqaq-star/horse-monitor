@@ -1,0 +1,32 @@
+{
+ "GOOGL": {
+  "first": "2024-11-18",
+  "last": "2026-12-15",
+  "last_close": 262.57,
+  "weeks": 108,
+  "beta_raw": 1.246,
+  "beta_blume": 1.165,
+  "corr": 0.596,
+  "ann_vol_weekly": 0.344
+ },
+ "NVDA": {
+  "first": "2024-11-18",
+  "last": "2026-12-15",
+  "last_close": 119.22,
+  "weeks": 108,
+  "beta_raw": 2.043,
+  "beta_blume": 1.698,
+  "corr": 0.724,
+  "ann_vol_weekly": 0.464
+ },
+ "QQQ": {
+  "first": "2024-11-18",
+  "last": "2026-12-15",
+  "last_close": 626.53,
+  "weeks": 108,
+  "beta_raw": 1.268,
+  "beta_blume": 1.179,
+  "corr": 0.951,
+  "ann_vol_weekly": 0.219
+ }
+}
