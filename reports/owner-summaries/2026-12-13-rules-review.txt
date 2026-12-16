@@ -1,0 +1,50 @@
+# 翻譯官, 2026-12-16. Cantonese of reports/owner-summaries/2026-12-13-rules-review-en.txt (排版師's layout). Lines starting with # are never printed.
+# Source row = this row + 100. Every tag, tab, "|" and <<host>> kept; no row split or added. CEO answers applied: row 45 environment label, row 46 connector label (Webull kept as the on-screen name), 大約 on every minute estimate.
+# "discount" = 折扣 in every place (rows 12, 24, 26, 30, 35). In block 2 "a return" = 要求嘅回報, so it cannot read as the return a stock earns.
+# Width estimates (not rendered): row 8 LEAD about 36 of about 37 full-width; row 38 box G about 43 of about 44; row 30 G about 45 of about 47. Row 45 runs about 47 with the two grey boxes and will wrap to 2 printed lines.
+# The ranked N rows (22-25) and the decision N rows (33, 44, 45) are not split: a split N row would renumber the ranking or show four decisions under "三個決定".
+
+B1	要唔要改公司嘅估值規則? | 要你決定,12月13日
+LEAD	公司建議方案 B:要求嘅回報按每隻股量度到嘅風險定,股價亦要低過價值咁多:
+TILE	對手好難追 | 20% 或以上
+TILE	比對手有啲領先 | 30% 或以上
+TILE	冇領先,或者領先緊縮細 | 40% 或以上
+T	喺最易蝕錢嘅情況,B 要求嘅折扣比而家嘅規則大。
+T	而家嘅規則過唔到安全測試:佢嘅12%有可能低過美國10年期國債息率。
+BOX	你要決定
+N	揀一個方案;公司建議 B —— 冇死線(大約 5 分鐘)
+N	批准 5% 嘅總風險上限;今日乜都唔會變 —— 冇死線(大約 2 分鐘)
+N	允許 B 需要嘅數據,同埋重新登入微牛 —— 冇死線(大約 10 分鐘)
+ENDBOX
+AMBER	而家揀 B 嘅話,B 嘅第一批數字存檔之前,公司唔可以建議買任何股。
+
+B2	四個方案係咩? | 由好到差排列。按最初嘅寫法,安全測試淨係 B 同 D 過關。
+N	B:要求嘅回報按每隻股嘅股價相對大市嘅波動定;低過價值20%、30%或40%。
+N	D:要求嘅回報同 B 一樣;低過價值25%至60%,冇書面規則講明用幾多。
+N	C:要求嘅回報比成個大市嘅預期回報高2至4個百分點;冇另外嘅折扣。
+N	A,而家嘅規則:每隻股都用12%;低過價值25%至60%。
+G	對手好難追嘅股,B 要求嘅折扣少啲:20%。冇書面規則,A 同 D 喺任何領先程度,都淨係保證25%。
+G	對 B 不利嘅一點:按最近嘅國債息率,股價波動少過大市嘅大約1.5倍嘅股,B 要求嘅回報都低過12%。
+T	用 A 或者 B:檢討過嘅六隻股,好大機會仍然冇一隻可以買。
+T	用 D:INTU 可能過關。
+G	淨係喺 D 最低嘅折扣25%,而且佢嘅波動要係大市嘅大約0.9倍或以下(至今:0.84,計62個星期)。
+
+B2	你具體要決定啲咩? | 三個決定。冇死線。
+N	揀邊個方案。公司建議 B,加埋菲比斯嘅兩個條件:
+G	一個書面測試,講明幾時算係領先緊縮細。菲比斯幫你起草;公司嘅審核員檢查每個領先評級。
+G	菲比斯嘅附加條件繼續保留。佢哋只會提高折扣,而且每份報告都會列出。
+BOX	CRO 12月13日嘅裁決全文
+T	而家用12%計嘅買入價位,繼續有效,直至你決定為止。
+G	唔係到 CIO 書面決定為止:12月12日 CRO 改為由你決定,以此為準。CIO 份文件唔會終止佢哋。
+T	數據未有就揀 B 或者 D,所有用12%計嘅價位都唔再當係買入價位。
+T	到時,CRO 嘅否決去到咩價都唔會解除,直至第一批新數字存檔為止。
+G	之後,由最新存檔嘅數字定買入價位。數字每三個月重新計一次,所以股價唔郁,買入價位都可能會變。如果一次重新計令買入價位升到等於或高過上一個收市價,要先有 CRO 重新裁決。
+T	唔會退返用12%。
+ENDBOX
+N	批准總風險上限:全部持倉加埋,最多只可以冒你流動資產淨值5%嘅風險。
+N	喺你個環境設定入面嘅網絡設定(允許嘅網站),加入 <<home.treasury.gov>> 或者 <<fred.stlouisfed.org>>。
+T	然後喺 claude.ai 嘅連接器設定入面重新登入 Webull,用只讀權限。
+G	可選:<<sec.gov>>,等公司可以用公司申報文件核對每個領先評級。
+G	冇國債息率同微牛嘅2年股價,B 永遠都計唔到。
+
+FOOT	2026年12月13日。AI 預測唔到價錢。AI 嘅各個角色都支持 B,但佢哋用嘅資料都係同一批,所以唔算獨立嘅共識。冇證據顯示任何一個方案賺得多啲。研究同決策支援,唔係投資建議。每一張單都由你自己落,AI 一張都唔會落。詳情,同埋 CRO 其他規則嘅全文:12月13日嘅方案文件,同 CRO 12月12日嘅裁決。

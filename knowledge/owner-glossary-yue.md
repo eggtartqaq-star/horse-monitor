@@ -220,7 +220,7 @@ brackets in the long detail files only. In Owner front pages and PDFs, give no E
 | apps (Meta's) | App | as in 電腦待辦清單 (「模擬盤嘅 App」) |
 | "turn margin off" | 關咗孖展 | |
 | part of a share (fractional share) | 唔夠一股嘅碎股 | 碎股 alone can read as a Hong Kong odd lot; always gloss it |
-| options | 期權 | |
+| options | 期權 | traded options only. A choice ("option B") = 方案: see 2026-12-16 |
 | "does not get round the veto" | 都避唔開否決 | |
 | "the firm pauses all new AI-stock buys" (front pages) | 公司暫停買入任何 AI 股 | plain words for the E-2 window. 禁止開倉期 can read as new positions only; the English also covers adding to a holding |
 | results pause / "the pause" | 暫停期 | "until the first full trading day after its results has closed" = 要到業績公佈後第一個完整交易日收市先結束. Never shorten to 業績後一日 |
@@ -229,3 +229,51 @@ brackets in the long detail files only. In Owner front pages and PDFs, give no E
 | CRO review (11 Dec META) | CRO 12月11日檢討 | as for 4 and 10 Dec |
 | New York (time) | 紐約 | Hong Kong time first: 香港時間晚上10:30(紐約早上9:30). Times stay as digits |
 | "3.6 billion" | 36億 | the only unit change on the META page |
+
+## Added 2026-12-16 (valuation-rules decision brief, `reports/owner-summaries/2026-12-13-rules-review.txt`)
+
+| English | Cantonese | Note |
+|---|---|---|
+| option (a choice: option A, B, C, D) | 方案 | "option B" = 方案 B. **Never 期權**, which means traded options (row above) |
+| options paper (CIO) | 方案文件 | "the 13 Dec options paper" = 12月13日嘅方案文件 |
+| the firm's value test | 公司嘅估值規則 | |
+| safety test | 安全測試 | the firm's first test: protection against permanent loss. "fails" = 過唔到; "pass" = 過關 |
+| required return / "the return it asks of a stock" | 要求嘅回報 | always the full phrase: a bare 回報 can read as the return a stock earns. Don't print 折現率、資本成本 or 貝他 on front pages |
+| measured risk | 量度到嘅風險 | |
+| how much a stock swings against the market | 股價相對大市嘅波動 | "0.9 times the market" = 大市嘅0.9倍; "about 1.5 times" = 大市嘅大約1.5倍 |
+| below value | 低過價值 | "20% or more" = 20% 或以上 |
+| discount (how far below value) | 折扣 | chosen over 折讓; one word in every place on a page |
+| lead over rivals (replaces "moat") | 領先對手 | strong lead = 對手好難追; some lead = 比對手有啲領先; "no lead, or a shrinking one" = 冇領先,或者領先緊縮細; "counts as shrinking" = 算係領先緊縮細. Don't print 護城河、闊 or 窄 |
+| lead label (菲比斯's rating) | 領先評級 | |
+| where losses are likeliest | 最易蝕錢嘅情況 | |
+| 10-year US government bond rate | 美國10年期國債息率 | "bond rate" = 國債息率; "at recent bond rates" = 按最近嘅國債息率 |
+| percentage points | 百分點 | "2 to 4 points" = 2至4個百分點 |
+| buy price (valuation level) | 買入價位 | see "price level" = 價位. **Never 買入訊號**: it is not a signal |
+| stay in force | 繼續有效 | |
+| "no 12% price counts as a buy price any more" | 所有用12%計嘅價位都唔再當係買入價位 | keeps "as buy prices": they lapse as buy prices, not as figures |
+| "no falling back to 12%" | 唔會退返用12% | |
+| ruling (CRO) | 裁決 | "a new ruling from the CRO" = CRO 重新裁決; "in full" (box label) = 全文 |
+| "that governs" | 以此為準 | |
+| the CIO's paper | CIO 份文件 | "the CIO's written ruling" = CIO 書面決定 (row "rule in writing" above) |
+| "holds at any price" (veto) | 去到咩價都唔會解除 | |
+| filed (figures) | 存檔 | "first figures" = 第一批數字 |
+| re-set (quarterly) | 重新計 | "every three months" = 每三個月 |
+| "stands still" (price) | 唔郁 | |
+| the last close | 上一個收市價 | |
+| cap on total risk | 總風險上限 | "may risk at most 5% of your total liquid assets" = 最多只可以冒你流動資產淨值5%嘅風險; "all open positions together" = 全部持倉加埋 |
+| environment settings (network) | 你個環境設定入面嘅網絡設定(允許嘅網站) | CEO wording, 13 Dec. "allow <host>" = 加入 <host> (the host names to add) |
+| connector | 連接器 | "sign in to the Webull connector again" = 喺 claude.ai 嘅連接器設定入面重新登入 Webull (CEO wording; Webull is the on-screen name there, 微牛 elsewhere) |
+| read-only | 只讀 | "read-only access" = 只讀權限 |
+| sign in again | 重新登入 | |
+| company filings | 公司申報文件 | |
+| extra conditions (菲比斯's add-ons) | 附加條件 | |
+| the firm's auditor | 公司嘅審核員 | |
+| drafts | 起草 | |
+| "as first written" | 按最初嘅寫法 | |
+| "best first" | 由好到差排列 | |
+| "might pass" | 可能過關 | |
+| most likely | 好大機會 | |
+| Optional | 可選 | |
+| the AI's agents | AI 嘅各個角色 | |
+| "not independent agreement" | 唔算獨立嘅共識 | |
+| "No option is shown to earn more" | 冇證據顯示任何一個方案賺得多啲 | |
