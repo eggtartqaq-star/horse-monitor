@@ -24,9 +24,16 @@ rebalance_cadence: quarterly
 #     cost_basis: 0.00        # per share
 #     opened: 2026-01-01
 #     decision_record: memory/decisions/YYYY-MM-DD-nvda-long.md
-holdings: []            # 2026-12-04: AVGO (2 sh) sold by the Owner at 330.22; no open positions
-                        # (Webull read-only pull 2026-12-04; memory/decisions/2026-11-24-swing-v66-release.md)
+# 2026-12-16: OWNER-PROVIDED (chat, not broker-verified). The Owner's investable money is the Webull
+# account plus one other account; everything else is living expenses and is NOT investable.
+# The other account is a margin account whose app cannot disable margin for US stocks (Owner, 16 Dec).
+holdings:
+  - ticker: QQQ
+    sleeve: etf
+    value_usd_approx: 4640      # Owner: ~80% of ~US$5,800 in the other account (estimate; shares and cost not given)
+    as_of: 2026-12-16
+    source: owner_chat
+    decision_record: none       # bought by the Owner outside the committee process (rule 2: Owner is final authority)
 
-cash_balance: 660.40    # USD, WEBULL ONLY (read-only pull 2026-12-04; 660.42 unsettled, settled -0.02).
-                        # Other brokers unknown: the Owner's total liquid assets (LNW) has not been
-                        # disclosed, so every percentage limit is still a fraction of an unknown NAV.
+cash_balance: 1820.40   # USD, estimate: other account ~1,160 (Owner, 16 Dec) + Webull 660.40 (read-only pull 2026-12-11)
+liquid_net_worth_usd_approx: 6460   # Owner, 16 Dec: "the Webull account and this account"; estimate until both are verified
