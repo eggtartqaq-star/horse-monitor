@@ -1,4 +1,5 @@
 # Layout (English): the Owner's decision on the valuation-rules review, one A4 page. 排版師, 2026-12-13.
+# CEO edit 2026-12-16: the Owner re-signed Webull on 16 Dec (read-only calls verified that day), so rows 117, 146, 148 now say Webull is done; row 135 'His' -> 菲比斯's (no inferred pronouns).
 # Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
 # Order: 翻譯官 translates the text after each TAB (keep tags, tabs, every "|" divider in B1, B2 and TILE rows, and every <<host>> exactly) -> Ai 管理層 checks the CRO lines -> CEO renders.
 # Page order: block 1 = what to decide now (top block: 10 printed rows incl. banner, tile row, box label and warning); block 2 = the four options, ranked, and what each would change;
@@ -114,7 +115,7 @@ T	Today's rule fails the safety test: its 12% could end up below the 10-year US 
 BOX	What you need to decide
 N	Pick an option; the firm recommends B — no deadline (about 5 minutes).
 N	Approve a 5% cap on total risk; it changes nothing today — no deadline (about 2 minutes).
-N	Allow the data B needs, and sign in to Webull again — no deadline (about 10 minutes).
+N	Allow the data B needs; Webull is already done — no deadline (about 5 minutes).
 ENDBOX
 AMBER	Pick B now, and the firm can recommend no buys until B's first figures are filed.
 
@@ -132,7 +133,7 @@ G	Only at D's lowest discount, 25%, and if it swings about 0.9 times the market 
 B2	What exactly are you deciding? | Three decisions. No deadline.
 N	Which option. The firm recommends B, with 菲比斯's two conditions:
 G	A written test for when a lead counts as shrinking. 菲比斯 drafts it for you; the firm's auditor checks each label.
-G	His extra conditions stay. They only ever raise a discount, and each report lists them.
+G	菲比斯's extra conditions stay. They only ever raise a discount, and each report lists them.
 BOX	The CRO's ruling of 13 Dec, in full
 T	Today's 12% buy prices stay in force until you rule.
 G	Not until the CIO's written ruling: on 12 Dec the CRO made it yours, and that governs. The CIO's paper does not end them.
@@ -143,8 +144,8 @@ T	There is no falling back to 12%.
 ENDBOX
 N	Approve the cap: all open positions together may risk at most 5% of your total liquid assets.
 N	In your environment settings, allow <<home.treasury.gov>> or <<fred.stlouisfed.org>>.
-T	Then sign in to the Webull connector again, read-only.
+T	Webull: done. You signed in again on 16 Dec, so its 2 years of prices can be read, read-only.
 G	Optional: <<sec.gov>>, so the firm can check each lead label against company filings.
-G	Without the bond rate and Webull's 2 years of prices, B can never be worked out.
+G	Without the bond rate, B can never be worked out.
 
 FOOT	13 Dec 2026. The AI cannot predict prices. Its agents all back B, but they share the same inputs, so this is not independent agreement. No option is shown to earn more. Research and decision support, not investment advice. You place every order; the AI places none. Detail, and the CRO's other rules in full: the 13 Dec options paper and the CRO's ruling of 12 Dec.

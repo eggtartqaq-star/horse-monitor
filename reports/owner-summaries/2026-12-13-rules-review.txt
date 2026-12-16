@@ -1,3 +1,4 @@
+# CEO edit 2026-12-16, after 翻譯官's hand-off: rows 17, 46, 48 follow the English edit (Webull re-signed 16 Dec); this also settles 翻譯官's queries 1 and 2 (微牛/Webull now only 'Webull'). Query 3 (row 47 公司申報文件) kept.
 # 翻譯官, 2026-12-16. Cantonese of reports/owner-summaries/2026-12-13-rules-review-en.txt (排版師's layout). Lines starting with # are never printed.
 # Source row = this row + 100. Every tag, tab, "|" and <<host>> kept; no row split or added. CEO answers applied: row 45 environment label, row 46 connector label (Webull kept as the on-screen name), 大約 on every minute estimate.
 # "discount" = 折扣 in every place (rows 12, 24, 26, 30, 35). In block 2 "a return" = 要求嘅回報, so it cannot read as the return a stock earns.
@@ -14,7 +15,7 @@ T	而家嘅規則過唔到安全測試:佢嘅12%有可能低過美國10年期國
 BOX	你要決定
 N	揀一個方案;公司建議 B —— 冇死線(大約 5 分鐘)
 N	批准 5% 嘅總風險上限;今日乜都唔會變 —— 冇死線(大約 2 分鐘)
-N	允許 B 需要嘅數據,同埋重新登入微牛 —— 冇死線(大約 10 分鐘)
+N	允許 B 需要嘅數據;Webull 已經搞掂 —— 冇死線(大約 5 分鐘)
 ENDBOX
 AMBER	而家揀 B 嘅話,B 嘅第一批數字存檔之前,公司唔可以建議買任何股。
 
@@ -43,8 +44,8 @@ T	唔會退返用12%。
 ENDBOX
 N	批准總風險上限:全部持倉加埋,最多只可以冒你流動資產淨值5%嘅風險。
 N	喺你個環境設定入面嘅網絡設定(允許嘅網站),加入 <<home.treasury.gov>> 或者 <<fred.stlouisfed.org>>。
-T	然後喺 claude.ai 嘅連接器設定入面重新登入 Webull,用只讀權限。
+T	Webull:已經搞掂。你12月16日重新登入咗,公司可以用只讀權限讀佢2年嘅股價。
 G	可選:<<sec.gov>>,等公司可以用公司申報文件核對每個領先評級。
-G	冇國債息率同微牛嘅2年股價,B 永遠都計唔到。
+G	冇國債息率,B 永遠都計唔到。
 
 FOOT	2026年12月13日。AI 預測唔到價錢。AI 嘅各個角色都支持 B,但佢哋用嘅資料都係同一批,所以唔算獨立嘅共識。冇證據顯示任何一個方案賺得多啲。研究同決策支援,唔係投資建議。每一張單都由你自己落,AI 一張都唔會落。詳情,同埋 CRO 其他規則嘅全文:12月13日嘅方案文件,同 CRO 12月12日嘅裁決。
