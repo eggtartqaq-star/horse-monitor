@@ -71,3 +71,65 @@ Instrument 85 · stop 10 · valuation 30 (none on file [A]) · event 35 · corre
 *Limit of the AI: arithmetic on Owner estimates, not a forecast. Not financial advice. No agent places orders.*
 
 *CEO note, 2026-12-16, on filing:* (1) neutral wording for the Owner at :25 (the firm infers no pronouns); (2) the drawdown trigger is 1,292 ÷ 4,640 = 27.8% of QQQ, not 27.9%; every other [D] figure re-checked by the CEO and matches (71.8%, 28.2%, 2,261 / 2,379, 646 / 3,994, 55.7%, 27.8%, 48.7%, 13.9%, VaR 1.75%–3.57%, 60.3%, 4.07%, 2.27%); (3) the 23 Dec cure date is the CRO's own judgement, chosen to precede the holiday-thinned sessions, not a date in `config/risk-limits.yaml`.
+
+---
+
+## Addendum 2026-12-17 — John, CRO
+
+**Inputs:** Owner rulings (`memory/decisions/2026-12-17-valuation-option-b.md`; `config/risk-limits.yaml` :13–17); Mo Peter, Mario (`reports/risk/2026-12-16-owner-book-var.md`, `…-stress.md`); 老詹 (`reports/technical/2026-12-16-googl-nvda-qqq-technicals.md`); Tim Cook (`…/2026-12-16-googl-nvda-structure.md`); Webull QQQ top 10, 16 Dec (`reports/equity/models/2026-12-16-googl-nvda/datapack.md`). Book: Owner estimates. [D] = mine.
+
+### A. VB-2 not approved
+
+- **Withdrawn:** the §4 row "Book tail 5% (VB-2)" and, in §4 (d), "VB-2 leaves under one 1% tail". Mario's corrected floor (4.66%, 0.34% left) is information only.
+- **Nothing replaces it.** New trades: `max_risk_per_trade` 1% each [C], and A-8 (4 Dec): "All Tier A/B names together: tail risk ≤ 1% of LNW and cluster ≤ 20% of LNW." Book: drawdown 20% and VaR 3% [C]. I will not re-impose a book-wide tail cap under another name.
+- **No verdict changes.** "No room" for GOOGL/NVDA rests on A-8's cluster term (§C), not on VB-2.
+
+### B. Single name, look-through (approved): **PASS**
+
+- Largest issuer on the top 10: AAPL 8.56% × 71.8% = **6.15% of LNW**. Neither Alphabet line is listed, so each is ≤ 2.98% (the #10 weight): together ≤ 5.96%, **≤ 4.28% of LNW**. No direct holdings [D].
+- It would fail only if one issuer exceeded 13.9% of QQQ; nothing on file shows one above 8.56%. Re-check on the first holdings dated after the reconstitution.
+
+### C. Sector and cluster: 100% defaults (config :14–15)
+
+| Test | 100% default | Top-10 floor [D] | Result |
+|---|---|---|---|
+| Sector 35% | 71.8% | IT 29.79% of QQQ → 21.4% of LNW | **FAIL** at default |
+| Cluster 40% | 71.8% | Tier A/B 29.57% → 21.2% | **FAIL** at default |
+| Band 20% (A-8) | 71.8% | 21.2% | **Over, confirmed by the floor** |
+
+- **Floors.** Tier A/B: MSFT, NVDA, AMZN, MU, META, AMD, AVGO. IT: AAPL, MSFT, NVDA, MU, AMD, AVGO (GICS, own knowledge [A]).
+- **Not applied:** my 16 Dec ceiling (floor + 100% of the unlisted rest) gives a cluster of 60.9%; the config requires full dated holdings, so 100% governs.
+
+### D. VaR and stress (replacing UNDETERMINED)
+
+- **VaR: FAIL by 0.06pp.** Mo Peter's models give 1.49%–3.06%. Recent breaches run 2–3× expectation (Mo Peter §6), so **the highest model governs**: 20-day parametric, 3.06% (US$198). EWMA is 2.62%. All seven pass at QQQ ≤ 70.3% (a trim of about US$96); any §E cure covers it.
+- **Stress (Mario), % of LNW:** worst day, 5 Nov (QQQ −6.49%): 4.66% (US$301); worst 20 days (−13.93%): 10.00%; QQQ −28% to −34%: **20.1–24.4%, through the 20% budget** (at QQQ 35%: 9.8–11.9%).
+- **Drawdown.** The trigger is a QQQ fall of 27.84% from the 16 Dec mark. **The purchase date matters.** If the QQQ was held at the 6 Oct high (762.86, against 626.53 on 15 Dec), the book is already about **13.5%** below its peak, leaving about 6.5pp [D; cash assumed unchanged].
+- **Stop.** 老詹's "weekly close below 589.00 → sell at the next US open" (US$277.94 on US$4,640) meets `stop_required` only once the Owner accepts it in writing. Until then: FAIL.
+
+### E. Timetable and cure (amended)
+
+- **Reconstitution at the 21 Dec open** (Tim Cook): holdings dated before it are void for sector and cluster.
+- **Single-name ruling received:** the "≤ US$646" branch is void.
+- **T-1 (in full):** "Full QQQ holdings with GICS weights, dated 21 Dec 2026 or later, from Invesco or Nasdaq, supplied by the close of Tue 22 Dec. I re-rule within one session. The A-9 band re-ruling remains due by the close of Mon 21 Dec."
+- **T-2 (in full):** "By the close of Wed 23 Dec 2026, QQQ ≤ 35% of LNW (about US$2,261; sell about US$2,379 at the 16 Dec estimates), unless holdings under T-1 show the sector and cluster tests pass at a larger size. Measured on a same-day Futu read-only export."
+- **E-6 unchanged:** a trim is permitted in any session, including 18 Dec.
+
+### F. Funding: A-3 retired at Futu
+
+- **Futu.** Margin cannot be turned off there (Owner, 17 Dec), so A-3 cannot return.
+- **Webull.** Its margin-off option is unverified; if it exists, A-3 applies at Webull.
+- **The config wording.** Not approving my wording creates no exception: under the existing text ("no margin, no borrowed money — hard rule"), a negative balance is borrowed money (17 Nov §5.2). L-4 stands, scoped to the two investable accounts.
+
+**Conditions, in full (amended 17 Dec; binding on Zac and 死潘狗):**
+- **L-1** Buys: shares × limit + US$1 fee buffer ≤ settled USD in that account − its open buy orders. Buying power, margin, unsettled proceeds, provisional deposits and HKD never count. **Sells: quantity ≤ shares held on the same-day pull** (in a margin account an oversell opens a short). Limit orders only.
+- **L-2** Same-session read-only pull before every ticket: cash by currency, debits, positions, open orders. Futu: the Owner runs `scripts/futu_export.py --real` and sends the output. If it does not show USD cash separately, a same-day app screen of the USD line is required, account number hidden. No pull, no ticket.
+- **L-3** Pulls after the fill (every currency ≥ 0) and after settlement (settled USD ≥ 0).
+- **L-4** In the Webull or Futu account, any negative balance, loan, short position or margin interest, of any size, breaches `leverage: none`. It is escalated that day and cured by the close of the next US session (deposit and convert, or sell). No buy ticket goes into either account until a pull shows the cure.
+- **L-5** Each account's monthly statement shows margin interest = 0.
+
+**Limit:** this detects a debit; it does not prevent one. A price fall alone cannot create a Futu debit (Mario §5).
+
+**Risk score (QQQ hold):** 41 → **43** (measurability 25 → 35) [D]. Still not compliant.
+
+*Arithmetic on Owner estimates, not a forecast. Not financial advice. No agent places orders.*
