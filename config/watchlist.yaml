@@ -2,9 +2,22 @@
 # monitor these names. Starter list aligned with the target sleeves — edit freely.
 
 ai:
-  - NVDA
+  - NVDA    # /analyze 2026-12-17 (Owner: full report on Google and Nvidia): NO ACTION. No committee, no ticket.
+            # Record: memory/decisions/2026-12-17-googl-nvda-no-action.md
+            # No buy price under option B until B's first reset is filed; CRO VETO any size any account
+            #   (reports/risk/2026-12-17-googl-nvda-cro.md §1, §6 — do not paraphrase; L-009).
+            # Break-even 10-year yield under B: 0.09% (45% margin; 1.09% at TTM opex ratio, information only).
+            # Also before any review (CEO summary L62): the probes resolved, or quantified.
+            # Stop (老詹), for the record only: weekly close below 108.00.
+            # Dates: E-2 to the 18 Dec close. Q4 date NOT ANNOUNCED.
   - MSFT
-  - GOOGL
+  - GOOGL   # /analyze 2026-12-17 (Owner: full report on Google and Nvidia): NO ACTION. No committee, no ticket.
+            # Record: memory/decisions/2026-12-17-googl-nvda-no-action.md
+            # No buy price under option B until B's first reset is filed; CRO VETO any size any account
+            #   (reports/risk/2026-12-17-googl-nvda-cro.md §1, §6 — do not paraphrase; L-009).
+            # Break-even 10-year yield under B: 0.42% (40% margin).
+            # Stop (老詹), for the record only: weekly close below 249.00.
+            # Dates: E-2 to the 18 Dec close. Q4 date NOT ANNOUNCED.
   - AMD     # COMMITTEE 2026-12-06 (MRVL vs AMD, 4 cases): NO CASE APPROVED, no ticket.
             # Record: memory/decisions/2026-12-06-mrvl-amd-review.md
             # LONG-TERM: CRO VETO (42/100), valuation gate. 4 Dec close 451.14 = 3.92x central $115, MoS -292%.
