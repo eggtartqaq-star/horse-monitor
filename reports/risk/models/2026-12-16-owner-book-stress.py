@@ -11,7 +11,10 @@ Inputs
   reports/equity/models/2026-12-16-googl-nvda/webull/{QQQ,NVDA,SPY}_bars.json
       Webull read-only daily bars, 520 sessions, 2024-11-18 to 2026-12-15,
       result[0].result[], newest first. Older bars are back-adjusted by Webull
-      (non-round prices); used exactly as returned.
+      (non-round prices); used exactly as returned. Single source, not checked
+      against a second feed. Calendar check (17 Dec): every missing weekday is a
+      US market closure; 2026-11-27 (half-day) is present in all four files and
+      2026-11-26 (Thanksgiving) is the closed session.
   Context episode (not in the bars): Nasdaq-100 2022, drawdown of at least 34%
       from highs, per Nasdaq's Q3 2022 commentary
       https://www.nasdaq.com/articles/whats-in-store-for-q4-for-the-nasdaq-100
@@ -143,22 +146,38 @@ def main():
         print(f"(c) worst {n:2d}-session: {r:.4%} close {a} -> {b}; to intraday low {rl:.4%};"
               f" back to start close {rec[0]} ({rec[1]} sessions){extra}")
 
+    # Rank of 20 Nov among all 1-session falls, and the worst prior-close-to-low day
+    one = sorted((c[i] / c[i - 1] - 1, d[i]) for i in range(1, len(c)))
+    rank20 = [x[1] for x in one].index(nov20) + 1
+    print(f"    20 Nov ranks #{rank20} of {len(one)} one-session moves; worst three: "
+          + ", ".join(f"{x[1]} {x[0]:.4%}" for x in one[:3]))
+    cl = min((lo[i] / c[i - 1] - 1, i) for i in range(1, len(c)))
+    cl_rec = recovery(d, c, cl[1], c[cl[1] - 1])
+    print(f"(c') worst prior-close-to-intraday-low: {cl[0]:.4%} on {d[cl[1]]};"
+          f" back to prior close {cl_rec[0]} ({cl_rec[1]} sessions)")
+
     dd, pd_, pc, td, tc, rec, low_dd = max_drawdown(d, c, lo)
     since_trough = recovery(d, c, d.index(td), pc)
     print(f"(d) max drawdown (close): {dd:.4%}  peak {pd_} {pc}  trough {td} {tc};"
-          f" to intraday low {low_dd:.4%}; recovered {rec} ({since_trough[1]} sessions after trough)")
+          f" to intraday low {low_dd:.4%}; recovered {rec} ({since_trough[1]} sessions after trough,"
+          f" {d.index(rec) - d.index(pd_)} after peak)")
     hi = max(range(len(c)), key=lambda k: c[k])
-    print(f"    in-window high close {d[hi]} {c[hi]}; 15 Dec close {c[-1]} = {c[-1] / c[hi] - 1:.4%} below it")
+    tr = min(range(hi, len(c)), key=lambda k: c[k])
+    ep = c[tr] / c[hi] - 1
+    print(f"    open 2026 episode: high close {d[hi]} {c[hi]} -> low close {d[tr]} {c[tr]} = {ep:.4%};"
+          f" 15 Dec close {c[-1]} = {c[-1] / c[hi] - 1:.4%} below the high (not recovered)")
 
     scen = [
         ("(a) 20 Nov-type day", r20),
         ("(a') 20 Nov to intraday low", r20_low),
         ("(b) QQQ -28% (20% trigger)", -0.28),
         (f"(c) worst 1-day {w[1][2]}", w[1][0]),
+        (f"(c') worst close-to-low {d[cl[1]]}", cl[0]),
         (f"(c) worst 5-day {w[5][1]}->{w[5][2]}", w[5][0]),
         (f"(c) worst 20-day {w[20][1]}->{w[20][2]}", w[20][0]),
         (f"(d) max DD {pd_}->{td}", dd),
         (f"(d') max DD to intraday low", low_dd),
+        (f"open episode {d[hi]}->{d[tr]}", ep),
         ("(e) NDX 2022, >=34% (context)", -0.34),
     ]
     print("\nScenario results: loss US$ (% of LNW) | cash % of LNW after | 20% DD trigger")
@@ -176,6 +195,19 @@ def main():
     for name, (q, cash) in BOOKS.items():
         print(f"  {name:24s} {DD_LIMIT * LNW:,.2f} / {q:,.2f} = {DD_LIMIT * LNW / q:.2%}"
               f"   | QQQ to zero = {q / LNW:.2%} of LNW")
+
+    print("\nCRO interim tail floor (VB-2, 5% of LNW) recomputed with the worst 1-day fall on file")
+    for name, (q, cash) in BOOKS.items():
+        print(f"  {name:24s} {q / LNW:.2%} x {-w[1][0]:.4%} = {q / LNW * -w[1][0]:.2%}"
+              f"  (with 20 Nov's 5.67%: {q / LNW * -r20:.2%})")
+
+    print("\nTrim cost proxy: upside forgone on a 23 Nov-type day (QQQ {:+.4%})".format(
+        ret_on(d, c, date(2026, 11, 23))))
+    up = ret_on(d, c, date(2026, 11, 23))
+    for name, (q, cash) in BOOKS.items():
+        print(f"  {name:24s} sold {QQQ_NOW - q:,.2f}; forgone {(QQQ_NOW - q) * up:,.2f}")
+    print(f"\nOne QQQ option contract (100 shares) at the 15 Dec close = {100 * c[-1]:,.2f}"
+          f" = {100 * c[-1] / QQQ_NOW:.1f}x the current QQQ line")
 
 
 if __name__ == "__main__":
