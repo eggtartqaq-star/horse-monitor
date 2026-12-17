@@ -40,3 +40,6 @@ AAPL 8.56 · MSFT 5.61 · NVDA 5.14 · AMZN 4.84 · MU 4.15 · META 3.50 · TSLA
 ## Not available here
 - 10-year Treasury yield (home.treasury.gov, fred.stlouisfed.org blocked): option B's required return cannot be computed; only a break-even yield can.
 - Full QQQ holdings (see above).
+
+## 10-year yield check (CEO, 16 Dec, after the Owner chose B)
+`webull/TNX_snapshot_2026-12-16.json`: Webull read-only snapshot of `TNX` (category US_INDEX), saved as returned. Its `last_trade_time` 1712343594400 is 2024-04-05 21:39:54 UTC, so the feed is stale and is **not** a 10-year source. No 10-year figure enters any valuation.

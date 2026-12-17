@@ -10,6 +10,11 @@ portfolio:
 
 concentration:
   max_single_position: 0.10     # 10% of portfolio per name at cost
+  single_name_measure_at: look_through  # Owner, 17 Dec 2026: a broad index fund (e.g. QQQ) counts by its holdings for
+                                # max_single_position; GOOGL + GOOG are one name. Sector and cluster still count the
+                                # fund 100% until full dated holdings are supplied (CRO 17 Nov §4.3).
+                                # Record: memory/decisions/2026-12-17-valuation-option-b.md. Not approved 17 Dec:
+                                # VB-2 (5% book tail) and the 'no debit in any currency/account' wording for leverage.
   max_single_position_drifted: 0.15  # trim trigger if a winner grows past 15%
   max_sector: 0.35              # per GICS-style sector
   max_correlated_cluster: 0.40  # e.g. total AI-complex exposure across sleeves

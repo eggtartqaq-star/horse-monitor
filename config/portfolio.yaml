@@ -27,6 +27,9 @@ rebalance_cadence: quarterly
 # 2026-12-16: OWNER-PROVIDED (chat, not broker-verified). The Owner's investable money is the Webull
 # account plus one other account; everything else is living expenses and is NOT investable.
 # The other account is a margin account whose app cannot disable margin for US stocks (Owner, 16 Dec).
+# 17 Dec (Owner): the other account is at Futu; margin account, margin cannot be turned off. No HKEX positions
+#   (the November 6160.HK and 3416.HK holdings are closed; proceeds and dates not given). Funding control for both
+#   accounts: CRO L-1..L-5 (reports/risk/2026-12-16-owner-portfolio-cro.md §3). Read-only check: scripts/futu_export.py --real.
 holdings:
   - ticker: QQQ
     sleeve: etf

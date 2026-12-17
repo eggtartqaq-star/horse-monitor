@@ -225,7 +225,7 @@ def report(t, bars, spy, qqq):
         rs50 = sma(ratio, 50)
         parts = []
         for k in (21, 63, 126, 252):
-            parts.append(f"{k}d stock {pct(cl[-1], cl[-1 - k]):+.2f}% {lab} {pct(ref[bars[-1]['d']], ref[bars[-1 - k]['d']]):+.2f}% rel {pct(ratio[-1], ratio[-1 - k]):+.2f}pp*")
+            parts.append(f"{k}d stock {pct(cl[-1], cl[-1 - k]):+.2f}% {lab} {pct(ref[bars[-1]['d']], ref[bars[-1 - k]['d']]):+.2f}% ratio {pct(ratio[-1], ratio[-1 - k]):+.2f}%")
         rmin_i = min(range(n - 252, n), key=lambda i: ratio[i])
         print(f"RS v {lab}: " + " | ".join(parts))
         print(f"   ratio vs its SMA50 {pct(ratio[-1], rs50[-1]):+.2f}%; 52w ratio low on {bars[rmin_i]['d']} (last is {'AT' if rmin_i == n - 1 else 'not at'} the low; {pct(ratio[-1], ratio[rmin_i]):+.2f}% above)")
@@ -285,6 +285,37 @@ def main():
     print("\nGOOGL closes 230-262 (older shelf):", zone(data["GOOGL"], 230, 262)[-12:])
     print("NVDA closes 105-119 (older shelf):", zone(data["NVDA"], 105, 119)[-12:])
     print("QQQ closes 590-626 last 260 sessions:", [z for z in zone(data["QQQ"][-260:], 590, 626)][-15:])
+    stops(data)
+
+
+# Weekly-close stop levels (老詹's judgement; basis in the report). Arithmetic only.
+STOPS = {"GOOGL": 249.00, "NVDA": 108.00, "QQQ": 589.00}
+QQQ_VALUE_USD = 4640.0  # Owner estimate, config/portfolio.yaml (16 Dec, not broker-verified)
+
+
+def stops(data):
+    print("\n==================== WEEKLY-CLOSE STOPS ====================")
+    for t, lvl in STOPS.items():
+        bars = data[t]
+        last = bars[-1]["c"]
+        W = weekly(bars)
+        wat = atr_wilder(W)
+        k = -2  # last completed week (week of 14 Dec is partial)
+        worst = min(pct(W[i]["c"], W[i - 1]["c"]) for i in range(1, len(W) - 1))
+        gap_close = lvl * (1 + worst / 100)
+        print(f"{t}: stop weekly close < {lvl:.2f} | last close {last} ({bars[-1]['d']}) | distance {pct(lvl, last):+.2f}% "
+              f"| per-share risk {last - lvl:.2f} | from last completed weekly close {W[k]['c']:.2f}: {pct(lvl, W[k]['c']):+.2f}% "
+              f"| weekly ATR14 {wat[k]:.2f} -> {(last - lvl) / wat[k]:.2f} weekly ATRs")
+        print(f"   worst weekly close-to-close in file {worst:.2f}%; a trigger week that size from a prior close at the level "
+              f"closes at {gap_close:.2f} ({pct(gap_close, last):+.2f}% from last close; per-share {last - gap_close:.2f})")
+        if t == "QQQ":
+            print(f"   on US${QQQ_VALUE_USD:,.0f} valued at {last}: loss at the level US${QQQ_VALUE_USD * (1 - lvl / last):,.2f}; "
+                  f"illustrative worst-week case US${QQQ_VALUE_USD * (1 - gap_close / last):,.2f}")
+    # QQQ rally retracements (Mar-Oct 2026 low -> high)
+    q = data["QQQ"][-252:]
+    H = max(b["h"] for b in q)
+    L = min(b["l"] for b in q)
+    print("QQQ rally retracements", {f: round(H - (H - L) * f, 2) for f in (0.382, 0.5, 0.618, 0.786)})
 
 
 if __name__ == "__main__":

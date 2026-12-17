@@ -8,7 +8,8 @@ ai:
   - AMD     # COMMITTEE 2026-12-06 (MRVL vs AMD, 4 cases): NO CASE APPROVED, no ticket.
             # Record: memory/decisions/2026-12-06-mrvl-amd-review.md
             # LONG-TERM: CRO VETO (42/100), valuation gate. 4 Dec close 451.14 = 3.92x central $115, MoS -292%.
-            #   TRIGGER: entry <= $74 (35%; rounded down per CRO 13 Dec; <= $80 at 菲比斯's 30%). Committee re-review at <= $115.
+            #   LAPSED 17 Dec (Owner chose B; CRO 13 Dec :58): veto holds at any price until B's first reset is filed. Was: entry <= $74 (12%, 35%). No replacement trigger.
+            #   Committee re-review at <= $115 is also a 12% figure: lapsed with it.
             # SWING: REJECTED by committee (CRO approved w/ conditions). NOT a standing trigger: returns to
             #   committee only if the Owner asks, after the 18 Dec close, with LNW disclosed and A-3 resolved.
             #   If the Owner overrides: CRO §6 A-1..A-10 + 6 Dec addendum apply in full, see
@@ -33,8 +34,9 @@ technology:
             # Record: memory/decisions/2026-12-11-meta-no-action.md. No committee, no ticket.
             # CRO VETO (any size, any account; 45/100), valuation gate NO. Central $381 at 12% (re-issue b054bb4)
             #   vs 664 (11 Dec intraday): MoS -74% vs 35% required (菲比斯). Bull case $623.
-            # TRIGGER (CRO file, CEO status note, verbatim): "a daily close <= $247, then §7 in full."
-            #   After a Class C distribution: $123. Conditions M-1..M-8: reports/risk/2026-12-11-meta-cro.md
+            # LAPSED 17 Dec (Owner chose B; CRO 13 Dec :58): veto holds at any price until B's first reset is filed.
+            #   Was (CRO file, CEO status note, verbatim): "a daily close <= $247, then §7 in full."
+            #   After a Class C distribution: $123. Both lapsed; M-1..M-8 stay on file for any future case. Conditions M-1..M-8: reports/risk/2026-12-11-meta-cro.md
             #   §7 + addendum + status note (do not paraphrase; L-009). §1 also names "a documented re-rating
             #   by 𢦀鳩仔"; the addendum and status note omit it (CRO to confirm).
             # SUPERSEDED, never quote as triggers: $198 (first issue), $212 (CRO interim), $99/$106 (Class C).
@@ -64,6 +66,7 @@ research:
           # July ~$70 trigger RETIRED (superseded). TRIGGER: entry <= 60% of 𢦀鳩仔's latest post-Lumentum
           #   central (today $36), or a documented re-rating on new revenue/margin facts (not a higher
           #   multiple) reaching a 40% MoS. Committee re-review at <= $61.
+          #   LAPSED 17 Dec (Owner chose B; CRO 13 Dec :58): veto holds at any price until B's first reset is filed. The $36 and $61 are 12% figures: lapsed, not replaced.
           # 40% resets when Lumentum closes or fails, or the Owner rules on the MoS schedule.
           # KILL: a third lost socket. July risk review §5.2-5.9 stays in force. Lumentum ~+49% shares.
   - KLAC  # full pipeline 2026-07-19; reports/*/2026-07-19-klac*; CRO veto on valuation only;
@@ -152,22 +155,24 @@ research:
   #   TRIGGER for each (CRO §2, verbatim): "a daily close at or below the buy-below in force (§5), or a
   #   documented re-rating by 𢦀鳩仔", THEN all of CRO §2 incl. the name's own line:
   #   reports/risk/2026-12-10-value-picks-cro.md L23-39 (do not paraphrase; L-009).
-  #   Buy-below IN FORCE = the 12% figure until the Owner rules (CRO 12 Dec restatement, which governs; confirmed 13 Dec, 635a438);
+  #   LAPSED 17 Dec (Owner chose B; CRO 13 Dec :58): veto holds at any price until B's first reset is filed.
+  #   Record: memory/decisions/2026-12-17-valuation-option-b.md. The three lines below were (history only):
+  #   Was (history): buy-below = the 12% figure until the Owner rules (CRO 12 Dec restatement, which governs; confirmed 13 Dec, 635a438);
   #   the own-beta buy-below does NOT lift the veto meanwhile. Stops below: CRO §2, "a new 老詹 weekly
   #   stop (today's 265/88/75 and 250/85/72 are void below them)".
   - INTU  # Screen #5. CRO VETO (51/100), valuation gate. 10 Dec close 279.31 vs central $356 (own beta,
           #   CoE 9.7%): MoS 21.5% vs 35% required. Fin B+ 74 · Moat narrow, eroding 63 (QuickBooks wide).
-          # IN FORCE: daily close <= $187 (12%; rounded down per CRO 13 Dec). Own-beta $231 does not lift the veto in the interim.
+          # LAPSED 17 Dec (Owner chose B): was daily close <= $187 (12%). No buy price until B's first reset is filed.
           # Stops (老詹): daily close <265 / weekly close <250. Not AI Tier A/B (CRO §4): moves with software,
           #   not a hedge. E-3: FQ2 date NOT OBTAINED (est. 2H Feb 2027).
   - MDT   # Screen #4. CRO VETO (55/100), valuation gate. 10 Dec close 89.86 vs central $84.5 (own beta
           #   floored 0.80, CoE 8.8%): MoS -6.3% vs 30% required. Fin C+ 57 · Moat narrow, stable 57.
           # Passed the screen's ROE filter only on the one-off MiniMed gain (ex-gain 9.4% / ~10.3% < 12%).
-          # IN FORCE: daily close <= $38 (12%; rounded down per CRO 13 Dec). Own-beta $59 does not lift the veto in the interim.
+          # LAPSED 17 Dec (Owner chose B): was daily close <= $38 (12%). No buy price until B's first reset is filed.
           # Stops (老詹): daily close <88 / weekly close <85. Diversifier (beta 0.13). E-3: FQ3 NOT OBTAINED.
   - WFC   # Screen #3 (rank is an artefact: ranked vs insurers/brokers; value it against banks).
           # CRO VETO (50/100), valuation gate. 10 Dec close 76.81 vs central $84 (own beta, CoE 9.5%):
           #   MoS 8.2% vs 35% required. Fin B- 63 · Moat narrow, stable 56.
-          # IN FORCE: <= ~$43 (12%). Own-beta $54 does not lift the veto in the interim.
+          # LAPSED 17 Dec (Owner chose B): was <= ~$43 (12%). No buy price until B's first reset is filed.
           # Stops (老詹): daily close <75 / weekly close <72. E-3: results 14 Jan 2027 (unconfirmed);
           #   blackout 7 Jan open -> 15 Jan close, next session 19 Jan.
