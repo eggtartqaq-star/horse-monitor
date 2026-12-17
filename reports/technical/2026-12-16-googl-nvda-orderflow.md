@@ -52,5 +52,5 @@ Research only; no buy or sell call.
 
 *CEO check, 17 Dec, on the two data flags (script over the same Webull files):*
 - *20–23 Nov is market-wide in this pull: QQQ −5.67% then +7.00%, GOOGL −2.70% then +6.34%, NVDA −14.01% then +31.48%. It is therefore not an NVDA-only artefact, but no second source has been checked; it stays flagged.*
-- *The bar for Fri 27 Nov (the half-day session after Thanksgiving) is missing from all three files. Any 60-session count spans that gap.*
-- *The switch from long decimals to 2-decimal prices happens on 1–4 Dec in all three files. This is consistent with an adjustment factor stopping at a recent date. It does not change up/down tags, but levels before 1 Dec may be adjusted.*
+- ~~*The bar for Fri 27 Nov (the half-day session after Thanksgiving) is missing from all three files.*~~ **Withdrawn (CEO, 17 Dec):** the 27 Nov bar is present in all files (QQQ 650.99); my script's date filter skipped it. Only 26 Nov (Thanksgiving, market closed) is absent. Caught by Mo Peter.
+- *The switch from long decimals to 2-decimal prices is per ticker (CEO re-check, 17 Dec): last long-decimal close QQQ 18 Sep, SPY 17 Sep, NVDA 30 Nov, GOOGL 3 Dec (corrected from "1–4 Dec in all three files"; caught by Mo Peter). This is consistent with an adjustment factor stopping at a recent date. It does not change up/down tags, but levels before 1 Dec may be adjusted.*

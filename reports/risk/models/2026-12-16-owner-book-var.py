@@ -176,6 +176,8 @@ pct = sum(1 for _, v in roll20 if v <= cur20) / len(roll20)
 print(f"20d vol now {cur20:.1%}; percentile within {len(roll20)} rolling 20d windows {roll20[0][0]}..{roll20[-1][0]}: {pct:.0%}")
 mx = max(roll20, key=lambda z: z[1])
 print(f"max rolling 20d vol {mx[1]:.1%} at {mx[0]}")
+mxr = max((z for z in roll20 if z[0] >= "2026-09-01"), key=lambda z: z[1])
+print(f"max rolling 20d vol since 2026-09-01: {mxr[1]:.1%} at {mxr[0]}")
 for dd in ("2025-04-30", "2025-12-15", "2026-09-30", "2026-10-30", "2026-11-19", "2026-11-23", "2026-12-01", "2026-12-15"):
     hit = [v for d_, v in roll20 if d_ == dd]
     if hit:
@@ -249,3 +251,21 @@ for t in ("GOOGL", "NVDA"):
         a, b = R[t][n - k:], R["QQQ"][n - k:]
         rho = cov(a, b) / math.sqrt(variance(a) * variance(b))
         print(f"   {lab}: {t} ann vol {stdev(a) * math.sqrt(252):.1%}, corr with QQQ {rho:.2f}")
+
+# ---------------------------------------------------------------- data checks (added 2026-12-17 on CEO data notes)
+print("\n=== Data checks ===")
+for t in TICKERS:
+    vol = {b["time"][:10]: b["volume"] for b in json.load(open(f"{DATA}/{t}_bars.json"))["result"][0]["result"]}
+    print(f"{t}: 2026-11-26 present {('2026-11-26' in closes[t])}; 2026-11-27 present {('2026-11-27' in closes[t])} "
+          f"close {closes[t].get('2026-11-27')} volume {vol.get('2026-11-27')} (25 Nov volume {vol.get('2026-11-25')})")
+for t in TICKERS:
+    raw = {b["time"][:10]: b["close"] for b in json.load(open(f"{DATA}/{t}_bars.json"))["result"][0]["result"]}
+    from decimal import Decimal
+    sub = sorted(d for d, s in raw.items() if (Decimal(s) * 100) != (Decimal(s) * 100).to_integral_value())
+    whole = sorted(d for d, s in raw.items() if (Decimal(s) * 100) == (Decimal(s) * 100).to_integral_value())
+    interleaved = [d for d in whole if d < sub[-1]]
+    i = RD.index(whole[0]) if whole and whole[0] in RD else None
+    print(f"{t}: sub-cent closes {sub[0]}..{sub[-1]} ({len(sub)}); whole-cent {whole[0]}..{whole[-1]} ({len(whole)}); "
+          f"interleaved {len(interleaved)}; boundary-day return {R[t][i]:+.2%}" if i is not None else "")
+wq = min(range(n), key=lambda i: R["QQQ"][i])
+print(f"worst QQQ day on file {RD[wq]} {R['QQQ'][wq]:+.2%} -> book {W_QQQ * R['QQQ'][wq]:+.2%} = US${W_QQQ * R['QQQ'][wq] * LNW:,.0f}")
