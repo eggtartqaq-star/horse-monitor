@@ -85,3 +85,5 @@ All of:
 7. **Before any ticket:** Mo Peter and Mario on the post-trade book.
 
 *Arithmetic on past prices and Owner estimates, not a forecast. Not financial advice. No agent places orders.*
+
+*CEO pointer, 17 Dec, after filing:* 𢦀鳩仔's valuation is `reports/equity/2026-12-16-googl-nvda-valuation.md` (model `reports/equity/models/2026-12-16-googl-nvda/val_model.py`; re-run by the CEO, output identical). Break-even 10-year yield under B: GOOGL 0.42% (40% margin), NVDA 0.09% (45%). As the ruling says, the veto does not depend on these figures; the valuation component of both risk scores stays at its placeholder until the CRO chooses to re-score.
