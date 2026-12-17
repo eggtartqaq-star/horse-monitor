@@ -277,3 +277,56 @@ brackets in the long detail files only. In Owner front pages and PDFs, give no E
 | the AI's agents | AI 嘅各個角色 | |
 | "not independent agreement" | 唔算獨立嘅共識 | |
 | "No option is shown to earn more" | 冇證據顯示任何一個方案賺得多啲 | |
+
+## Added 2026-12-17 (Google and Nvidia front page, `reports/owner-summaries/2026-12-17-googl-nvda.txt`)
+
+| English | Cantonese | Note |
+|---|---|---|
+| Futu (the Owner's second broker) | Futu | Latin letters in every place, never 富途 (the Owner's own word, 17 Dec; one app, one name, as for Webull from 16 Dec). If the Owner's screen shows a Chinese name (富途牛牛) or moomoo, ask the CEO before changing it |
+| total liquid assets (Owner pages from 17 Dec) | 流動資產淨值 | gloss once, in the top block only, as 流動資產淨值(Webull 加 Futu). **Replaces 所有戶口加埋**: money outside the two accounts is living expenses and is not counted (`config/portfolio.yaml` :27-28). Later lines print 流動資產淨值 with no gloss |
+| "Full report" (the Owner's words, 17 Dec) | 完整報告 | |
+| "send ... by chat" / "tell ... by chat" | 喺對話入面傳… / 喺對話入面話 AI 知 | |
+| shares (number held) | 股數 | |
+| cost (of a holding) | 成本 | |
+| date bought | 買入日 | 排版師 proposed 買入日期; the short form keeps the top-block list to one printed line. Either is correct |
+| cash per currency | 每種貨幣現金 | |
+| "settled or not" (cash) | 交收咗定未 | plain form of 已交收定未交收. "settled cash" stays 已交收現金 |
+| margin interest | 孖展利息 | |
+| account number | 戶口號碼 | "No account number" = 唔要戶口號碼 |
+| "accept or decline in writing" | 書面接受或拒絕 | |
+| sell level (a price that triggers a sale) | 賣出價位 | see "price level" = 價位 |
+| weekly close | 每週收市價 | the week's last session |
+| "same time" (same deadline as the row above) | 同一時間 | CEO wording, 17 Dec, when the full deadline does not fit |
+| "by <time>" / "by the US close" | <時間>前 / 美東…收市前 | a close is one moment: as in 電腦待辦清單 (「收市前」) and 排版師's 「仍然要喺…前出」. Whole dates keep <日期>或之前 (row "by <date>" above). 翻譯官, 17 Dec: CEO to confirm |
+| red box | 紅框 | |
+| "the CRO's two QQQ conditions" (box label) | CRO 對 QQQ 嘅兩個條件 | "in full" = 全文. Not 「CRO 嘅全部條件」 when the box holds only some of the CRO's conditions |
+| bond-rate source | 國債息率來源 | the data source for the 10-year rate |
+| "not now" (the Owner's own answer) | 暫時唔要 | the Owner's answer, 17 Dec. A committee verdict stays 暫時唔買 (row above) |
+| the firm's method (valuation) | 公司嘅計法 | "passes only if" = …先過關 |
+| profit a share | 每股盈利 | "over the last 12 months" = 過去12個月 |
+| investment gains | 投資收益 | 排版師's 持有其他公司股份嘅收益 fits the longer wording "gains on shares it owns" |
+| conflict of interest | 利益衝突 | |
+| "is reported to have invested in" | 據報有投資 | |
+| "a return was announced" (a chief executive) | 宣布復職 | resigned = 辭職 |
+| quarterly report | 季度報告 | "came late" = 遲咗交 |
+| US probes | 美國當局嘅調查 | covers federal and state |
+| export fines | 出口罰款 | "reasonably possible" = 有合理可能; "cannot be estimated" = 估計唔到; "amount unknown" = 金額未知 |
+| running costs | 營運開支 | plain words for operating expenses |
+| share of sales | 佔收入嘅比例 | |
+| for information only | 只供參考 | |
+| "each enough on its own" (the CRO's reasons) | 每個否決理由,單獨都足夠 | names them as veto reasons, so the line cannot read as "enough to buy" |
+| reopen (a stock) | 重新考慮 | |
+| CRO review (17 Dec Google and Nvidia) | CRO 12月17日檢討 | as for 4, 10 and 11 Dec |
+| holdings list (a fund's own contents) | 持股名單 | **not 持倉**, which is the Owner's holdings. "from Invesco or Nasdaq" = Invesco 或 Nasdaq 出嘅: 出嘅 names the issuer. Don't write 「Invesco 嘅 QQQ…」, which can read as "Invesco's fund" and leave the source open |
+| GICS sector weights | GICS 行業比重 | keep GICS by name: Nasdaq's own classification is not GICS |
+| "the ranges for each kind of holding" | 每類持倉嘅比例範圍 | |
+| sector limit | 行業上限 | |
+| AI-group limit / AI-stocks-together limit | AI 股合計上限 | the CRO's cluster test |
+| "at a larger size" (QQQ) | QQQ 再大啲 | |
+| "same-day read-only export from Futu" | 同一日由 Futu 導出嘅只讀資料 | 只讀 is right: the script has a filed self-audit and no order function |
+| export (from the broker app) | 導出 | "The export:" (how to do it) = 導出方法: |
+| "more if it opens lower" | 開市價再低就蝕多啲 | loss = 蝕 |
+| "never lowered" (a level) | 永遠唔會調低 | "raises" = 調高 |
+| "a new dated report" | 註明日期嘅新報告 | |
+| funding rules (CRO) | 資金規則 | "sells included" = 包括賣單 |
+| news reports | 新聞報道 | |

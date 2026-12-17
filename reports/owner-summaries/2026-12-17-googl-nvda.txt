@@ -1,0 +1,192 @@
+# 翻譯官, 2026-12-17. Cantonese of reports/owner-summaries/2026-12-17-googl-nvda-en.txt (d62329f); the English comment lines below are copied unchanged. NEW glossary terms used (added to knowledge/owner-glossary-yue.md): Futu (Latin letters, never 富途); 流動資產淨值(Webull 加 Futu); 完整報告; 喺對話入面傳; 股數; 成本; 買入日; 每種貨幣現金; 交收咗定未; 孖展利息; 戶口號碼; 書面接受或拒絕; 賣出價位; 同一時間; 紅框; …收市前 / …朝早5點前 for "by"; 國債息率來源; 暫時唔要; 公司嘅計法; 每股盈利; 投資收益; 利益衝突; 據報有投資; 宣布復職; 季度報告; 遲咗交; 美國當局嘅調查; 出口罰款; 金額未知; 營運開支; 佔收入嘅比例; 只供參考; 每個否決理由,單獨都足夠; 重新考慮; CRO 12月17日檢討; CRO 對 QQQ 嘅兩個條件; 持股名單; Invesco 或 Nasdaq 出嘅; GICS 行業比重; 每類持倉嘅比例範圍; 行業上限; AI 股合計上限; QQQ 再大啲; 同一日由 Futu 導出嘅只讀資料; 導出方法; 每週收市價; 開市價再低就蝕多啲; 永遠唔會調低; 註明日期嘅新報告; 資金規則; 包括賣單; 新聞報道.
+# CEO, 17 Dec: first Cantonese render exit 0 with 107 px spare, so two clarity edits: N2 prints the deadline in full (「同一時間」 could read as "at the same moment"); box N1 gains a leading 「交」 (CRO16 :114 "supplied by the close of Tue 22 Dec").
+# Layout (English): answer to the Owner's 16 Dec request "evaluate Google and Nvidia, give me a full report", plus the CRO's QQQ deadlines. One A4 page. 排版師, 2026-12-17.
+# CEO, 17 Dec: first render overflowed by about 330 px (lastBlockBottom 1384, footerBottom 1452). Applied 排版師's cuts (1)-(4) and shortened every wrapping line outside
+#   the red boxes. The CRO box keeps every clause of T-1 and T-2 (CRO16 :114-115); wording moved closer to the CRO's own ("Full QQQ holdings ... from Invesco or Nasdaq").
+#   "AI-group limits" = the CRO's cluster test. Cut rows stay on file: US$61.9B (CEO summary :14); Thursday weekly close in the weeks of 25 Dec and 1 Jan (TECH :74-75, repeated in chat).
+#   English render: exit 0, lastBlockBottom 1057, footerBottom 1112 (11 px spare). Cantonese lines: T/N about 35 CJK characters, G about 45, or they wrap.
+# Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
+# Order: 翻譯官 translates the text after each TAB (keep tags, tabs, every "|" divider in B1 and B2 rows, and the <<command>> exactly) -> Ai 管理層 checks the CRO lines -> CEO renders.
+# Page order: block 1 = what to do now (top block: 10 printed rows incl. banner, box label, deadline line and warning);
+#   block 2 = why not Google, why not Nvidia; block 3 = the QQQ: the CRO's two conditions boxed in full, the export command, the 589 sell level, the funding-rules pointer.
+#   No setup or reference on this page.
+# Height estimate (not rendered; 排版師 has no shell). Per-element model from scripts/owner_pdf.py CSS + the EXTRA in owner_pdf_generic.py (body 14pt/17.5pt; G 11pt/13.5pt;
+#   T or N ~6.6 mm, G ~5.2, S or C ~6.8, LEAD 8.2, AMBER 7.4, B1 14.5, one-line B2 banner 10.1, red box overhead 9.6, block gap 4, 3-line footer 11.6).
+#   Calibration: the same model gives about 311 mm for the rendered 2026-12-13 rules-review page, which fits the 289.5 mm usable after its last 16 px fix, so real height is about 0.93 x model.
+#   This page: block 1 about 82, block 2 about 96, block 3 about 112, footer about 12 = about 302 model mm = about 280 mm real, about 9 mm spare.
+#   The estimate assumes most lines print on one line at the widths given to 翻譯官 below. Run owner_pdf_render.js; it exits 1 if the page overflows.
+#   CUT ORDER if it overflows (none drops a CRO condition; stop as soon as it fits):
+#   (1) Block 2: delete Google's T "It sold a net US$61.9 billion ..." (about 6 mm). The fact stays in the CEO summary :14.
+#   (2) FOOT: shorten the last sentence to "Full text: the 17 Dec reports and the CRO's QQQ ruling." (about 3 mm).
+#   (3) Block 2: merge Nvidia's two T lines into one T: "Its late quarterly report, 9 Dec, discloses US probes and possible export fines it cannot estimate." (about 6 mm).
+#   (4) Block 3: delete the G "In the weeks of 25 Dec and 1 Jan ..."; the FOOT already points to 老詹's report, and the CEO repeats this term in chat when the Owner answers on the level (about 5 mm).
+#   NEVER CUT: any row of the red box; any row of block 1; block 2's main-reason T, both break-even T lines, the 1.09% G, the conflict-of-interest G, the last pointer G;
+#   block 3's export G, the 589 S, T, loss G and never-lowered G, and the funding pointer G; FOOT's sentences before "Full text".
+#
+# NOTES FOR 翻譯官
+# - Terms (glossary first; new ones marked NEW, please add them to knowledge/owner-glossary-yue.md):
+#   veto = 否決. "any size, any account" = 買幾多、用邊個戶口都唔得 (glossary). part shares = 唔夠一股嘅碎股 (glossary: always gloss 碎股). options = 期權 (traded options).
+#   total liquid assets = 流動資產淨值. Gloss it ONCE, in the AMBER (top block), as 流動資產淨值(Webull 加 Futu). Do NOT use 所有戶口加埋 here:
+#     the Owner's money outside the two accounts is living expenses, not counted (config/portfolio.yaml :27-28). Box line 2 prints it with no gloss.
+#   "by chat" = 喺對話入面話 AI 知 (NEW). details = 資料. shares (number held) = 股數 (NEW). cost = 成本 (NEW). date bought = 買入日期 (NEW).
+#   "cash by currency, settled or not" = 每種貨幣嘅現金,已交收定未交收 (glossary settled cash = 已交收現金). debit = 欠款. margin interest = 孖展利息 (NEW). account number = 戶口號碼 (NEW).
+#   sell level = 賣出價位 (NEW; glossary price level = 價位). weekly close = 每週收市價 (NEW). the next US open = 下一個美股開市 (glossary; keep 美股). in writing = 書面.
+#   red box = 紅框 (NEW). "the CRO's two QQQ conditions" = CRO 對 QQQ 嘅兩個條件 (NEW).
+#   bond-rate source = 國債息率來源 (NEW). "not now" (the Owner's own answer, 17 Dec) = 「暫時唔要」. buy price = 買入價位 (glossary; never 買入訊號).
+#   10-year US government bond rate = 美國10年期國債息率; "the bond rate" = 國債息率 (glossary). "to pass it" = 先過關 (glossary pass = 過關). "the firm's method" = 公司嘅計法 (NEW).
+#   profit a share = 每股盈利 (NEW). "over the last 12 months" = 過去12個月. "gains on shares it owns" = 持有其他公司股份嘅收益 (NEW).
+#   "sold a net ... of new shares" = 淨發行咗…新股 (glossary selling new shares = 發新股). Conflict of interest = 利益衝突 (NEW). "is reported to have invested in" = 據報有投資 (NEW). parent (company) = 母公司.
+#   resigned = 辭職. "a return was announced" = 宣布復職 (NEW). quarterly report = 季度報告 (NEW). "came late" = 遲咗交 (NEW). US probes = 美國當局嘅調查 (NEW).
+#   export fines = 出口罰款 (NEW). "reasonably possible" = 有合理可能 (NEW). "cannot be estimated" = 估計唔到 (NEW).
+#   running costs = 營運開支 (NEW). "share of sales" = 佔收入嘅比例 (NEW). "for information only" = 只供參考 (NEW).
+#   "each enough on its own" = 每個單獨都足夠 (NEW). reopen (a name) = 重新考慮 (NEW). "the CRO's 17 Dec review" = CRO 12月17日檢討 (as for 4, 10, 11 Dec). "the last part" = 最後一部分.
+#   holdings list (QQQ's own contents) = 持股名單 (NEW; not 持倉, which means the Owner's holdings). GICS sector weights = GICS 行業比重 (NEW).
+#   trading day = 交易日. "rules again" = 重新裁決 (glossary). "the ranges for each kind of holding" = 每類持倉嘅比例範圍 (NEW). "is still due" = 仍然要喺…前出.
+#   "the sector limit" = 行業上限 (NEW). "the AI-stocks-together limit" = AI 股合計上限 (NEW). "at a larger size" = QQQ 再大啲都. "the list in 1" = 第1項嘅名單.
+#   "same-day read-only export from Futu" = 同一日由 Futu 導出嘅只讀資料 (NEW). 只讀 is right here: the script has a filed self-audit and no order function (scripts/futu_export.py :12-13, :44-56).
+#   funding rules = 資金規則 (NEW). addendum = 補充 (glossary). "sells included" = 包括賣單. "the 17 Dec addendum" = 12月17日補充.
+#   loss = 蝕. "more if it opens lower" = 開市價再低就蝕多啲 (NEW). "never lowered" = 永遠唔會調低. "a new dated report" = 註明日期嘅新報告. chart report = 圖表報告 (NEW).
+#   "Your estimates" = 你嘅估算 (glossary estimate = 估算). "bigger risk" = 更大嘅風險.
+# - Copy exactly, untranslated: Google, Nvidia, Alphabet, Anthropic, Futu, Webull, QQQ, Invesco, Nasdaq, GICS, CRO, CEO, AI, 老詹, the command inside << >>, and every number.
+#   Futu: the Owner's own word (17 Dec chat). Write "Futu" in every place, never 富途, as the 16 Dec rule does for Webull (one app, one name). See NOTES FOR THE CEO.
+#   The full number list: US$262.57, US$119.22, US$19.15, US$8.21, 0.42%, 0.09%, 1.09%, 12, 72%, 35%, US$2,261, US$2,379, US$4,640, US$6,460, 589, 589.00, US$278, 10, 5, 20.
+#   ONE unit change: "US$61.9 billion" = US$619億. "about" before a figure = 大約. "10-year" = 10年期. "12 months" = 12個月.
+#   Never add any 10-year bond-rate figure anywhere on this page (audit :49). The two break-even lines must print only the break-evens.
+# - Dates and times: 12月9日, 11月11日, 11月23日, 12月15日, 12月16日, 12月17日, 12月18日(星期五), 12月19日, 12月21日(星期一), 12月22日(星期二), 12月23日(星期三), 12月24日, 12月25日, 1月1日, 2026年1至9月.
+#   Block 1 gives Hong Kong time first (as the glossary's New York row asks), and its T line gives the matching US closes. Write 「香港時間」 and 「美東…收市」.
+#   The box keeps the CRO's own basis, the US close: 美東…收市. Times in Chinese brackets are fine; they are not English in brackets.
+# - Block 1's N rows: keep the template form 「{action} —— {deadline}(大約 N 分鐘)」. The minutes are 排版師 estimates.
+# - Widths. Keep each line to one printed line: about 36 full-width characters for T, C and LEAD; about 34 for N and T inside a box; about 48 for G; about 44 for G inside a box.
+#   NEVER split an N row into two N rows: that adds a number. If an N row is too long, shorten words, never meaning; it may wrap.
+#   A T or G row may be split into two rows with the same tag, never dropping words, but each split costs about 6 mm: shorten first.
+#   Most at risk: block 1 C and the two "589" and "red box" N rows; box N 1 and T 3; block 2's Google profit T and the conflict G; block 3's export G and funding G.
+# - Never drop words from: block 1 (every row); every row of the box; block 2's main-reason T, both break-even T lines, the 1.09% G, the conflict G, the last pointer G;
+#   block 3's export G, the 589 rows, the funding G; FOOT's sentences before "Full text".
+#
+# NOTES FOR THE CEO (before rendering)
+# - The 589 deadline. The CRO set NO date for the Owner's written answer (CRO16 :28; addendum :108; technicals :14). Fri 18 Dec comes from the CEO's brief.
+#   It makes sense because Fri 18 Dec is the first weekly close since 老詹 filed the level (technicals :3; :74, weekly close = the week's last session). Until accepted the level does not apply (technicals :14).
+#   If the CEO prefers no date, block 1's second N becomes "— no deadline (about 5 minutes)". This week's close would then not be covered.
+# - The grey box. T-2 is "Measured on a same-day Futu read-only export" (CRO16 :115), so the Owner must type the command by 23 Dec. It is the page's only grey box.
+#   The export gives cash, positions, quantity, cost and market value, but no purchase date and no margin-interest line (scripts/futu_export.py :69-82, :113-121), so Friday's data goes by chat.
+#   It needs futu-api installed and FutuOpenD open and signed in (:18-22). If the Owner has never run it, send the setup steps in chat or put them in the checklist before 23 Dec. Setup stays off this page.
+#   The usage line is `python futu_export.py --real` (:22); the CRO wrote `scripts/futu_export.py --real` (CRO16 :126). Use whichever matches the Owner's folder.
+# - L-1 to L-5 are a pointer, per the brief ("they apply at the next buy"). But L-1 also covers SELLS ("quantity <= shares held on the same-day pull"; an oversell in a margin account opens a short),
+#   and L-2 applies "before every ticket" (CRO16 :125-126). A T-2 trim ticket before 23 Dec would fall under both. The pointer row therefore says "sells included", so it does not understate the scope.
+#   If the CEO judges a trim this week to be "acting now", lesson L-009 needs L-1 to L-5 boxed in full (about 8 more printed rows): apply the whole cut order and move the 589 terms to a second page first.
+# - T-1's wording is passive ("supplied by the close of Tue 22 Dec"). The box keeps it neutral ("must arrive by"); block 1's third N makes it the Owner's job, as the brief does.
+#   If the firm can fetch the Invesco or Nasdaq file itself, tell the Owner. Then only T-2 is the Owner's.
+# - CRO16 §5 (:65) also asks for "other positions or orders", "margin-off option" and "read-only access". The 17 Dec chat answered margin-off (no) and Hong Kong positions (none) (decision record :11).
+#   The Owner's 16 Dec figures imply QQQ plus cash only (config/portfolio.yaml :34-41). Open orders and read-only access are not on the page: ask in chat if needed.
+# - "Futu" vs the app's on-screen name (富途牛牛 or moomoo): if the Owner sees a Chinese name, the 27 Nov on-screen-name rule may favour it. Tell 翻譯官. The page uses the Owner's own word.
+# - The Owner asked for a "full report". This page is the front page. The detail file is the English CEO summary (reports/committee/2026-12-17-googl-nvda-ceo-summary.md) and the department reports.
+#   If the CEO wants a Cantonese detail file, it is 翻譯官's next job.
+# - Left off this page for height, all in the CEO summary or the CRO files (none is a condition the Owner must act on today):
+#   Nvidia's sales (US$115.8B, about double a year earlier: industry :33) and its US$9.31 profit including about US$1.00 of gains (CEO :13);
+#   Google's 24x operating P/E (CEO :12); 菲比斯's draft test and the 40% / 45% discounts (VAL :11; moat :12, :147); the China shipment halt (CEO :18, search extract);
+#   the drawdown trigger, a QQQ fall of about 28% from 16 Dec, or about 13.2% already used if bought at the October high (CRO16 :107, :139);
+#   the E-6 trim permission and the switch ban (CRO16 :27, :116; the C line's veto already covers any Google or Nvidia buy); the US$239 / US$277 held through QQQ (CRO17 :37).
+#
+# NOTES FOR Ai 管理層 (CRO mapping. CRO16 = reports/risk/2026-12-16-owner-portfolio-cro.md, incl. its 17 Dec addendum; CRO17 = reports/risk/2026-12-17-googl-nvda-cro.md; line numbers are those files')
+# - ONE red box: T-1 (CRO16 :114) and T-2 (CRO16 :115), QUOTED in full in plain words, because the Owner must act on both by 22 and 23 Dec.
+#   Label: "The CRO's two QQQ conditions, in full", not 「CRO 嘅全部條件」: the box holds two conditions; L-1 to L-5 and the rest are pointers, so the template label would overstate it.
+#   T-1, clause by clause:
+#   "Full QQQ holdings" + "from Invesco or Nasdaq" + "supplied by the close of Tue 22 Dec" -> box N 1.
+#   "with GICS weights" + "dated 21 Dec 2026 or later" -> box T 1. "GICS sector weights": the CRO's tests use GICS at sector level (CRO16 :18, :30; addendum :96, :100). GICS is kept by name,
+#     not dropped: Nasdaq's own index classification is not GICS, so a list without it may not meet the condition.
+#   "I re-rule within one session." -> box G 1 ("within one trading day").
+#   "The A-9 band re-ruling remains due by the close of Mon 21 Dec." -> box G 2. "A-9 bands" = the CRO's 17 Nov §4.4 allocation bands, "% of LNW", to be re-ruled after the 18 Dec close
+#     (reports/risk/2026-12-04-mrvl-amd-cro-prereview.md :93; reports/risk/2026-11-17-mu-skhy-style-cro.md :278-280; CRO16 :25). Plain name: "the ranges for each kind of holding".
+#   T-2, clause by clause:
+#   "By the close of Wed 23 Dec 2026, QQQ <= 35% of LNW" -> box N 2.
+#   "(about US$2,261; sell about US$2,379 at the 16 Dec estimates)" -> box G 3.
+#   "unless holdings under T-1 show the sector and cluster tests pass at a larger size" -> box T 2. "cluster" = the AI cluster, Tier A+B, 40% (CRO16 :19; addendum :97) = "the AI-stocks-together limit".
+#   "Measured on a same-day Futu read-only export." -> box T 3. The G under the box gives the command (CRO16 :126) and does not restate the condition.
+#   "the close" -> "the US close" throughout: every CRO deadline is a US session close. Block 1's T line gives the Owner's dates in Hong Kong time.
+# - Veto (CRO17 :9 "VETOED, both names, any size, any account") + :17 "Fractional shares and options are not routes around the veto" -> STATED in full, block 1 C.
+# - Binding ground (CRO17 :11, :15: with no 10-year source, B gives no buy price) -> STATED, block 2 first T, with the Owner's "Not now" (decision record :10).
+#   The 13 Dec confirmation itself (CRO17 :13) -> POINTER (FOOT; it was boxed in full on the 13 Dec page). Nothing in it is an Owner action today.
+# - "Each also sufficient: the A-8 band; VaR; E-2 (to the 18 Dec close); no committee or decision record" (CRO17 :16) -> POINTER, block 2 last G ("each enough on its own").
+#   That line stops the page reading as if a bond-rate source alone would allow a buy.
+# - §6 "What would make either reviewable" (CRO17 :61-85) -> POINTER, block 2 last G ("the last part of the CRO's 17 Dec review"). No item of the list is printed, so none is summarised.
+# - §2-§5 of CRO17 (limit table, concentration, Nvidia enforcement risk, risk scores) -> POINTER (FOOT). Block 2's Nvidia facts are the CEO summary's (:16-17), not a CRO condition.
+# - L-1 to L-5 (CRO16 :124-129, "binding on Zac and 死潘狗") -> POINTER, block 3 last G, scope "before any Futu order, sells included". See NOTES FOR THE CEO on whether a trim makes them "act now".
+# - Stop (CRO16 :28 item 4; addendum :108 "meets stop_required only once the Owner accepts it in writing") -> STATED: block 1 N 2; block 3 S + T + three G = 老詹's level as filed
+#   (technicals :72-75), except "The Owner places the order by hand, 09:30 ET (22:30 HKT)" (:73). That is carried by "the next US open" (glossary 下一個美股開市) and FOOT's "You place every order".
+# - Data request (CRO16 :25 "by the close of Fri 18 Dec: ... §5 verification"; :65) -> STATED, block 1 N 1 + G. See NOTES FOR THE CEO for the §5 items not printed.
+# - Not printed: addendum §A (VB-2 not approved), §B (single name PASS: nothing to do), §C table, §D VaR and stress figures, E-6 (:116; a permission, not a condition) -> POINTER (FOOT "the CRO's QQQ ruling").
+# - Audit rulings (reports/committee/2026-12-17-googl-nvda-audit.md): 1 (:24) US$61.9B printed; US$80bn, US$84.75bn and about US$57B NOT printed; the quarter split is left out for space.
+#   2 (:25) "resigned 11 Nov; reinstatement announced 23 Nov" printed; 22 Nov not printed. 3-5 not used. F3 (:33): no "lead shrinking" wording; the label is not printed.
+#   "For the Owner page" (:48-49): Nvidia's 0.09% is followed directly by the 1.09% G; no 10-year figure anywhere on the page.
+#
+# NUMBER SOURCES (CEO = reports/committee/2026-12-17-googl-nvda-ceo-summary.md; VAL = reports/equity/2026-12-16-googl-nvda-valuation.md; FIN = reports/equity/2026-12-16-googl-nvda-financials.md;
+#   TECH = reports/technical/2026-12-16-googl-nvda-qqq-technicals.md; AUDIT = reports/committee/2026-12-17-googl-nvda-audit.md)
+# - "Neither can be bought now": CEO :55; VAL :16. Veto: CRO17 :9, :17. "Not now": decision record :10; CEO :4. No buy price: CRO17 :11, :15; VAL :16.
+# - "Both are strong businesses": CEO :10. "You already own both through QQQ": CRO17 :37.
+# - US$262.57 and US$119.22, 15 Dec closes, Webull: CEO :5; VAL :5; TECH :5.
+# - US$19.15 (TTM EPS 19.1543, Webull) incl. US$8.21 of gains: CEO :12; FIN :5; AUDIT :17 (19.1543 matches Webull; the US$8.21 per-share effect is a search figure, unverified -> FOOT's "figures not from Webull").
+# - US$61.9 billion net new shares, Jan-Sep 2026, Webull cash flow: AUDIT :24 (ruling 1); FIN :72; CEO :14.
+# - 0.42% (Google, 40% margin) and 0.09% (Nvidia, 45%): VAL :12; CEO :21-22; AUDIT :15 (checked against the model run). "Passes only if the yield is at or below its break-even": VAL :15.
+#   1.09% at the TTM opex ratio, information only: VAL :74; CEO :22; AUDIT :48.
+# - Nvidia CEO resigned 11 Nov (8-K date), reinstatement announced 23 Nov: AUDIT :25; CEO :16. Late 10-Q on 9 Dec; SEC, DOJ, Commerce and state probes; export fines "reasonably possible", not estimable:
+#   CEO :17; CRO17 :44-48 (search extracts, :43). "US probes" covers federal and state.
+# - Anthropic / Alphabet disclosure: CEO :68; VAL :99; AUDIT :52.
+# - CRO's other reasons: CRO17 :16. What would reopen: CRO17 :61-85.
+# - US$4,640, US$6,460, 72% (71.8%), Owner estimates, not broker-verified: CRO16 :5; CRO17 :7; CEO :49; config/portfolio.yaml :36, :41.
+# - "Bigger risk": CEO :49 ("For the Owner's book, the larger risk").
+# - Box: 21 Dec 2026, Tue 22 Dec, Mon 21 Dec, one session: CRO16 :114. Wed 23 Dec 2026, 35%, US$2,261, US$2,379, 16 Dec estimates, same-day Futu export: CRO16 :115 (CEO check of 2,261 / 2,379: :73).
+# - 589.00, sell at the next US open: TECH :11, :72; CRO16 :108. Accept or decline in writing: CRO16 :28; TECH :14.
+#   Loss about US$278 (US$277.94) from the 15 Dec close (626.53) on the US$4,640 estimate: TECH :11, :78. "More if it opens lower": TECH :15.
+#   Never lowered; only 老詹 raises it by a new dated report; Thursday in the weeks of 25 Dec and 1 Jan: TECH :74-75.
+# - Futu is a margin account (margin cannot be turned off): CRO16 :120; decision record :11. Funding rules: CRO16 :124-129 (addendum §F).
+# - Command: scripts/futu_export.py :22. Data items: CRO16 :65; deadline Fri 18 Dec: CRO16 :25.
+# - Times: December is EST (UTC-5) and Hong Kong is UTC+8, so a 4 pm New York close = 5 am Hong Kong the next day: Fri 18 -> 19 Dec; Tue 22 -> 23 Dec; Wed 23 -> 24 Dec.
+#   Weekdays: CRO16 names "Fri 18 Dec" (:25), "Mon 21 Dec" (:25), "Tue 22 Dec" (:114), "Wed 23 Dec" (:115); so 17 Dec 2026 is a Thursday.
+# - Minutes (10, 5, 20): 排版師 estimates. The 20 minutes excludes a first-time export setup.
+# - FOOT: AI cannot predict prices; agents share one data pack; filings blocked, non-Webull figures labelled search extracts; not advice; Owner places every order: CEO :69-71; AUDIT :55.
+#   Full-text pointers: the CEO summary and 17 Dec department reports; CRO16 with its 17 Dec addendum; TECH (filed 17 Dec, :3).
+# - Top block: 10 printed rows (banner, LEAD, C, box label, three N, one G, deadline T, AMBER). About 300 Chinese characters: under 1 minute to read; the whole page about 3 minutes.
+B1	Google 同 Nvidia:買唔買? | 完整報告,12月17日
+LEAD	按公司嘅規則,兩隻而家都唔可以買。
+C	CRO 否決咗兩隻股:買幾多、用邊個戶口都唔得,包括唔夠一股嘅碎股同期權。
+BOX	你要做
+N	喺對話入面傳 Futu 資料 —— 香港時間12月19日朝早5點前(大約 10 分鐘)
+G	QQQ 股數、成本、買入日;每種貨幣現金,交收咗定未;有冇欠款或孖展利息。唔要戶口號碼。
+N	書面接受或拒絕 QQQ 賣出價位 589 —— 12月19日朝早5點前(大約 5 分鐘)
+N	做到紅框嘅兩個 QQQ 條件 —— 12月23、24日朝早5點前(大約 20 分鐘)
+ENDBOX
+G	上面係香港時間,即係美東12月18日星期五、12月22日星期二同12月23日星期三收市。
+AMBER	你更大嘅風險係 QQQ:大約佔你流動資產淨值(Webull 加 Futu)嘅72%。
+
+B2	點解唔買 Google 或 Nvidia? | 兩間生意都好強;你已經透過 QQQ 持有佢哋。
+T	主要原因:冇國債息率來源(你答咗「暫時唔要」),所以冇買入價位。
+S	Google:12月15日收市價 US$262.57
+T	過去12個月每股盈利 US$19.15,當中 US$8.21 係投資收益。
+T	用公司嘅計法,美國10年期國債息率要0.42%或以下先過關。
+G	利益衝突:公司嘅 AI 係 Anthropic 整嘅,而據報 Alphabet 有投資 Anthropic。
+S	Nvidia:12月15日收市價 US$119.22
+T	Nvidia 嘅 CEO 11月11日辭職;11月23日宣布復職。
+T	12月9日遲咗交嘅季度報告:美國當局嘅調查;可能有出口罰款,金額未知。
+T	用公司嘅計法,國債息率要0.09%或以下先過關。
+G	如果營運開支維持喺過去12個月佔收入嘅比例,呢個數係1.09%;只供參考。
+G	CRO 每個否決理由,單獨都足夠。要重新考慮任何一隻:睇 CRO 12月17日檢討嘅最後一部分。
+
+B2	咁你嘅 QQQ 呢? | 你嘅估算:總共大約 US$6,460,其中 QQQ 大約 US$4,640
+BOX	CRO 對 QQQ 嘅兩個條件,全文
+N	交 Invesco 或 Nasdaq 出嘅 QQQ 完整持股名單,美東12月22日星期二收市前。
+T	要有 GICS 行業比重;名單日期要係2026年12月21日或之後。
+G	之後 CRO 會喺一個交易日內重新裁決。
+G	CRO 對每類持倉嘅比例範圍嘅重新裁決,仍然要喺美東12月21日星期一收市前出。
+N	美東2026年12月23日星期三收市前:QQQ 最多佔流動資產淨值35%。
+G	按12月16日嘅估算,即係 QQQ 最多大約 US$2,261:要賣大約 US$2,379。
+T	除非第1項嘅名單顯示,QQQ 再大啲,行業上限同 AI 股合計上限都過關。
+T	以同一日由 Futu 導出嘅只讀資料計算。
+ENDBOX
+G	導出方法:喺你部電腦執行 <<python futu_export.py --real>>,再將導出嘅檔案傳畀 AI。
+S	QQQ 賣出價位,由你書面接受或拒絕:
+T	如果 QQQ 嘅每週收市價低過589.00,就喺下一個美股開市賣出。
+G	由12月15日收市價計,按你嘅估算大約蝕 US$278;開市價再低就蝕多啲。
+G	呢個價位永遠唔會調低。只有老詹可以調高,而且要出一份註明日期嘅新報告。
+G	喺 Futu 落任何單之前(包括賣單),先睇 CRO 嘅資金規則(12月17日補充)。
+
+FOOT	2026年12月17日。AI 預測唔到價錢。AI 嘅各個角色用同一批資料,所以佢哋嘅共識唔算獨立。公司申報文件開唔到;唔係嚟自 Webull 嘅數字,係嚟自新聞報道。研究同決策支援,唔係投資建議。每一張單都由你自己落,AI 一張都唔會落。全文:12月17日嘅各份報告。
