@@ -80,3 +80,31 @@ Mid-cycle capex ÷ revenue = FY2025's ratio, the last full year at AI scale, as 
 **N5 Sensitivity [A].** Rate 10–14% × mid-cycle EBIT margin ×0.8–1.2; rate × growth scale ×0.7–1.3.
 
 *Limits: rules, not values. The AI cannot predict prices; the scenario paths are judgements. Research and decision support, not financial advice.*
+
+## Amendment, 17 Dec (Owner chose B)
+*Appended before I opened any GOOGL or NVDA financials, price file, P/E, target or rating. Basis: the Owner's ruling of 16–17 Dec (B, with 菲比斯's two conditions) and "Not now" on a 10-year source, as relayed by the CEO. The text above is unchanged; this section governs where they conflict.*
+
+**B1 Rate.** r = 10-year US yield + Blume 2-year weekly β × 4.75% (**4.75% is an unsourced convention**, flagged). β (`betas.json`, 108 weeks to 15 Dec): GOOGL 1.165, NVDA 1.698.
+
+**B2 Margin.** From 菲比斯's moat class: 20% wide, 30% narrow, 40% none or eroding. 菲比斯's add-ons can only raise it. "Eroding" follows 菲比斯's written test; Ai 管理層 checks each label. If no class is filed, all three margins are shown.
+
+**B3 Output per name, nothing more**
+- **Central by rate:** r = 8–15% in 1-point steps, each row labelled with its implied yield (r − β × 4.75%), plus the break-even row.
+- **Break-even yield y\***, at which central × (1 − margin) = last daily close. If y\* ≤ 0, the report says "B cannot pass at any positive yield."
+- **No buy price or trigger** until B's first reset is filed. The CRO's veto holds at any price until then (`reports/risk/2026-12-12-valuation-rules-review-cro.md` :58; VR-2, :36).
+- **No 10-year figure,** whether from search extracts or Webull's stale feed (last trade April 2024).
+
+**B4 Changes**
+| Rule | Was | Now |
+|---|---|---|
+| S5 | 12% binding; range; buy-below; gate | **Withdrawn.** 12% is only an unlabelled grid row, with no buy-below |
+| S6 | Not binding | Binding, as B1–B3 |
+| S7 | Bear RONIC = rate | = the row's rate |
+| S8 | Score from the central at 12% | **Dropped.** At y\*, central = close ÷ (1 − margin) by construction, so the score would be 50 ÷ (1 − margin) for every stock: it would measure moat class, not price. The committee gets y\*; I invent no score mapping |
+| S9 | Flag a central within 5% of a consensus figure or the close | No single central exists. Instead: the rate at which the central equals the close or any consensus figure seen (information) |
+| G5, N5 | Rate axis 10–14%, centred on 12% | 8–15%, no centre |
+| Deliverable | Range and target price | Value by rate; no target until a yield exists |
+
+Unchanged: S1–S4, S7 weights and terminal growth, G1–G4, N1–N4.
+
+*Limit: without a 10-year yield, B can say only what yield would justify the price, not whether the price is cheap.*
