@@ -133,3 +133,7 @@ Instrument 85 · stop 10 · valuation 30 (none on file [A]) · event 35 · corre
 **Risk score (QQQ hold):** 41 → **43** (measurability 25 → 35) [D]. Still not compliant.
 
 *Arithmetic on Owner estimates, not a forecast. Not financial advice. No agent places orders.*
+
+*CEO corrections, 17 Dec, from Ai 管理層's audit (`reports/committee/2026-12-17-googl-nvda-audit.md`, PASS WITH CORRECTIONS):*
+- *F4 (:3): VB-2 was not approved by the Owner on 17 Dec; every VB-2 line above the 17 Dec addendum is information only (addendum §A).*
+- *F9 (:57, :107): 20 Nov was not the largest fall on file; the worst QQQ day is 5 Nov 2026, −6.49% (691.95 → 647.05). For the drawdown from the high, use the 759.66 close, not the 762.86 intraday high: ~13.2% book drawdown if bought at the high, leaving ~6.8 points to the 20% budget.*

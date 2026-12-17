@@ -140,3 +140,9 @@ GOOGL also fails with its $135.2B of investments removed [W]: 31.5% at the end, 
   - [OA] [OpenAI](https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/).
 
 Research and decision support, not financial advice.
+
+*CEO corrections, 17 Dec, from Ai 管理層's audit (`reports/committee/2026-12-17-googl-nvda-audit.md`, PASS WITH CORRECTIONS):*
+- *F1 (:70): "$180–190B" is April's capex guidance; Alphabet raised it to $195–205B in July (news :38; management :19). Equity raised in 2026: $61.9B net equity issued Jan–Sep ($49.6B in Q2, $12.4B in Q3; Webull cash flow).*
+- *F2 (:85): NVDA's CEO resigned 11 Nov (8-K date); the reinstatement was announced 23 Nov.*
+- *F3 (:8): both ERODING labels rest only on the return-on-capital measure, which any heavy AI-capex name trips; the gross-margin measure trips for neither. Owner-facing wording: "capital grew faster than profit", not "lead shrinking".*
+- *F14: the Owner's B ruling was on disk before this report (d9ecb12, memory/decisions/2026-12-17-valuation-option-b.md); "$136.8B" does not reproduce from Webull (9-month other income $128.1B) and is withdrawn in favour of the Webull figure; the disclosure line should also name Alphabet's reported Anthropic stake.*

@@ -117,3 +117,10 @@ Gap-fills G-a to G-j (script header) were fixed before the first run; one later 
 - **Limits:** model values, not forecasts; the AI cannot predict prices. The agents share one data pack; sec.gov was blocked. The D&A fits tested move the break-evens by 0.03 points or less.
 
 Research and decision support, not financial advice.
+
+*CEO corrections, 17 Dec, from Ai 管理層's audit (`reports/committee/2026-12-17-googl-nvda-audit.md`, PASS WITH CORRECTIONS):*
+- *F5 (:98–99) [A]: listed SpaceX shares may sit in Alphabet's $265.1B of cash and marketable securities rather than the $135.2B used; if so, the "holdings excluded" test (−$8.73) understates how much the value rests on stakes. 巴爺爺 splits the $265.1B once sec.gov resolves.*
+- *F7 (:111): departure 6, not logged before: GOOGL's working-capital change set to zero, and GOOGL legal accruals not modelled. Each can only lower the break-even.*
+- *F8 (:90): NVDA per-share claims: leases at present value $0.49 / $0.25; guarantees at face $0.81 / $0.41.*
+- *F15: B3's break-even row is in the top block (0.42% / 0.09%). The audit's second request, the rate at which GOOGL's central equals an analyst target, is declined: amendment B4 replaced the consensus flag with the rate at which value equals the close (7.65% / 12.30%), and rule R9 keeps targets out of the valuation.*
+- *Owner-page rule (audit): NVDA's 0.09% is shown with its 1.09% at the TTM opex ratio (information only); no 10-year search extract is ever placed beside a break-even.*

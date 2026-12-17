@@ -131,3 +131,6 @@ How the EPS adjustments were built:
 - N3Q https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
 - N4 https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm
 - NQ1 https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm
+
+*CEO corrections, 17 Dec, from Ai 管理層's audit (`reports/committee/2026-12-17-googl-nvda-audit.md`, PASS WITH CORRECTIONS):*
+- *F13 (:73): buybacks $62.1B here v $61.2B in the management report v Webull net −$60.4B; unreconciled until sec.gov resolves. Not used on the Owner page.*

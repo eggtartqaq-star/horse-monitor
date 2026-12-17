@@ -64,3 +64,7 @@
 **Routing:** Peterson (Fed, yields); LeBron James (China halt, Megaspeed); The dictator (probes, Commerce rule, appeals); 巴爺爺, 𢦀鳩仔 (Q2 gain, P/E, marks, extra week); Peter (governance).
 
 Research only; the committee and the Owner decide. The AI cannot predict markets.
+
+*CEO corrections, 17 Dec, from Ai 管理層's audit (`reports/committee/2026-12-17-googl-nvda-audit.md`, PASS WITH CORRECTIONS):*
+- *F10 (:20, :11): the 12 Nov figures agree: Webull's 12 Nov bar closed −4.34% after an intraday low of −14.35%. The ~20.5× P/E removes only Q2's gain; with all 2026 equity gains removed, TTM EPS is ~10.94 (巴爺爺), about 24× the 15 Dec close.*
+- *NVDA's CEO: resigned 11 Nov (8-K date); reinstatement announced 23 Nov.*

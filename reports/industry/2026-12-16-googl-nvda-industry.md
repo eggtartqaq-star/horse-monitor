@@ -185,3 +185,7 @@ In log terms, roughly half to two-thirds of the fall is NVDA-specific [C, E]. In
 - [D] `reports/equity/models/2026-12-16-googl-nvda/webull/` · `reports/quant/models/2026-12-10-scan/data/`
 
 Research and decision support, not financial advice.
+
+*CEO corrections, 17 Dec, from Ai 管理層's audit (`reports/committee/2026-12-17-googl-nvda-audit.md`, PASS WITH CORRECTIONS):*
+- *F11 (:13): the evidence does not rule out share loss or a cycle turn; read "mainly company-specific" as the larger part of the 4 Nov–9 Dec fall, not the whole.*
+- *F12 (:46, :55): the $390B purchase-commitment figure is cited to a source headlined "$518b from $366b" and is unreconciled; "opex 9.5%" is untagged (Webull TTM: 8.8%).*

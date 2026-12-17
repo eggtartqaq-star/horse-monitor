@@ -51,3 +51,6 @@ Once a debit exists, a QQQ fall can trigger a margin call. L-1 to L-5 apply.
 - No 2000–02, 2008 or 2020 in the data: tails understated.
 
 *The AI cannot predict markets. Research, not advice.*
+
+*CEO corrections, 17 Dec, from Ai 管理層's audit (`reports/committee/2026-12-17-googl-nvda-audit.md`, PASS WITH CORRECTIONS):*
+- *F4 (:25): VB-2 was not approved by the Owner on 17 Dec; the "0.34% left" line is information only (CRO addendum §A).*
