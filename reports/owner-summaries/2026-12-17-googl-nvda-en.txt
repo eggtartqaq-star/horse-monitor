@@ -1,4 +1,5 @@
 # Layout (English): answer to the Owner's 16 Dec request "evaluate Google and Nvidia, give me a full report", plus the CRO's QQQ deadlines. One A4 page. 排版師, 2026-12-17.
+# CEO, 18 Dec: Ai 管理層's fixes 1, 2, 5, 6, 7 applied to this English source so the record matches the Cantonese (owner-page audit). Fixes 3-4 (本公司) are Cantonese-only: "the firm's" is already unambiguous here.
 # CEO, 17 Dec: first render overflowed by about 330 px (lastBlockBottom 1384, footerBottom 1452). Applied 排版師's cuts (1)-(4) and shortened every wrapping line outside
 #   the red boxes. The CRO box keeps every clause of T-1 and T-2 (CRO16 :114-115); wording moved closer to the CRO's own ("Full QQQ holdings ... from Invesco or Nasdaq").
 #   "AI-group limits" = the CRO's cluster test. Cut rows stay on file: US$61.9B (CEO summary :14); Thursday weekly close in the weeks of 25 Dec and 1 Jan (TECH :74-75, repeated in chat).
@@ -149,12 +150,12 @@ LEAD	Under the firm's rules, neither can be bought now.
 C	The CRO has vetoed both: any size, any account, part shares and options included.
 BOX	What you need to do
 N	Send your Futu details by chat — by 5 am 19 Dec, HK time (10 min)
-G	QQQ shares, cost, date bought; cash per currency, settled or not; any debit or margin interest. No account number.
+G	QQQ shares, cost, date bought; any other positions or orders; cash per currency, settled or not; any debit or margin interest. No account number.
 N	Accept or decline the QQQ sell level, 589, in writing — same time (5 min)
 N	Meet the two QQQ conditions in the red box — by 5 am 23 and 24 Dec (20 min)
 ENDBOX
 G	HK times above are the US closes of Fri 18, Tue 22 and Wed 23 Dec.
-AMBER	Your bigger risk is QQQ: about 72% of your total liquid assets.
+AMBER	Your bigger risk is QQQ: about 72% of your total liquid assets, on your estimates.
 
 B2	Why not Google or Nvidia? | Strong businesses; you already own both through QQQ.
 T	Main reason: no bond-rate source (your "not now"), so no buy price.
@@ -163,11 +164,11 @@ T	12-month profit, US$19.15 a share, includes US$8.21 of investment gains.
 T	Passes the firm's method only if the US 10-year bond rate is 0.42% or less.
 G	Conflict of interest: the firm's AI is made by Anthropic, which Alphabet is reported to have invested in.
 S	Nvidia: US$119.22 at the 15 Dec close
-T	Its CEO resigned on 11 Nov; a return was announced on 23 Nov.
+T	Its CEO resigned (announced 11 Nov); a return was announced on 23 Nov.
 T	Late 9 Dec quarterly report: US probes; possible export fines, amount unknown.
 T	Passes the firm's method only if the bond rate is 0.09% or less.
 G	1.09% if its running costs stay at the last 12 months' share of sales; for information only.
-G	Each CRO reason is enough on its own. To reopen either: the last part of the CRO's 17 Dec review.
+G	Each CRO reason is enough on its own. To reopen either: part 6 of the CRO's 17 Dec review.
 
 B2	What about your QQQ? | Your estimates: about US$4,640 of about US$6,460
 BOX	The CRO's two QQQ conditions, in full
@@ -185,6 +186,6 @@ S	The QQQ sell level, for you to accept or decline in writing:
 T	If QQQ's weekly close is below 589.00, sell at the next US open.
 G	From the 15 Dec close, that is a loss of about US$278 on your estimate; more if it opens lower.
 G	The level is never lowered. Only 老詹 raises it, in a new dated report.
-G	Before any Futu order, sells included, read the CRO's funding rules (17 Dec addendum).
+G	Before any Webull or Futu order, sells included, read the CRO's funding rules (17 Dec addendum).
 
 FOOT	17 Dec 2026. The AI cannot predict prices. Its agents share one set of data, so their agreement is not independent. Company filings could not be opened; figures not from Webull come from news reports. Research and decision support, not investment advice. You place every order; the AI places none. Full text: the 17 Dec reports.

@@ -1,4 +1,5 @@
 # 翻譯官, 2026-12-17. Cantonese of reports/owner-summaries/2026-12-17-googl-nvda-en.txt (d62329f); the English comment lines below are copied unchanged. NEW glossary terms used (added to knowledge/owner-glossary-yue.md): Futu (Latin letters, never 富途); 流動資產淨值(Webull 加 Futu); 完整報告; 喺對話入面傳; 股數; 成本; 買入日; 每種貨幣現金; 交收咗定未; 孖展利息; 戶口號碼; 書面接受或拒絕; 賣出價位; 同一時間; 紅框; …收市前 / …朝早5點前 for "by"; 國債息率來源; 暫時唔要; 公司嘅計法; 每股盈利; 投資收益; 利益衝突; 據報有投資; 宣布復職; 季度報告; 遲咗交; 美國當局嘅調查; 出口罰款; 金額未知; 營運開支; 佔收入嘅比例; 只供參考; 每個否決理由,單獨都足夠; 重新考慮; CRO 12月17日檢討; CRO 對 QQQ 嘅兩個條件; 持股名單; Invesco 或 Nasdaq 出嘅; GICS 行業比重; 每類持倉嘅比例範圍; 行業上限; AI 股合計上限; QQQ 再大啲; 同一日由 Futu 導出嘅只讀資料; 導出方法; 每週收市價; 開市價再低就蝕多啲; 永遠唔會調低; 註明日期嘅新報告; 資金規則; 包括賣單; 新聞報道.
+# CEO, 18 Dec: Ai 管理層's pre-delivery check (reports/committee/2026-12-17-googl-nvda-owner-page-audit.md, PASS WITH CORRECTIONS): fixes 1-7 applied exactly as written. Red box unchanged (verified in full against CRO16 :114-115). New term: 掛單 = open order.
 # CEO, 17 Dec: first Cantonese render exit 0 with 107 px spare, so two clarity edits: N2 prints the deadline in full (「同一時間」 could read as "at the same moment"); box N1 gains a leading 「交」 (CRO16 :114 "supplied by the close of Tue 22 Dec").
 # Layout (English): answer to the Owner's 16 Dec request "evaluate Google and Nvidia, give me a full report", plus the CRO's QQQ deadlines. One A4 page. 排版師, 2026-12-17.
 # CEO, 17 Dec: first render overflowed by about 330 px (lastBlockBottom 1384, footerBottom 1452). Applied 排版師's cuts (1)-(4) and shortened every wrapping line outside
@@ -151,25 +152,25 @@ LEAD	按公司嘅規則,兩隻而家都唔可以買。
 C	CRO 否決咗兩隻股:買幾多、用邊個戶口都唔得,包括唔夠一股嘅碎股同期權。
 BOX	你要做
 N	喺對話入面傳 Futu 資料 —— 香港時間12月19日朝早5點前(大約 10 分鐘)
-G	QQQ 股數、成本、買入日;每種貨幣現金,交收咗定未;有冇欠款或孖展利息。唔要戶口號碼。
+G	QQQ 股數、成本、買入日;有冇其他持倉或掛單;每種貨幣現金,交收咗定未;有冇欠款或孖展利息。唔要戶口號碼。
 N	書面接受或拒絕 QQQ 賣出價位 589 —— 12月19日朝早5點前(大約 5 分鐘)
 N	做到紅框嘅兩個 QQQ 條件 —— 12月23、24日朝早5點前(大約 20 分鐘)
 ENDBOX
 G	上面係香港時間,即係美東12月18日星期五、12月22日星期二同12月23日星期三收市。
-AMBER	你更大嘅風險係 QQQ:大約佔你流動資產淨值(Webull 加 Futu)嘅72%。
+AMBER	你更大嘅風險係 QQQ:按你嘅估算佔流動資產淨值(Webull 加 Futu)大約72%。
 
 B2	點解唔買 Google 或 Nvidia? | 兩間生意都好強;你已經透過 QQQ 持有佢哋。
 T	主要原因:冇國債息率來源(你答咗「暫時唔要」),所以冇買入價位。
 S	Google:12月15日收市價 US$262.57
 T	過去12個月每股盈利 US$19.15,當中 US$8.21 係投資收益。
-T	用公司嘅計法,美國10年期國債息率要0.42%或以下先過關。
-G	利益衝突:公司嘅 AI 係 Anthropic 整嘅,而據報 Alphabet 有投資 Anthropic。
+T	用本公司嘅計法,美國10年期國債息率要0.42%或以下先過關。
+G	利益衝突:本公司嘅 AI 係 Anthropic 整嘅,而據報 Alphabet 有投資 Anthropic。
 S	Nvidia:12月15日收市價 US$119.22
-T	Nvidia 嘅 CEO 11月11日辭職;11月23日宣布復職。
+T	Nvidia 嘅 CEO 辭職(11月11日公布);11月23日宣布復職。
 T	12月9日遲咗交嘅季度報告:美國當局嘅調查;可能有出口罰款,金額未知。
-T	用公司嘅計法,國債息率要0.09%或以下先過關。
+T	用本公司嘅計法,國債息率要0.09%或以下先過關。
 G	如果營運開支維持喺過去12個月佔收入嘅比例,呢個數係1.09%;只供參考。
-G	CRO 每個否決理由,單獨都足夠。要重新考慮任何一隻:睇 CRO 12月17日檢討嘅最後一部分。
+G	CRO 每個否決理由,單獨都足夠。要重新考慮任何一隻:睇 CRO 12月17日檢討第6部分。
 
 B2	咁你嘅 QQQ 呢? | 你嘅估算:總共大約 US$6,460,其中 QQQ 大約 US$4,640
 BOX	CRO 對 QQQ 嘅兩個條件,全文
@@ -187,6 +188,6 @@ S	QQQ 賣出價位,由你書面接受或拒絕:
 T	如果 QQQ 嘅每週收市價低過589.00,就喺下一個美股開市賣出。
 G	由12月15日收市價計,按你嘅估算大約蝕 US$278;開市價再低就蝕多啲。
 G	呢個價位永遠唔會調低。只有老詹可以調高,而且要出一份註明日期嘅新報告。
-G	喺 Futu 落任何單之前(包括賣單),先睇 CRO 嘅資金規則(12月17日補充)。
+G	喺 Webull 或 Futu 落任何單之前(包括賣單),先睇 CRO 嘅資金規則(12月17日補充)。
 
 FOOT	2026年12月17日。AI 預測唔到價錢。AI 嘅各個角色用同一批資料,所以佢哋嘅共識唔算獨立。公司申報文件開唔到;唔係嚟自 Webull 嘅數字,係嚟自新聞報道。研究同決策支援,唔係投資建議。每一張單都由你自己落,AI 一張都唔會落。全文:12月17日嘅各份報告。

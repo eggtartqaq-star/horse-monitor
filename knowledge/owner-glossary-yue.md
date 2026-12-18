@@ -330,3 +330,5 @@ brackets in the long detail files only. In Owner front pages and PDFs, give no E
 | "a new dated report" | 註明日期嘅新報告 | |
 | funding rules (CRO) | 資金規則 | "sells included" = 包括賣單 |
 | news reports | 新聞報道 | |
+| open order (pending, not filled) | 掛單 | "any other positions or orders" = 有冇其他持倉或掛單 (Ai 管理層, 18 Dec) |
+| "the firm's" under a company heading | 本公司嘅 | use 本公司 where a plain 公司 could be read as the company named above (Ai 管理層, 18 Dec); a plain 公司嘅 stays fine before any company heading |
