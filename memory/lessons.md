@@ -36,3 +36,8 @@ prompt improvements.
     - **Rules tightened** in `templates/owner-brief.md`, `document-designer.md` and `translator.md`: no codes, no English brackets, one idea per line of about ≤ 25 characters, no Markdown, page 1 holds only what to do now.
     - **Delivery** is now a designed PDF.
     - **Lesson:** a short document is not a clear one. Measure clarity by the reader's words, not by line count.
+
+- **L-014 (2026-12-23)** — *A deadline the firm owes needs a scheduled check-in; this session acts only when the Owner writes.*
+  - **What happened:** the CRO's A-9 band re-ruling was due by the US close of Mon 21 Dec (CRO16 T-1). Nothing ran between the Owner's messages of 18 and 23 Dec, so it was delivered late, on 23 Dec (`reports/risk/2026-12-23-qqq-owner-exception-cro.md`). The Owner-side dates in the same ruling (18 and 22 Dec) also passed without a reminder. A third miss of the same kind: the backdated QQQ purchase record that CRO16 :28 asked 腦大裝草 for on 16 Dec was never filed. The first QQQ record is the 23 Dec decision record.
+  - **Action:** whenever a ruling sets a date the firm owes, the CEO schedules a `send_later` check-in for it in the same turn, and names the check-in in the chat reply. Owner-side dates get a check-in too, so the firm can remind the Owner. A check-in that fires re-reads the ruling before acting.
+

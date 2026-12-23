@@ -137,3 +137,5 @@ Instrument 85 · stop 10 · valuation 30 (none on file [A]) · event 35 · corre
 *CEO corrections, 17 Dec, from Ai 管理層's audit (`reports/committee/2026-12-17-googl-nvda-audit.md`, PASS WITH CORRECTIONS):*
 - *F4 (:3): VB-2 was not approved by the Owner on 17 Dec; every VB-2 line above the 17 Dec addendum is information only (addendum §A).*
 - *F9 (:57, :107): 20 Nov was not the largest fall on file; the worst QQQ day is 5 Nov 2026, −6.49% (691.95 → 647.05). For the drawdown from the high, use the 759.66 close, not the 762.86 intraday high: ~13.2% book drawdown if bought at the high, leaving ~6.8 points to the 20% budget.*
+
+*Pointer, 23 Dec 2026 (CRO): T-1 and T-2 (:114-115) are superseded by `reports/risk/2026-12-23-qqq-owner-exception-cro.md` (T-2 not met by the Owner's decision, an Owner-accepted breach; T-1 moot); L-1 to L-5 (:125-129) stand.*

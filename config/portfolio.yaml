@@ -30,13 +30,34 @@ rebalance_cadence: quarterly
 # 17 Dec (Owner): the other account is at Futu; margin account, margin cannot be turned off. No HKEX positions
 #   (the November 6160.HK and 3416.HK holdings are closed; proceeds and dates not given). Funding control for both
 #   accounts: CRO L-1..L-5 (reports/risk/2026-12-16-owner-portfolio-cro.md §3). Read-only check: scripts/futu_export.py --real.
+# 23 Dec (Owner): keeps all QQQ, "a long-term investment over 20 years"; declined 老詹's 589 level and the CRO's T-2.
+#   Treatment chosen by the Owner: EXCEPTION ONLY. Limits unchanged (config/risk-limits.yaml); QQQ stays flagged as an
+#   Owner-accepted breach. Consequences: reports/risk/2026-12-23-qqq-owner-exception-cro.md.
 holdings:
-  - ticker: QQQ
+  - ticker: QQQ                 # at Futu
     sleeve: etf
-    value_usd_approx: 4640      # Owner: ~80% of ~US$5,800 in the other account (estimate; shares and cost not given)
-    as_of: 2026-12-16
+    shares: 7.469               # Owner chat, 23 Dec (not broker-verified)
+    cost_basis: 705.369         # per share, Owner chat, 23 Dec; total US$5,268.40 [D]
+    opened: unknown             # purchase date not given
+    value_usd_approx: 5063.91   # 7.469 x 677.99 (22 Dec close, Webull snapshot pre_close, 23 Dec) [D]
+    as_of: 2026-12-22
     source: owner_chat
-    decision_record: none       # bought by the Owner outside the committee process (rule 2: Owner is final authority)
+    status: owner_accepted_breach
+    horizon_years: 20           # Owner, 23 Dec, for QQQ: "a long-term investment over 20 years"
+    review_date: 2027-03-31     # CRO 23 Dec QE-7 (quarterly cadence)
+    drawdown_watch_close: 576.61  # CRO 23 Dec QE-6 [D]: book -20% from a peak at the 759.66 close (6 Oct); 533.18 if the peak is the cost.
+                                  #   Recomputed on a new QQQ closing high, any cash change, or when purchase dates arrive.
+    decision_record: memory/decisions/2026-12-23-qqq-hold-owner-exception.md
+  - ticker: NVDA                # at Webull
+    sleeve: ai
+    shares: 0.01415             # free reward from Webull (Owner, 23 Dec); cost 0.00; no order in the history
+    cost_basis: 0.00
+    value_usd_approx: 1.93      # last 136.08, Webull read-only pull 23 Dec
+    as_of: 2026-12-23
+    source: webull_readonly     # reports/portfolio/2026-12-23-webull-readonly-log.md
+    status: owner_decision_pending   # hold or sell (CRO 23 Dec §4 recommends a sale, under L-1..L-3); if held, 老詹's 108.00 level is accepted or declined in writing
+    decision_record: none       # a gift, not an entry; CRO ruling 2026-12-23 §4
 
-cash_balance: 1820.40   # USD, estimate: other account ~1,160 (Owner, 16 Dec) + Webull 660.40 (read-only pulls 2026-12-11 and 2026-12-16; reports/portfolio/2026-12-16-webull-readonly-log.md)
-liquid_net_worth_usd_approx: 6460   # Owner, 16 Dec: "the Webull account and this account"; estimate until both are verified
+cash_balance: 1160.01   # USD, estimate: Futu ~1,160 (Owner, 16 Dec; not updated) + Webull 0.01 (read-only pull 23 Dec). Webull's 660.40 was withdrawn for living expenses (Owner, 23 Dec)
+liquid_net_worth_usd_approx: 6225.85   # [D] QQQ 5,063.91 + Futu cash ~1,160 + Webull 1.94; QQQ ~81.3%. Estimate until Futu is verified
+# Futu leverage: UNVERIFIED since 16 Dec. Futu cash by currency, settled or not, debits and margin interest are unknown (CRO 23 Dec §2).

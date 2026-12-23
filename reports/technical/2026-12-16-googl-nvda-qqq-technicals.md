@@ -95,3 +95,5 @@ If a trigger week matched the file's worst week, from the level (illustration, n
 **GOOGL 31 / 100 · NVDA 18 / 100** (weekly trend, daily trend, momentum, volume, location: 4/5/9/6/7 and 2/2/7/3/4).
 
 Past prices and arithmetic only (`knowledge/ai-limitations.md`); not financial advice.
+
+*CEO note, 23 Dec: the QQQ weekly-close level of 589.00 was **declined by the Owner in writing** on 23 Dec ("I don't accept to sell QQQ because it is a long-term investment over 20 years"). It is not in force, and `stop_required` is recorded as an Owner-accepted breach (`memory/decisions/2026-12-23-qqq-hold-owner-exception.md`; `reports/risk/2026-12-23-qqq-owner-exception-cro.md`).*
