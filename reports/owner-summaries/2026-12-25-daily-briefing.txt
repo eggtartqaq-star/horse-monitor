@@ -1,4 +1,5 @@
 # 翻譯官, 2026-12-25. Cantonese of reports/owner-summaries/2026-12-25-daily-briefing-en.txt (3da217a); the English comment lines below are copied unchanged. NEW glossary terms used (added to knowledge/owner-glossary-yue.md): 每日簡報; 未完成嘅事; 唔急; 賣定留; 冇死線; Webull 送嘅 Nvidia 碎股; 建議賣; CRO 12月23日裁決第4部分 / 第3部分; 最大嘅風險集中; 對你:; 中美貿易休戰; 晶片出口法案; 特朗普; 特朗普對法案嘅決定,限期係…; 報道互相矛盾,未知特朗普會點揀; 揚言; 「堅決反制措施」; AI 晶片公司; 伊朗; 海灣船隻; 暫時未見有談判; 油價; 通脹; 利率; 壓住 QQQ; 主要壓力; 加息; 市場估…嘅機會大約…; Peterson 嘅睇法,唔係預測; 經濟增長; S&P (Latin letters, per the CEO; not 標普); 信貸評級; 仍然被否決; 警戒價位; 下限; 你嘅成本; 未核實; 冇新嘅風險警報; CRO 嘅規則全文; 見到嗰日; 由你決定; 唔會自動賣出任何嘢; 聯儲局; 會議紀錄; 重要日子; 美股重開; 半日市; 休市; 美股交易時間; 未確認; 觀察名單; 1月14日前暫時未有公佈日期; 嚟自新聞搜尋; 官方網站; 經濟資料; 搜尋結果摘錄; 先列香港時間.
+# CEO, 25 Dec: Ai 管理層's check (reports/committee/2026-12-25-daily-briefing-audit.md, PASS WITH CORRECTIONS): F-1..F-4 applied as written. The CEO's earlier cash-row wording summarised QE-4 and is withdrawn; QE-4 is now covered by the pointer row only (quoted in full in chat if asked). This note supersedes the older QE-4 mapping notes below.
 # CEO, 25 Dec (after translation): two clarity fixes in both languages. Nvidia row: "outside QQQ" (QQQ itself holds Nvidia). Cash row: stated as the withdrawal that would breach QE-4 (CRO23 :40; SNAP: US$594.77 on the CRO's withdrawal measure), so it cannot be read as spare cash.
 # Layout (English): daily briefing, Fri 25 Dec 2026. One A4 page, read over coffee. 排版師, 2026-12-25.
 # CEO, 25 Dec: English render exit 0 (lastBlockBottom 925, footerBottom 967; about 156 px spare). Added "No account number." to the Futu details row (firm rule; the 17 Dec page carried it).
@@ -93,7 +94,7 @@
 #   dates, EARN :6-7) are not named: tickers in brackets would be English in brackets.
 # - The CRO's rule: "the same day it sees it" matters because the firm sees closes only in an Owner session or a scheduled check-in (CRO23 :59; lesson L-014). CRO23 :59 adds that the Owner may set an
 #   app price alert at 576.61 ("an alert is not an order"). That is not in CEO25, so it is not on the page. Offer it in chat if the CEO wishes.
-# - Futu details: the 17 Dec page added "No account number". CEO25 does not, so the page does not. Repeat it in chat when the Owner sends the details.
+# - Futu details: "No account number" was added to the printed row by the CEO, 25 Dec (firm rule; the 17 Dec page carried it).
 # - The detail file named in FOOT is the English CEO25. A Cantonese detail file would be 翻譯官's next job.
 # - Left off this page (rows or reading time; none is a CRO condition the Owner must act on today), all in CEO25:
 #   QQQ about 81% "of your money" in item 1 (the AMBER line carries it, :18); "Nvidia is vetoed for buying" in item 2 (moved to item 5, :20); the eight tankers near Basra and off Fujairah, 16-17 Dec (:21);
@@ -141,15 +142,15 @@ N	Webull 送嘅 Nvidia 碎股:賣定留? —— 冇死線(大約 2 分鐘)
 G	CRO 建議賣。你揀之前,先睇 CRO 12月23日裁決第4部分。
 N	喺對話入面傳你嘅 Futu 資料 —— 冇死線(大約 10 分鐘)
 G	每種貨幣現金,交收咗定未;有冇欠款或孖展利息;QQQ 買入日。唔要戶口號碼。
-AMBER	你最大嘅風險集中:QQQ 佔你流動資產淨值(Webull 加 Futu)大約81%。
+AMBER	你最大嘅風險集中:按你嘅估算,QQQ 佔你流動資產淨值(Webull 加 Futu)大約81%。
 
 B2	今日有咩重要嘅事? | 嚟自新聞搜尋;官方網站開唔到
 N	中美貿易休戰延長到2027年7月10日。
 G	對你:你嘅 QQQ 喺12月24日星期四半日市升咗0.53%,到680.84。
 N	晶片出口法案:特朗普對法案嘅決定,限期係1月1日(星期五)。
 G	報道互相矛盾,未知特朗普會點揀。
-G	中國揚言,如果法案簽咗,就會採取「堅決反制措施」。
-G	對你:AI 晶片公司佔 QQQ 好大部分。
+G	中國揚言,如果法案成為法律,就會採取「堅決反制措施」。
+G	對你:QQQ 持有美國大型 AI 晶片股。
 N	伊朗繼續襲擊海灣船隻,暫時未見有談判。
 G	對你:油價升會帶嚟通脹,跟住利率升,而利率升會壓住 QQQ。
 N	市場估美國1月加息嘅機會大約86%。
@@ -165,8 +166,8 @@ G	QQQ 比你嘅成本低 US$183,即係3.5%。
 G	QQQ 要跌15.3%,先會到 CRO 嘅警戒價位576.61。
 T	CRO 嘅規則全文:如果 QQQ 收市價等於或低過576.61,
 T	本公司見到嗰日就會話你知;由你決定;唔會自動賣出任何嘢。
-G	現金高過 CRO 嘅10%下限;提走超過大約 US$595 就會違反。
-G	CRO 對 QQQ 嘅全部規則,包括2027年3月31日嘅檢討,都喺 CRO 12月23日裁決第3部分。
+G	現金佔18.6%,高過 CRO 嘅10%下限。
+G	CRO 對 QQQ 同現金嘅全部規則,包括2027年3月31日嘅檢討,都喺 CRO 12月23日裁決第3部分。
 
 B2	之後有咩事? | 先列香港時間。重要日子:會議紀錄
 S	12月28日星期一晚上10:30,美股重開(紐約早上9:30)。

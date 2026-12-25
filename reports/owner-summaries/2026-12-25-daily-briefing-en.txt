@@ -1,4 +1,5 @@
 # Layout (English): daily briefing, Fri 25 Dec 2026. One A4 page, read over coffee. 排版師, 2026-12-25.
+# CEO, 25 Dec: Ai 管理層's check (reports/committee/2026-12-25-daily-briefing-audit.md, PASS WITH CORRECTIONS): F-1..F-4 applied as written. The CEO's earlier cash-row wording summarised QE-4 and is withdrawn; QE-4 is now covered by the pointer row only (quoted in full in chat if asked). This note supersedes the older QE-4 mapping notes below.
 # CEO, 25 Dec (after translation): two clarity fixes in both languages. Nvidia row: "outside QQQ" (QQQ itself holds Nvidia). Cash row: stated as the withdrawal that would breach QE-4 (CRO23 :40; SNAP: US$594.77 on the CRO's withdrawal measure), so it cannot be read as spare cash.
 # CEO, 25 Dec: English render exit 0 (lastBlockBottom 925, footerBottom 967; about 156 px spare). Added "No account number." to the Futu details row (firm rule; the 17 Dec page carried it).
 # Source: reports/owner-summaries/2026-12-25-daily-briefing-ceo.md (CEO25, committed). No fact on this page comes from anywhere else.
@@ -92,7 +93,7 @@
 #   dates, EARN :6-7) are not named: tickers in brackets would be English in brackets.
 # - The CRO's rule: "the same day it sees it" matters because the firm sees closes only in an Owner session or a scheduled check-in (CRO23 :59; lesson L-014). CRO23 :59 adds that the Owner may set an
 #   app price alert at 576.61 ("an alert is not an order"). That is not in CEO25, so it is not on the page. Offer it in chat if the CEO wishes.
-# - Futu details: the 17 Dec page added "No account number". CEO25 does not, so the page does not. Repeat it in chat when the Owner sends the details.
+# - Futu details: "No account number" was added to the printed row by the CEO, 25 Dec (firm rule; the 17 Dec page carried it).
 # - The detail file named in FOOT is the English CEO25. A Cantonese detail file would be 翻譯官's next job.
 # - Left off this page (rows or reading time; none is a CRO condition the Owner must act on today), all in CEO25:
 #   QQQ about 81% "of your money" in item 1 (the AMBER line carries it, :18); "Nvidia is vetoed for buying" in item 2 (moved to item 5, :20); the eight tankers near Basra and off Fujairah, 16-17 Dec (:21);
@@ -140,15 +141,15 @@ N	Nvidia reward share: sell or keep? — no deadline (about 2 min)
 G	The CRO recommends selling. Before you choose, see part 4 of its 23 Dec ruling.
 N	Send your Futu details by chat — no deadline (about 10 min)
 G	Cash per currency, settled or not; any debit or margin interest; the date QQQ was bought. No account number.
-AMBER	Your biggest exposure: QQQ is about 81% of your total liquid assets.
+AMBER	Your biggest exposure: QQQ is about 81% of your total liquid assets, on your estimates.
 
 B2	What matters today? | From news searches; official sites were blocked
 N	The US–China trade truce is extended to 10 Jul 2027.
 G	For you: your QQQ rose 0.53% to 680.84 on Thursday's half day.
 N	Chip-export bill: Trump's decision on it is due by Fri 1 Jan.
 G	Reports conflict on which way Trump will go.
-G	China threatens "resolute countermeasures" if it is signed.
-G	For you: AI chip makers are a large part of QQQ.
+G	China threatens "resolute countermeasures" if it becomes law.
+G	For you: QQQ holds the large US AI chip makers.
 N	Iran's attacks on Gulf shipping continue, with no talks known.
 G	For you: higher oil means inflation, then higher rates, which pressure QQQ.
 N	Markets see about an 86% chance of a US rate rise in January.
@@ -164,8 +165,8 @@ G	QQQ is US$183, or 3.5%, below what you paid.
 G	QQQ would have to fall 15.3% to reach the CRO's watch level, 576.61.
 T	The CRO's rule, in full: if QQQ closes at or below 576.61,
 T	the firm tells you the same day it sees it; you decide; nothing is sold automatically.
-G	Cash is above the CRO's 10% floor; withdrawing more than about US$595 would breach it.
-G	All the CRO's QQQ rules, including the 31 Mar 2027 review: part 3 of its 23 Dec ruling.
+G	Cash is 18.6%, above the CRO's 10% floor.
+G	All the CRO's rules on QQQ and cash, including the 31 Mar 2027 review: part 3 of its 23 Dec ruling.
 
 B2	What is coming up? | Hong Kong time first. Key date: the minutes
 S	Mon 28 Dec, 10:30 pm: US markets reopen (9:30 am New York).
