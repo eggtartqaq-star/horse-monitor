@@ -332,3 +332,63 @@ brackets in the long detail files only. In Owner front pages and PDFs, give no E
 | news reports | 新聞報道 | |
 | open order (pending, not filled) | 掛單 | "any other positions or orders" = 有冇其他持倉或掛單 (Ai 管理層, 18 Dec) |
 | "the firm's" under a company heading | 本公司嘅 | use 本公司 where a plain 公司 could be read as the company named above (Ai 管理層, 18 Dec); a plain 公司嘅 stays fine before any company heading |
+
+## Added 2026-12-25 (daily briefing, `reports/owner-summaries/2026-12-25-daily-briefing.txt`)
+
+| English | Cantonese | Note |
+|---|---|---|
+| daily briefing | 每日簡報 | "the CEO's 25 Dec briefing" = CEO 12月25日嘅簡報 |
+| open items (waiting on the Owner) | 未完成嘅事 | "Two open items" = 有兩件事未完成 |
+| "no rush" | 唔急 | |
+| "sell or keep?" | 賣定留? | |
+| no deadline | 冇死線 | top-block form 「{action} —— 冇死線(大約 N 分鐘)」 |
+| reward share (Nvidia, given by Webull) | Webull 送嘅 Nvidia 碎股 | later 「Webull 送嘅碎股」. Printed without the 唔夠一股 gloss on 25 Dec: "Webull 送嘅" and a US ticker (no board lots) rule out the odd-lot reading (排版師). Everywhere else keep the gloss (row "part of a share" above) |
+| "recommends selling" | 建議賣 | |
+| "part N of its <date> ruling" (CRO) | CRO <日期>裁決第N部分 | e.g. CRO 12月23日裁決第4部分; as for 檢討第6部分 on 17 Dec |
+| biggest exposure | 最大嘅風險集中 | "bigger risk" = 更大嘅風險 (17 Dec) |
+| "For you:" (top-5 lead-in) | 對你: | the same lead-in on every item |
+| US–China trade truce | 中美貿易休戰 | "is extended to" = 延長到 |
+| chip-export bill | 晶片出口法案 | |
+| Trump | 特朗普 | Hong Kong usage |
+| "Trump's decision on it is due by <date>" | 特朗普對法案嘅決定,限期係<日期> | neutral: no "sign or veto", and no 要決定 (which can read as "must act") |
+| "Reports conflict on which way Trump will go" | 報道互相矛盾,未知特朗普會點揀 | never print either reported quote |
+| threatens (a government) | 揚言 | |
+| "resolute countermeasures" | 「堅決反制措施」 | keep the quote marks: the reports' wording |
+| AI chip makers | AI 晶片公司 | "a large part of QQQ" = 佔 QQQ 好大部分 |
+| Iran | 伊朗 | "attacks on Gulf shipping continue" = 繼續襲擊海灣船隻 |
+| Gulf shipping | 海灣船隻 | |
+| "no talks known" | 暫時未見有談判 | not 冇談判, which is stronger than the source |
+| oil / inflation / rates | 油價 / 通脹 / 利率 | "higher oil means inflation" = 油價升會帶嚟通脹 |
+| "pressure QQQ" / "main pressure" | 壓住 QQQ / 主要壓力 | |
+| rate rise | 加息 | |
+| "Markets see about an 86% chance" | 市場估…嘅機會大約86% | the odds are the markets', not the AI's |
+| "<name>'s view, not a forecast" | <name> 嘅睇法,唔係預測 | keep 唔係預測 in every version |
+| growth (economic) | 經濟增長 | |
+| S&P | S&P | Latin letters (CEO, 25 Dec). 排版師 proposed 標普; not used |
+| credit rating | 信貸評級 | "cut to" = 降到; AA− is copied as it is |
+| "stays vetoed" | 仍然被否決 | 排版師's 仍然否決 can read as "still vetoes"; 被 keeps it passive |
+| watch level (CRO) | 警戒價位 | see "price level" = 價位 |
+| floor (the CRO's cash minimum) | 下限 | "the CRO's floor of 10% of your total liquid assets" = CRO 嘅下限…下限係你流動資產淨值嘅10% |
+| "what you paid" | 你嘅成本 | see "cost" = 成本 |
+| "not checked" (a figure) | 未核實 | |
+| "no new risk alert" | 冇新嘅風險警報 | |
+| "The CRO's rule, in full" (one rule, not a box) | CRO 嘅規則全文 | a full set of conditions stays 「CRO 嘅全部條件」 |
+| "the firm tells you the same day it sees it" | 本公司見到嗰日就會話你知 | **never 收市當日**: the firm sees a close only when you message it or at a check-in (CRO 23 Dec ruling :59; L-014) |
+| "you decide" | 由你決定 | |
+| "nothing is sold automatically" | 唔會自動賣出任何嘢 | keeps "nothing"; 唔會自動賣出 alone leaves the subject to the reader |
+| US central bank | 聯儲局 | one name per page; 美國央行 is also correct |
+| minutes (central bank) | 會議紀錄 | |
+| "key date" | 重要日子 | |
+| "US markets reopen" | 美股重開 | |
+| half day (market) | 半日市 | "Thursday's half day" = 12月24日星期四半日市 |
+| closed (a market, all day) | 休市 | |
+| "US hours" (stock market) | 美股交易時間 | the source (CEO 25 Dec :43) means stock-market hours; the bond market's early close is known |
+| "not confirmed" | 未確認 | |
+| watchlist | 觀察名單 | |
+| "none on file before <date>" (results) | <日期>前暫時未有公佈日期 | |
+| "from news searches" | 嚟自新聞搜尋 | |
+| official sites | 官方網站 | "were blocked" = 開唔到 |
+| economic items | 經濟資料 | |
+| "extracts from search results" | 搜尋結果摘錄 | |
+| "Research, not investment advice" | 研究,唔係投資建議 | only when the English drops "and decision support"; otherwise 研究同決策支援,唔係投資建議 |
+| "Hong Kong time first" | 先列香港時間 | |
