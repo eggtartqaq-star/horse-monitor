@@ -175,7 +175,7 @@
 - **Universe:** the same 2022-fixed S&P 100 list as H5, in the same batch.
 - **Kind:** a rule change (position cap and number of positions). Live rules stay V6.6.9 / `2b7b62182068`.
 
-**Already seen on the 38 names** (`strategy/v6.6/results/caps.csv`, webull0 cost, `bt` path; descriptive only):
+**Already seen on the 38 names** (`strategy/v6.6/results/caps.csv`, webull0 cost, `bt` path, with the older 1% re-compute entry rule and in-session exits, so not today's live rules; descriptive only):
 
 | | Full period: trades, return a year, worst drop | Before 2025: return a year |
 |---|---|---|
@@ -193,3 +193,13 @@ The average trade before 2025 was +0.78% at 2 × 10% and −0.04% at 3 × 20%.
 **The family** becomes H3, H4, H5, H7 and H8 (m = 5). Holm gets stricter, not looser.
 **The control** is `live_cfg` on the 2022 list, i.e. the H5 run from the same batch (as in A1-2).
 **Numbering:** H6 was used in the diagnosis for fractional shares and stays unregistered.
+
+### CRO John, addendum 2 (2026-12-29)
+
+**SIGNED WITH AMENDMENTS** (research only; no mark loosened).
+1. **The 20% cap stays vetoed for live use** (`reports/risk/2026-11-24-swing-notional-cap-cro.md` §4, option F). A pass does not lift that. The code that refuses 20% or three positions stays.
+2. **P4 and P4b apply unchanged**, against the H5 run. Failing on size alone is still a fail.
+3. **Cash:** a 30% reserve cannot fund three 20% positions (60%). H8 reserves 70% (R-1's sum: positions plus 10%). Buys not covered by settled cash are skipped and counted.
+4. **Three open at once:** planned risk can reach 3% of the base (2% today). The worst pair gap on the 38 names (−24.1%) costs 9.6% at this size; a third such gap (assumed) makes 14.5%, past the −10% breaker overnight. Report peak open risk, nights with three open, and nights with two or three in one sector. Addendum-1 items 1–3 apply. Mario stresses a three-position, same-sector gap before candidate status.
+5. **Limits:** `config/risk-limits.yaml` is unchanged. R-3 (sleeve ≤ 10% of LNW) needs HK$125,000; latest estimate: about HK$48,600.
+6. **Beyond research:** my written ruling on the veto (forward data plus Mario's stress), the V6.7 gates, `reports/risk/2026-11-28-v1-ruling.md` §2, and QE-2, QE-3 and NR-3 as written.
