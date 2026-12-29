@@ -63,7 +63,7 @@ holdings:
     stop_watch_weekly_close: 108.00   # NR-1 (verbatim in the CRO file :26): report any NVDA weekly close below 108.00 the day it is seen; nothing is sold unless the Owner decides
     decision_record: memory/decisions/2026-12-29-nvda-reward-keep-owner.md   # a gift, not an entry; CRO 2026-12-23 §4 and 2026-12-29 addendum
 
-cash_balance: 1000.01   # USD, estimate: Futu ~1,000 (Owner, after the 29 Dec plan sheet; was ~1,160 on 16 Dec) + Webull 0.01 (read-only pull 29 Dec). Webull's 660.40 was withdrawn for living expenses (Owner, 23 Dec)
+cash_balance: 1000.01   # USD, estimate: Futu ~1,000 (Owner, 29 Dec: today's cash; was ~1,160 on 16 Dec, about US$160 taken out for a trip) + Webull 0.01 (read-only pull 29 Dec). Webull's 660.40 was withdrawn for living expenses (Owner, 23 Dec)
 liquid_net_worth_usd_approx: 6065.85   # [D] QQQ 5,063.91 (22 Dec close) + Futu cash ~1,000 + Webull 1.94; QQQ ~83.5%, cash ~16.5%. Estimate, not broker-verified
 # Futu leverage: NO DEBT, by the Owner's statement ("there is no any debt"); NOT broker-verified. L-2 pulls before any ticket, L-5 monthly
 #   statements and LC-5's read-only checks are still owed (CRO updates of 29 Dec in the 23 Dec and 29 Dec QQQ rulings).
