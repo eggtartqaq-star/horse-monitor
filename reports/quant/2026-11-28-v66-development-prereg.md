@@ -165,3 +165,31 @@
 - **The CEO keeps m = 4 for the Holm correction** (Math King's conservative option).
 - **The control** is `live_cfg` on the 2022 list, i.e. the H5 run from the same batch.
 - **The marks are now fixed for every hypothesis.** The only remaining blockers are: the 2022 list (the Owner's environment edit for SEC EDGAR), the SPLITS extension and price-step check (amendment 12), and Messi's slippage estimate (amendment 3 / V1-b).
+
+### Addendum 2 (CEO, 2026-12-29): H8, more and bigger positions. Added before any verdict run; awaiting sign-off.
+
+**Why:** on 29 Dec the Owner asked to replace the 38 stocks with stocks from every industry and to hold **more positions and bigger ones**. The wider stock list is already H5. This adds the second part.
+
+**H8: "three holdings, 20% each".** One run, judged as a single hypothesis:
+- `live_cfg` with 3 positions instead of 2, and a position cap of 20% of the sizing base instead of 10%. The 1% risk rule, the stops, the 30% settled-cash reserve, whole shares and every other rule stay as they are.
+- **Universe:** the same 2022-fixed S&P 100 list as H5, in the same batch.
+- **Kind:** a rule change (position cap and number of positions). Live rules stay V6.6.9 / `2b7b62182068`.
+
+**Already seen on the 38 names** (`strategy/v6.6/results/caps.csv`, webull0 cost, `bt` path; descriptive only):
+
+| | Full period: trades, return a year, worst drop | Before 2025: return a year |
+|---|---|---|
+| 2 × 10% (today) | 135, +2.21%, −4.49% | +1.82% |
+| 3 × 20% (H8) | 196, +5.21%, −8.01% | +2.10% |
+
+The average trade before 2025 was +0.78% at 2 × 10% and −0.04% at 3 × 20%.
+
+**How H8 is judged:**
+- Every existing mark applies unchanged: P1 to P5, P4b, the 100-trade floor, the 30 trades on new names, and the best-ticker check.
+- **P4b may well fail it on size alone.** On the 38 names its worst drop was 3.5 points deeper than the control, and P4b allows 2.0. That mark is not loosened.
+- To separate edge from size, the report also prints the average net return per trade and the return divided by the worst drop, next to the control. These are descriptive.
+- No other size or number of positions is run.
+
+**The family** becomes H3, H4, H5, H7 and H8 (m = 5). Holm gets stricter, not looser.
+**The control** is `live_cfg` on the 2022 list, i.e. the H5 run from the same batch (as in A1-2).
+**Numbering:** H6 was used in the diagnosis for fractional shares and stays unregistered.
