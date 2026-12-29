@@ -44,7 +44,7 @@ def window(rs, w, add=0.0):
 def describe(path, paid):
     peak = fall = below = 0
     for i, v in enumerate(path):
-        peak = max(peak, v); fall = min(fall, v / peak - 1); below += v < paid[i]
+        peak = max(peak, v); fall = min(fall, v / peak - 1); below += v < paid[i] - 0.005   # half a cent: rounding only (found by Tom)
     return fall, below
 
 def main():

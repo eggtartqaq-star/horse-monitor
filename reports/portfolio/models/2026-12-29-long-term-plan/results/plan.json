@@ -82,14 +82,14 @@
     "start": "1999-04",
     "yearly": 0.00477698266200921,
     "worst_fall": 0,
-    "months_below_money_in": 28
+    "months_below_money_in": 0
    },
    "middle": {
     "final": 71413.67965230152,
     "start": "2003-02",
     "yearly": 0.006453049137038702,
     "worst_fall": 0,
-    "months_below_money_in": 28
+    "months_below_money_in": 0
    },
    "best": {
     "final": 80581.51626674875,
