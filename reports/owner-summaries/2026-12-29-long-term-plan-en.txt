@@ -1,0 +1,80 @@
+# Layout (English): the Owner's long-term plan, Tue 29 Dec 2026. Sheet 1 of 2, one A4 page. 排版師, 2026-12-29.
+# Sheet 2: reports/owner-summaries/2026-12-29-long-term-plan-conditions-en.txt (John's conditions LC-1 to LC-8 in full).
+# Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
+# Sources: PLAN = reports/portfolio/2026-12-29-long-term-plan.md; CRO = reports/risk/2026-12-29-qqq-savings-core-cro.md.
+#
+# HEIGHT (not rendered: 排版師 has no shell). 36 rows, against 40 on the 29 Dec industry page.
+#   Model from the CSS; it gives 295 mm for the industry page (measured: 9 px spare, about 294.6 mm).
+#   This page: about 278 mm of 297, so about 19 mm (70 px) spare if nothing wraps.
+#   Rows most likely to wrap: the "Past results" G, the "28 May 2027" T, the "You can always buy" G. Each wrap costs 5 to 6 mm, so three wraps still fit.
+#   CUT ORDER if it overflows (stop as soon as it fits; none drops a condition, a pointer or a loss figure):
+#   (1) FOOT: delete the last sentence, "Detail: ..." (about 3.5 mm). The CEO then names the detail file in chat.
+#   (2) Replace the "28 May 2027" T and the G under it with one G (about 6 mm):  28 May 2027: John will recommend retiring it if you are below HK$125,000. On current savings, you will be.
+#   (3) "You can always buy QQQ ..." G: end it at "The risk is the same." (about 5 mm, only if it wraps).
+#   (4) Join the last two G rows as "US estate tax may apply above US$60,000 of US assets. Ask a tax adviser before then." (about 5 mm).
+#   NEVER CUT: the top 8 rows, the bad case (T and C), the "Past results" G, "This loosens limits", the pointer to the second sheet, the two C loss rows.
+#
+# READING TIME (estimate): about 370 words outside the footer, about 2 minutes. Top block: 8 rows (first two banners), about 30 seconds.
+#
+# CRO LINES (for Ai 管理層)
+# - LC-1 to LC-8 (CRO :14-21) -> POINTER here, QUOTED IN FULL on sheet 2. "The three things" (CRO :37-40) -> POINTER here, on sheet 2.
+# - What new savings may do until then, and no QQQ ticket (CRO :46-48, which cites the 23 Dec rule) -> POINTER, "part 4".
+# - The system's terms (CRO :52-56) -> POINTER, "part 5". The 28 May 2027 row is a notice John asked for ("tell the Owner now", CRO :56), not a condition.
+# - "The risk is the same; LC-1, LC-2 and LC-5 then matter most." -> QUOTED word for word (CRO :48).
+# - Pointers name the ruling's subject ("on QQQ and savings"), because John's Nvidia ruling has the same date and also has a part 5.
+#
+# NUMBER SOURCES
+# - Shape sound, saving does most of the work: PLAN :7. Over the limits: CRO :7. Nothing urgent, 31 Mar 2027: PLAN :9; CRO :9.
+# - 12 months of living costs, then cash: PLAN :77. US$1,011: PLAN :9; CRO :9.
+# - US$66,602, US$5,064 (US$5,063.91, at the 22 Dec price), 0/4/8%: PLAN :16-22. US$132,507, US$25,073, "everything was in QQQ": PLAN :24. 81% in 2000-02, month-ends: PLAN :24; CRO :40.
+#   The page says "your QQQ now", not "today's price": the 29 Dec daily briefing prints US$5,069, at the 28 Dec close.
+# - Past results, every period ends in 2019 or later: PLAN :34; CRO :70. No past figure is printed (CEO's instruction).
+# - 10%, 6%, +US$3,259, +US$30,769, no test shows a 2% lead: PLAN :41-48. The lead is over "the rest" of the money, not over Treasury bills (PLAN :43).
+# - Tests trail Treasury bills: PLAN :50. HK$125,000, HK$48,600, 28 May 2027: PLAN :52; CRO :53, :56.
+# - A: 35%, 33 savings, flat price, John's preference on risk alone: CRO :10; PLAN :78. B: loosens limits for one holding: CRO :8. 34% -> 23.8%; 2000-02 -> 56.8%: CRO :40.
+# - Part-shares, currency cost, estate tax, "search extracts": PLAN :56-67.
+#
+# IF TRANSLATED: keep tags, tabs and "|". Keep LC-1 to LC-8 and V6.6 as they are. Never drop words from the S, C or pointer rows.
+B1	How does your long-term plan look? | Tue 29 Dec 2026
+LEAD	The shape of the plan is sound. Regular saving does most of the work.
+S	The firm cannot prepare orders for more QQQ today: it is over the limits.
+T	Nothing is urgent. Choose A or B, below, at the review on Wed 31 March 2027.
+
+B2	What should you do now? | No deadline
+N	First put aside 12 months of living costs, outside both trading accounts.
+N	Then keep new savings in cash. About US$1,011 goes there first either way.
+G	John's rules until then, in full: 29 Dec ruling on QQQ and savings, part 4.
+
+B2	What could HK$2,000 a month become in 20 years? | Assumptions, not forecasts
+G	You put in US$66,602: your QQQ now (US$5,064) and the savings. All before inflation, fees and tax.
+TILE	At 0% a year | US$66,602
+TILE	At 4% a year | US$104,388
+TILE	At 8% a year | US$169,500
+T	Bad case, all in QQQ: 6% a year to US$132,507, then an 81% fall at the end.
+C	That leaves US$25,073, less than you put in. QQQ fell that far in 2000–02.
+G	Past results look better than you should expect: every 20-year period in the data ends in 2019 or later.
+
+B2	What can the V6.6 system add? | It stays on paper
+G	With 10% of the money in it for 20 years, and the rest growing at an assumed 6% a year:
+TILE	System, if 2% a year ahead | +US$3,259
+TILE	HK$1,000 more saved a month | +US$30,769 | The savings are at 0% growth. No test shows such a lead.
+G	Its tests trail Treasury bills so far. Rules in full: 29 Dec ruling on QQQ and savings, part 5.
+T	28 May 2027: John will recommend retiring it if you are below HK$125,000.
+G	This counts all your investments, now about HK$48,600. On current savings, you will still be below.
+
+B2	What will you choose on 31 March 2027? | Nothing changes before then
+S	A. All new savings go to cash until QQQ is 35% of your investments.
+G	Already allowed. About 33 savings of HK$2,000, at a flat QQQ price. John's preference on risk alone.
+G	If John renews the temporary 20% AI limit on 31 March, A takes about 75 savings instead.
+S	B. John's QQQ core, LC-1 to LC-8. This loosens limits for one holding.
+G	It needs your written yes to three things. They and LC-1 to LC-8 are in full on the second sheet.
+C	With 70% in QQQ, a 34% fall costs 23.8% of your investments.
+C	2000–02 again would cost 56.8% of your investments.
+G	You can always buy QQQ outside the firm. The risk is the same; LC-1, LC-2 and LC-5 then matter most.
+
+B2	What costs should you check? | From search extracts only
+G	Webull part-shares: sources disagree. Currency exchange cost: not found. Check both in the app.
+G	US estate tax: if you are not a US person, your estate must file above US$60,000 of US assets.
+G	Ask a tax adviser before your total nears that.
+
+FOOT	Tue 29 Dec 2026. Research and decision support, not financial or tax advice. Markets cannot be reliably predicted. You place every order; the AI places none. Detail: the 29 Dec long-term plan report.

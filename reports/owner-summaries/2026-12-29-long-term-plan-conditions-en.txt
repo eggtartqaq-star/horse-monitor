@@ -1,0 +1,61 @@
+# Layout (English): John's conditions for a QQQ core, in full, Tue 29 Dec 2026. Sheet 2 of 2, one A4 page. 排版師, 2026-12-29.
+# Sheet 1: reports/owner-summaries/2026-12-29-long-term-plan-en.txt.
+# Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
+# Source: CRO = reports/risk/2026-12-29-qqq-savings-core-cro.md.
+#
+# LC-1 to LC-8 (CRO :14-21): WORD FOR WORD, one row each, bold title words included, with only the "> " and ** marks removed. Do not edit these rows.
+#   The rows use tag G (11 pt). In T (14 pt) the box alone needs about 68 mm more, and the page would not fit. The red box marks them as conditions, not small print.
+#
+# HEIGHT (not rendered: 排版師 has no shell). 32 rows, but the LC rows wrap: about 22 printed lines inside the box, and the "Limits of 35%" row prints as 2.
+#   Model: about 281 mm of 297, so about 15 mm (58 px) spare. Each extra G wrap costs about 5 mm.
+#   CUT ORDER if it overflows (stop as soon as it fits; none touches an LC row, a yes, a loss figure or a changed rule):
+#   (1) Delete "Two of them, on what cash may buy, ..." (about 5 mm). The "Unchanged" row above it already covers those rules.
+#   (2) Delete "Then: committee review, ..." (about 5 mm). CRO :42.
+#   (3) If it still overflows, SPLIT: move both B2 blocks to a third file. Never shorten a condition.
+#   NEVER CUT: LEAD, the box, "This reverses your 23 Dec choice", the two loss rows, the L-1 to L-5 pointer.
+#
+# READING TIME (estimate): about 560 words, 3 minutes. This is the detail sheet; the Owner needs it only to choose B.
+#
+# PLAIN WORDS USED FOR CODES (for Ai 管理層)
+# - Sector 35%; cluster 40% (config/risk-limits.yaml :19-20, "e.g. total AI-complex exposure") -> "linked holdings, such as AI"; A-8 band 20% (CRO :10, "my temporary 20% band") -> "John's temporary AI limit". CRO :29.
+# - stop_required and 1% risk per trade -> "An exit price (stop) on every holding, and at most 1% risk a trade". CRO :30.
+# - Drawdown 20% -> "The 20% limit on falls from the peak". CRO :31. QE-2 -> "The 23 Dec ban on preparing buys". CRO :32. Valuation rule: CRO :33.
+# - "QE-1, QE-3 to QE-7" -> "John's other 23 Dec rules"; "NR-1 to NR-3" -> "the 29 Dec rules on the Nvidia share"; "QE-3 and NR-3" -> "Two of them, on what cash may buy". CRO :35.
+# - Three yeses: CRO :37-40, all four loss figures kept. "Then": CRO :42. "John's sums ...": the [D] mark, CRO :3.
+# - L-1 to L-5: POINTER, to part F of the 17 Dec addendum in reports/risk/2026-12-16-owner-portfolio-cro.md :125-129. Part B of that file (:34-38) has the older wording.
+# - The case against: POINTER, CRO part 7 (:64-71).
+B1	John's conditions for a QQQ core, in full | 29 Dec 2026
+LEAD	These apply only if you say yes in writing. Nothing has changed today.
+BOX	All eight conditions, word for word
+G	LC-1 Living money first. Before the first buy, the Owner confirms in writing that 12 months of living costs are set aside in cash, outside both trading accounts. If that money is used, buying stops until it is refilled.
+G	LC-2 Cash next. New savings stay in cash, US Treasury bills of one year or less, or a government money fund until these are 30% of the whole book (all investment accounts together, living money not counted). No QQQ buy may take them below 30%.
+G	LC-3 Amount. QQQ gets at most 70% of each month's new savings, in at most one buy a month. Unused money may be carried forward to buy a whole share. No lump sums, and no extra buying after a fall.
+G	LC-4 Cap. No buy may take QQQ above 70% of the whole book, or the book over the firm's 3% one-day risk limit. If either would happen, the savings stay in cash.
+G	LC-5 No borrowing. Buys use only settled US dollars, in an account with no margin: Webull with margin turned off, or a new cash account, never Futu. L-1 to L-5 apply there in full. The first buy waits until read-only checks show no debt in any account.
+G	LC-6 After a big fall. If the book falls 20% from its peak, leaving out new savings, the firm tells the Owner the day it sees it. Buying pauses until the Owner confirms in writing that LC-1 still holds. The same applies at 40%. Nothing is sold automatically.
+G	LC-7 One book. The core is reported separately, but QQQ still counts in full when any other buy is checked. These conditions open no other technology or AI buy.
+G	LC-8 Review and end. John reviews this on Wed 31 Mar 2027, before any first buy, and every quarter after. From the Owner's 36th birthday the 70% cap falls 7 points a year, to 35% at 40. From then, if QQQ is above the cap, the firm proposes a sale and the Owner decides.
+ENDBOX
+
+B2	What would change? | For QQQ core buys only
+G	Limits of 35% (one sector), 40% (linked holdings, such as AI) and 20% (John's temporary AI limit): replaced by the 70% cap, falling to 35% (LC-4, LC-8).
+G	An exit price (stop) on every holding, and at most 1% risk a trade: replaced by LC-6; there is no stop.
+G	The 20% limit on falls from the peak: stays as the review trigger, but the core can fall through it.
+G	The 23 Dec ban on preparing buys: only "for more QQQ" stops applying; the rest stands.
+G	The 17 Dec valuation rule ("no new buys"): does not cover core buys.
+G	Unchanged: every other limit, John's other 23 Dec rules, and the 29 Dec rules on the Nvidia share.
+G	Two of them, on what cash may buy, need no change, because LC-2 keeps them.
+
+B2	What would you say yes to? | All three, in writing
+N	The changes above, for QQQ only.
+G	This reverses your 23 Dec choice of "exception only".
+N	LC-1 to LC-8.
+N	The possible loss, with 70% in QQQ:
+T	A 28% fall costs 19.6% of the book; a 34% fall costs 23.8%.
+T	2007–09 again (49.7%) costs 34.8%; 2000–02 again (81.1%) costs 56.8%.
+G	These are John's sums on your own figures, not checked with the brokers, and not a forecast.
+G	Then: committee review, decision record, rule change, and only then an order ticket for you.
+G	Full text: John's 29 Dec ruling on QQQ and savings. The case against is in part 7.
+G	L-1 to L-5, named in LC-5: John's 16 Dec ruling, part F, in full there.
+
+FOOT	Tue 29 Dec 2026. Research and decision support, not financial or tax advice. You place every order; the AI places none.

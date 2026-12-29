@@ -75,7 +75,7 @@ Read as search extracts on 29 Dec. The pages themselves could not be opened from
 ## What I recommend
 
 1. **Now:** put aside 12 months of living costs first, outside both trading accounts. Then keep new savings in cash.
-2. **At the 31 Mar 2027 review:** choose between John's core (LC-1 to LC-8) and the version already allowed (all savings to cash until QQQ is 35% of the book, about 33 savings of HK$2,000 at a flat price). Before then, the CIO compares QQQ with a broader core fund.
+2. **At the 31 Mar 2027 review:** choose between John's core (LC-1 to LC-8) and the version already allowed (all savings to cash until QQQ is 35% of the book, about 33 savings of HK$2,000 at a flat price). If John renews the temporary 20% AI band (A-8) that ends on 31 March, the second route needs US$19,094 of savings (ruling §1), or about 75 of them. Before then, the CIO compares QQQ with a broader core fund.
 3. **Do not raise the system's size to chase extra return.** Saving a little more each month does more, with no market risk in the extra saving itself.
 
 The Owner can also buy QQQ alone, outside the firm (rule 2). The firm would record it, not ticket it, and the risk is the same.
