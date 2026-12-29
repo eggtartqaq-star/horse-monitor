@@ -217,3 +217,38 @@ G	全文:John 12月29日有關 QQQ 同儲蓄嘅裁決。改變喺第3部分,反�
 ```
 
 **Closed:** both questions for John above are answered in his notes (CRO :23, :35), and he confirmed the 28.4%.
+
+## Addendum 2, 29 Dec 2026: the corrected rows on sheet 1 (new Futu figures)
+
+Checked for meaning only: the changed rows of sheet 1 against CRO :11 and C23 :47. Line numbers are from the current files. The figures were recalculated by script, not by me. Not rendered. The figures in the first audit and in Addendum 1 that use US$1,160 of Futu cash (81%, 27.7%, 66%, US$1,011, HK$48,600, 75, 4 months) are superseded.
+
+**Result: one fix in both languages (H-1), one in English only (H-2). With these applied word for word, sheet 1 PASSES.**
+
+| # | Row | Result |
+|---|---|---|
+| 1 | Warning price (en :48, yue :19) | **Fix, H-1** |
+| 2 | Futu cash and "no debt" (en :66, yue :37) | Cantonese OK: 「你話」 and 「未核實」 make it the Owner's own unchecked statement. **English fix, H-2** |
+| 3 | Two red rows and the row after them (en :75-77, yue :46-48) | OK. 28.4% appears twice, and each is labelled: today after a 34% fall, and A after an 81% fall |
+| 4 | "Corrected", US$1,171, 76 months, 5 months | OK. Same meaning in both languages |
+
+### H-1 (MEDIUM, L-009) The warning price does not say what it is not
+
+580.90 replaces 576.61 as John rules (C23 :47). But the row sits under "What should you do now?" with no word on what the price is for, so it can read as a price to sell at. QE-6 is a notice: the Owner decides, and nothing is sold automatically (C23 :42).
+
+```
+G	The QQQ warning price (not a sell price) is now 580.90, not 576.61. Update any app alert.
+G	QQQ 警戒價位(唔係賣出價位)由576.61改為580.90。如果 App 設咗提示,請更改。
+```
+
+### H-2 (LOW) English: "Futu: about US$1,000" leaves out "cash"
+
+The QQQ is held at Futu too, so the row can read as the whole account. Replace from "Futu:" to the end of the row:
+
+```
+You say: Futu cash about US$1,000, no debt. Not checked.
+```
+
+**For the CEO (not blocking):**
+1. The Owner wrote that the cash "**will be** around" US$1,000 (`memory/decisions/2026-12-29-owner-long-term-plan.md` :56). The page treats it as the cash today. Ask him which he means.
+2. Today's briefing quoted QE-6 in full with 576.61. Quote it in full again in chat, with 580.90.
+3. Check that the scheduled check-in prompts do not still carry 576.61.

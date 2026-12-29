@@ -36,14 +36,16 @@
 #
 # IF TRANSLATED: keep tags, tabs and "|". Keep LC-1 to LC-8 and V6.6 as they are. Never drop words from the S, C or pointer rows.
 # AUDIT FIXES (CEO, 29 Dec): F-1 to F-7 of reports/committee/2026-12-29-long-term-plan-audit.md applied; line numbers in the comments above are from before them.
-B1	How does your long-term plan look? | Tue 29 Dec 2026
+# CORRECTED (CEO, 29 Dec, later): the Owner's new Futu figures; John's updates in CRO :11 and the 23 Dec ruling :47. New row: the QE-6 warning price. FOOT cut (1) applied for space.
+B1	How does your long-term plan look? | Corrected, Tue 29 Dec 2026
 LEAD	Regular saving is sound and does more than the system. QQQ alone is one bet.
 S	The firm cannot prepare orders for more QQQ today: it is over the limits.
 T	Nothing is urgent. Choose A or B, below, at the review on Wed 31 March 2027.
 
 B2	What should you do now? | No deadline
 N	First put aside 12 months of living costs, outside both trading accounts.
-N	Then keep new savings in cash. About US$1,011 goes there first either way.
+N	Then keep new savings in cash. About US$1,171 goes there first either way.
+G	The QQQ warning price (not a sell price) is now 580.90, not 576.61. Update any app alert.
 G	John's rules until then: 29 Dec ruling on QQQ and savings, part 4, and the rules it names.
 
 B2	What could HK$2,000 a month become in 20 years? | Assumptions, not forecasts
@@ -61,18 +63,18 @@ TILE	System, if 2% a year ahead | +US$3,259
 TILE	HK$1,000 more saved a month | +US$30,769 | All of it is your own extra money, at 0% growth. No test shows the system 2% ahead.
 G	Its tests trail Treasury bills. John's rules: the same ruling, part 5, and the rules it names.
 T	28 May 2027: John will recommend retiring it if you are below HK$125,000.
-G	On current savings you will be: about HK$48,600 in all now. Futu cash and debt: not checked since 16 Dec.
+G	On current savings you will be: about HK$47,300 in all now. You say: Futu cash about US$1,000, no debt. Not checked.
 
 B2	What will you choose on 31 March 2027? | Nothing changes before then
 S	A. All new savings go to cash until QQQ is 35% of your investments.
-G	About 33 months of HK$2,000 at a flat QQQ price, or about 75 if John keeps the 20% AI limit.
+G	About 33 months of HK$2,000 at a flat QQQ price, or about 76 if John keeps the 20% AI limit.
 G	John prefers A on risk alone; the case against B: ruling above, part 7. A's cash misses any QQQ rise.
 G	Saving is allowed now. A later QQQ buy must pass every other rule; the 17 Dec one says "no new buys".
 S	B. More QQQ sooner, under LC-1 to LC-8. This loosens limits for one holding.
 G	It needs your written yes to three things. They and LC-1 to LC-8 are in full on the second sheet.
-C	QQQ −34%: you lose 27.7% now (at 81%), 23.8% in B (70%), 11.9% in A (35%).
-C	2000–02 again (−81%): 66% of your investments now, 56.8% in B, 28.4% in A.
-G	B gets to 70% in about 4 months, A to 35% in about 33. Until then the loss is between today's and that.
+C	QQQ −34%: you lose 28.4% now (at 83.5%), 23.8% in B (70%), 11.9% in A (35%).
+C	2000–02 again (−81%): about 68% of your investments now, 56.8% in B, 28.4% in A.
+G	B gets to 70% in about 5 months, A to 35% in about 33. Until then the loss is between today's and that.
 G	You can buy QQQ yourself, outside the firm. The risk is the same; LC-1, LC-2 and LC-5 then matter most.
 
 B2	What costs should you check? | From search extracts only
@@ -80,4 +82,4 @@ G	Webull part-shares: sources disagree. Currency exchange cost: not found. Check
 G	US estate tax: if you are not a US person, your estate must file above US$60,000 of US assets.
 G	Ask a tax adviser before your total nears that.
 
-FOOT	Tue 29 Dec 2026. Research and decision support, not financial or tax advice. Markets cannot be reliably predicted. You place every order; the AI places none. Detail: the 29 Dec long-term plan report.
+FOOT	Tue 29 Dec 2026. Research and decision support, not financial or tax advice. Markets cannot be reliably predicted. You place every order; the AI places none.

@@ -49,8 +49,8 @@ holdings:
     status: owner_accepted_breach
     horizon_years: 20           # Owner, 23 Dec, for QQQ: "a long-term investment over 20 years"; confirmed 29 Dec: "Until I am 40"
     review_date: 2027-03-31     # CRO 23 Dec QE-7 (quarterly cadence)
-    drawdown_watch_close: 576.61  # CRO 23 Dec QE-6 [D]: book -20% from a peak at the 759.66 close (6 Oct); 533.18 if the peak is the cost.
-                                  #   Recomputed on a new QQQ closing high, any cash change, or when purchase dates arrive.
+    drawdown_watch_close: 580.90  # CRO QE-6 [D], recomputed 29 Dec for cash ~1,000 (was 576.61): book -20% from a peak at the 759.66 close (6 Oct);
+                                  #   537.47 if the peak is the cost. Recomputed on a new QQQ closing high, any cash change, or when purchase dates arrive.
     decision_record: memory/decisions/2026-12-23-qqq-hold-owner-exception.md
   - ticker: NVDA                # at Webull
     sleeve: ai
@@ -63,6 +63,7 @@ holdings:
     stop_watch_weekly_close: 108.00   # NR-1 (verbatim in the CRO file :26): report any NVDA weekly close below 108.00 the day it is seen; nothing is sold unless the Owner decides
     decision_record: memory/decisions/2026-12-29-nvda-reward-keep-owner.md   # a gift, not an entry; CRO 2026-12-23 §4 and 2026-12-29 addendum
 
-cash_balance: 1160.01   # USD, estimate: Futu ~1,160 (Owner, 16 Dec; not updated) + Webull 0.01 (read-only pull 23 Dec). Webull's 660.40 was withdrawn for living expenses (Owner, 23 Dec)
-liquid_net_worth_usd_approx: 6225.85   # [D] QQQ 5,063.91 + Futu cash ~1,160 + Webull 1.94; QQQ ~81.3%. Estimate until Futu is verified
-# Futu leverage: UNVERIFIED since 16 Dec. Futu cash by currency, settled or not, debits and margin interest are unknown (CRO 23 Dec §2).
+cash_balance: 1000.01   # USD, estimate: Futu ~1,000 (Owner, after the 29 Dec plan sheet; was ~1,160 on 16 Dec) + Webull 0.01 (read-only pull 29 Dec). Webull's 660.40 was withdrawn for living expenses (Owner, 23 Dec)
+liquid_net_worth_usd_approx: 6065.85   # [D] QQQ 5,063.91 (22 Dec close) + Futu cash ~1,000 + Webull 1.94; QQQ ~83.5%, cash ~16.5%. Estimate, not broker-verified
+# Futu leverage: NO DEBT, by the Owner's statement ("there is no any debt"); NOT broker-verified. L-2 pulls before any ticket, L-5 monthly
+#   statements and LC-5's read-only checks are still owed (CRO updates of 29 Dec in the 23 Dec and 29 Dec QQQ rulings).

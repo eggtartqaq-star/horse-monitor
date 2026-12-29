@@ -8,7 +8,7 @@
 - **As a separate long-term core: YES WITH CONDITIONS, LC-1 to LC-8,** only if the Owner changes the rules in writing (§3). This loosens limits for one holding. I accept it because it improves today's book: living money first, cash back to 30%, no buy above 70% in QQQ. The long horizon is not the reason.
 - **Nothing is urgent.** Under every version, about US$1,011 of savings goes to cash first (3 to 8 months) [D]. The Owner can decide at the 31 Mar 2027 review without missing a buy.
 - **Already allowed, and what I prefer on risk alone:** all new savings go to cash until QQQ is 35% of LNW (US$8,242, or 33 savings of HK$2,000 [D]). My temporary 20% band (A-8, to 31 Mar 2027) needs US$19,094 [D]. A full, dated QQQ holdings list could allow more without changing a limit (RL :14-15). *Correction, 29 Dec 2026 (CRO): "already allowed" covers the saving. A later QQQ buy on this route must still meet the stop rule (RL :24), 1% risk per trade (:23) and the 17 Dec valuation rule.*
-
+- **Update, 29 Dec 2026 (CRO).** The Owner states: Futu cash about US$1,000, no debt. Not broker-verified. New figures [D]: LNW US$6,065.85 (about HK$47,300); QQQ 83.5%. Cash first: US$1,171 (5 savings of HK$2,000; 4 to 10 across the Owner's range). To 35%: US$8,402, still 33 savings. To the 20% band: US$19,254, 76 savings. The system is still 39 savings short (§5). The verdict and LC-1 to LC-8 are unchanged. The statement does not meet LC-5, which needs read-only checks of every account.
 ## 2. Conditions (quote in full, L-009)
 
 > **LC-1 Living money first.** Before the first buy, the Owner confirms in writing that 12 months of living costs are set aside in cash, outside both trading accounts. If that money is used, buying stops until it is refilled.

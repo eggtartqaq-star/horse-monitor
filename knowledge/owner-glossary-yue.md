@@ -367,7 +367,7 @@ brackets in the long detail files only. In Owner front pages and PDFs, give no E
 | S&P | S&P | Latin letters (CEO, 25 Dec). 排版師 proposed 標普; not used |
 | credit rating | 信貸評級 | "cut to" = 降到; AA− is copied as it is |
 | "stays vetoed" | 仍然被否決 | 排版師's 仍然否決 can read as "still vetoes"; 被 keeps it passive |
-| watch level (CRO) | 警戒價位 | see "price level" = 價位 |
+| watch level / warning price (CRO, QE-6) | 警戒價位 | see "price level" = 價位. The firm tells the Owner; nothing is sold. **Never 止蝕 or 賣出價位** |
 | floor (the CRO's cash minimum) | 下限 | "the CRO's floor of 10% of your total liquid assets" = CRO 嘅下限…下限係你流動資產淨值嘅10% |
 | "what you paid" | 你嘅成本 | see "cost" = 成本 |
 | "not checked" (a figure) | 未核實 | |
