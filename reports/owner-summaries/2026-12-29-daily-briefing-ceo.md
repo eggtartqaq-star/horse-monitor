@@ -18,7 +18,7 @@
 
 **Sourcing limit.** Every news and macro item is a search extract. Agency, exchange and Treasury sites were blocked by DNS today. Prices come only from Webull.
 
-**Answer in one line:** no market action is needed from you. One new thing to decide calmly: your Webull terms show that selling the Nvidia reward share would cancel the remaining cash vouchers (item 5).
+**Answer in one line:** no market action is needed from you. Today you decided to keep the Nvidia reward share and to decline the 108.00 exit (AskUserQuestion, 29 Dec; recorded in `memory/decisions/2026-12-29-nvda-reward-keep-owner.md`), so NR-1 now applies (item 5).
 
 ## Top 5 things that matter
 
@@ -62,6 +62,11 @@
    - **Conditions:** NR-1 to NR-3 are in CRO29, in full there. Quote them in full or point to them; never summarise.
      - NR-2 (verbatim): "The firm tickets no buy, in either account, to use a Webull voucher; a voucher may go only on a buy that has passed the normal process on its own merits, and it never reduces the settled USD that L-1 requires."
    - **If you sell,** the sale follows CRO23 §4.
+   - **Your decision, 29 Dec:** keep the share and decline the 108.00 exit. That is a second Owner-accepted breach of `stop_required`. NR-1 binds the firm (verbatim):
+
+     > "If the Owner keeps the share and declines 老詹's 108.00 level in writing, that is a second Owner-accepted breach of `stop_required`, and the firm tells the Owner of any NVDA weekly close below 108.00 on the day it sees it, with nothing sold unless the Owner decides."
+
+     - NVDA closed at 141.85 on 28 Dec (PX).
 
 ## Portfolio snapshot (28 Dec closes; SNAP) [D]
 
@@ -96,7 +101,7 @@
 ## Watch items
 
 1. **A QQQ close at or below 576.61:** the firm tells you the same day it sees it. You decide; nothing is sold automatically (CRO23 QE-6, in full there).
-2. **The Nvidia reward share:** keep (accepting or declining the 108.00 exit) or sell. The CRO is neutral (CRO29; TERMS). Also, the arrival date shown in Webull under 我的獎勵. If you keep it, the firm does a read-only check on Fri 22 Jan 2027 (CRO29 §4, scheduled).
+2. **The Nvidia reward share (kept, 108.00 exit declined, 29 Dec):** an NVDA weekly close below 108.00 is reported to you on the day the firm sees it, and nothing is sold unless you decide (CRO29 NR-1, in full there). The firm does a read-only check on Fri 22 Jan 2027 (scheduled). Still needed: the arrival date shown in Webull under 我的獎勵.
 3. **Your Futu details:** cash by currency, settled or not; any debit or margin interest; the date QQQ was bought. Please send no account number.
 4. **The chip bill and Iran:**
    - The bill becomes law on 1 or 2 Jan.

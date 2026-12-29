@@ -98,7 +98,7 @@ For what QE-2 covers and the basis for QE-3, see CRO §3 :45-46 (full text there
 - **Webull US$660.40:** "Withdrawn for living". It is no longer investable (WB :14; `config/portfolio.yaml` :27-28). CRO §1 :14: "the withdrawal explains 7.8 of the 9.5-point rise from 71.8%."
 - **NVDA 0.01415 sh at Webull** (cost 0.00, US$1.93, WB :8): "A free reward".
   - The CRO's view (CRO §4 :50, full terms there): "**Recommendation: sell it, without urgency.**" … "**The Owner decides.**"
-  - **The Owner has not decided yet.**
+  - **The Owner has not decided yet.** *Update, 29 Dec 2026 (CEO): the Owner kept the share and declined the 108.00 exit. The CRO is now neutral (`reports/risk/2026-12-29-nvda-reward-terms-cro.md`). See `memory/decisions/2026-12-29-nvda-reward-keep-owner.md`.*
   - If the Owner sells: a separate record must be filed before 死潘狗's ticket (CRO §4 :50).
   - If the Owner holds: on 老詹's 108.00 level, "If the Owner declines it, that is a second Owner-accepted breach" (CRO §4 :50).
 
