@@ -43,7 +43,7 @@ G	An exit price (stop) on every holding, and at most 1% risk a trade: replaced b
 G	The 20% limit on falls from the peak: stays as the review trigger, but the core can fall through it.
 G	The 23 Dec ban on preparing buys: only "for more QQQ" stops applying; the rest stands.
 G	The 17 Dec valuation rule ("no new buys"): does not cover core buys.
-G	Unchanged: every other limit, John's other 23 Dec rules, and the 29 Dec rules on the Nvidia share.
+G	Unchanged: every other limit, the 29 Dec rules on the Nvidia share, and John's other 23 Dec rules. One exception: if you say yes, "the firm's limits do not change" ends for QQQ on the day the rules are changed.
 G	Two of them, on what cash may buy, need no change, because LC-2 keeps them.
 
 B2	What would you say yes to? | All three, in writing
@@ -55,7 +55,7 @@ T	A 28% fall costs 19.6% of the book; a 34% fall costs 23.8%.
 T	2007–09 again (49.7%) costs 34.8%; 2000–02 again (81.1%) costs 56.8%.
 G	These are John's sums on your own figures, not checked with the brokers, and not a forecast.
 G	Then: committee review, decision record, rule change, and only then an order ticket for you.
-G	Full text: John's 29 Dec ruling on QQQ and savings. The case against is in part 7.
+G	Full text: John's 29 Dec ruling on QQQ and savings. Part 2: how HKD and bank savings count. Part 3: what changes. Part 7: the case against.
 G	L-1 to L-5, named in LC-5: John's 16 Dec ruling, part F, in full there.
 
 FOOT	Tue 29 Dec 2026. Research and decision support, not financial or tax advice. You place every order; the AI places none.

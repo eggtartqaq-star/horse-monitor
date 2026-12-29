@@ -4,7 +4,7 @@
 
 ## Verdict
 
-1. **The shape of the plan is sound: a simple core, regular savings, and a small system.** Regular saving does most of the work.
+1. **The habits are sound: regular saving, and a small system kept on paper.** QQQ as the only core is one bet (John, ruling §7). At 4% a year, 64% of the final value is money paid in; at 8%, 61% is growth.
 2. **More QQQ is not allowed today.** John's ruling: **no** under the limits as written; **yes with conditions** (LC-1 to LC-8) as a separate long-term core, only if the Owner changes the rules in writing. Full text: `reports/risk/2026-12-29-qqq-savings-core-cro.md` §2 and §3.
 3. **Nothing is urgent.** Under every version, about US$1,011 of savings goes to cash first (3 to 8 months). The decision can wait for the 31 Mar 2027 review without missing a buy, at a flat QQQ price.
 4. **The system cannot be counted on for extra return.** It stays on paper.
@@ -13,7 +13,7 @@
 
 ## What HK$2,000 a month could become in 20 years
 
-Start: US$5,063.91 of QQQ. Savings: US$256.41 a month at 7.80. **Total paid in: US$66,602.** The yearly returns below are **assumptions, not forecasts**, and are before inflation, fees and tax.
+Start: US$5,063.91 of QQQ. Savings: US$256.41 a month at 7.80. **Total paid in: US$66,602.** The yearly returns below are **assumptions, not forecasts**, and are before inflation, fees and tax. The 20 years assume that 12 months of living costs are already set aside.
 
 | Assumed return a year | HK$1,000 a month | **HK$2,000** | HK$3,000 |
 |---|---|---|---|
@@ -47,6 +47,8 @@ Start: US$5,063.91 of QQQ. Savings: US$256.41 a month at 7.80. **Total paid in: 
 | Leads by 2% a year (an assumption; no test shows this) | +$3,259 |
 | **For comparison: saving HK$1,000 more a month, at 0% growth** | **+$30,769** |
 
+The 0.72% is V6.6's gap to T-bills, used here as a gap to the rest of the money. If T-bills earn less than 6%, the true shortfall is larger. The US$30,769 is money the Owner pays in, not a gain; at the same assumed 6% it would grow to about US$58,133.
+
 - V6.6's own tests trailed T-bills by 0.23% a year, and by 0.72% on fresh prices (`reports/quant/2026-12-29-v66-backtest-audit.md`, addendum).
 - **Its job,** as amended by John (ruling §5, in full there): paper only until every real-money condition is met and John signs; 10% of liquid net worth is a ceiling; beating T-bills after costs is only the first pass mark.
 - **The Owner should know now:** the system's tested size (HK$12,500) needs liquid net worth of HK$125,000. The book is about HK$48,600. John will recommend **retiring** the system on **28 May 2027** if it is still below that, and on current savings it will be (K-5, `reports/committee/2026-11-28-v66-keep-vote-cro.md` :20, in full there).
@@ -74,8 +76,15 @@ Read as search extracts on 29 Dec. The pages themselves could not be opened from
 
 ## What I recommend
 
-1. **Now:** put aside 12 months of living costs first, outside both trading accounts. Then keep new savings in cash.
-2. **At the 31 Mar 2027 review:** choose between John's core (LC-1 to LC-8) and saving in cash until QQQ is 35% of the book (about 33 savings of HK$2,000 at a flat price). Saving the cash is already allowed. A later QQQ buy must still meet the firm's other rules: a stop, 1% risk per trade and the 17 Dec valuation rule (John's correction, ruling §1). If John keeps the temporary 20% AI band (A-8) after 31 March, the second route needs US$19,094 of savings (ruling §1), or about 75 of them. Before then, the CIO compares QQQ with a broader core fund.
+1. **Now:** put aside 12 months of living costs first, outside both trading accounts. Then keep new savings in cash. Bank savings count towards John's 30% only under the conditions in the ruling (§2, note on LC-2, in full there).
+2. **At the 31 Mar 2027 review:** the choice below. The possible losses:
+
+   | If QQQ falls | Today (81% in QQQ) | John's core (70%) | Cash until 35% |
+   |---|---|---|---|
+   | 34% | 27.7% | 23.8% | 11.9% |
+   | 81.1%, as in 2000–02 | 66.0% | 56.8% | 28.4% |
+
+   Choose between John's core (LC-1 to LC-8) and saving in cash until QQQ is 35% of the book (about 33 savings of HK$2,000 at a flat price). Saving the cash is already allowed. A later QQQ buy must still meet the firm's other rules: a stop, 1% risk per trade and the 17 Dec valuation rule (John's correction, ruling §1), which today allows no new buys at all (`memory/decisions/2026-12-17-valuation-option-b.md` :3). If John keeps the temporary 20% AI band (A-8) after 31 March, the second route needs US$19,094 of savings (ruling §1), or about 75 of them. Before then, the CIO compares QQQ with a broader core fund.
 3. **Do not raise the system's size to chase extra return.** Saving a little more each month does more, with no market risk in the extra saving itself.
 
 The Owner can also buy QQQ alone, outside the firm (rule 2). The firm would record it, not ticket it, and the risk is the same.

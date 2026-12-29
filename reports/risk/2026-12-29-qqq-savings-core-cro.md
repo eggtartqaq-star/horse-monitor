@@ -20,7 +20,7 @@
 > **LC-7 One book.** The core is reported separately, but QQQ still counts in full when any other buy is checked. These conditions open no other technology or AI buy.
 > **LC-8 Review and end.** John reviews this on Wed 31 Mar 2027, before any first buy, and every quarter after. The 70% cap falls 7 points on each of the Owner's birthdays from the 36th to the 40th: 63% at 36, 56% at 37, 49% at 38, 42% at 39, and 35% from 40 on. From the 36th birthday on, if QQQ is above the cap in force, the firm proposes a sale down to that cap and the Owner decides.
 
-LC-5 is stricter than today: the Owner waived turning margin off at Webull on 26 Nov (R-7). A US dollar buy paid for with unconverted HKD is how a debit arises there. *Clarification, 29 Dec 2026 (CRO): LC-3, LC-5, LC-6 and LC-8 are reworded so that each has one meaning; no number changed. Earlier wording: commit 815a07b.*
+LC-5 is stricter than today: the Owner waived turning margin off at Webull on 26 Nov (R-7). A US dollar buy paid for with unconverted HKD is how a debit arises there. *Clarification, 29 Dec 2026 (CRO): LC-3, LC-5, LC-6 and LC-8 are reworded so that each has one meaning; no number changed. Earlier wording: commit 815a07b.* *LC-2, clarified 29 Dec 2026 (CRO), wording unchanged: HKD and USD both count towards the 30%, at that day's rate. Bank savings count only if they sit in an account kept for investing, apart from living money, shown by a dated statement before the first buy; they then count in the whole book too. Neither HKD nor bank money can pay for a buy until it is settled USD in the buying account (L-1); that is all "HKD never counts" means in C23 :46.*
 
 ## 3. What changes, and the Owner's yes
 
@@ -32,7 +32,7 @@ LC-5 is stricter than today: the Owner waived turning margin off at Webull on 26
 | QE-2 | Only "for more QQQ" stops applying; the rest stands |
 | 17 Dec valuation rule ("no new buys") | Does not cover core buys |
 
-**Unchanged:** every other limit; QE-1, QE-3 to QE-7; NR-1 to NR-3. **QE-3 and NR-3 need no change,** because LC-2 keeps them.
+**Unchanged:** every other limit; QE-1, QE-3 to QE-7; NR-1 to NR-3. **QE-3 and NR-3 need no change,** because LC-2 keeps them. *QE-1, corrected 29 Dec 2026 (CRO): only its first part is unchanged (the Owner keeps all 7.469 shares). If the Owner says yes, "the firm's limits do not change" ends for QQQ on the day the config is edited. All QQQ, including those shares, is then measured against the 70% cap in place of the 35%, 40% and 20% limits, and stays recorded as over it until it is at 70% or less. Until then QE-1 stands in full.*
 
 **The Owner must say yes to three things:**
 1. The table, for QQQ only. This reverses their 23 Dec choice of "exception only".

@@ -35,43 +35,45 @@
 # - Part-shares, currency cost, estate tax, "search extracts": PLAN :56-67.
 #
 # IF TRANSLATED: keep tags, tabs and "|". Keep LC-1 to LC-8 and V6.6 as they are. Never drop words from the S, C or pointer rows.
+# AUDIT FIXES (CEO, 29 Dec): F-1 to F-7 of reports/committee/2026-12-29-long-term-plan-audit.md applied; line numbers in the comments above are from before them.
 B1	How does your long-term plan look? | Tue 29 Dec 2026
-LEAD	The shape of the plan is sound. Regular saving does most of the work.
+LEAD	Regular saving is sound and does more than the system. QQQ alone is one bet.
 S	The firm cannot prepare orders for more QQQ today: it is over the limits.
 T	Nothing is urgent. Choose A or B, below, at the review on Wed 31 March 2027.
 
 B2	What should you do now? | No deadline
 N	First put aside 12 months of living costs, outside both trading accounts.
 N	Then keep new savings in cash. About US$1,011 goes there first either way.
-G	John's rules until then, in full: 29 Dec ruling on QQQ and savings, part 4.
+G	John's rules until then: 29 Dec ruling on QQQ and savings, part 4, and the rules it names.
 
 B2	What could HK$2,000 a month become in 20 years? | Assumptions, not forecasts
-G	You put in US$66,602: your QQQ now (US$5,064) and the savings. All before inflation, fees and tax.
+G	You put in US$66,602: your QQQ (US$5,064 on 22 Dec) and the savings. All before inflation, fees and tax.
 TILE	At 0% a year | US$66,602
 TILE	At 4% a year | US$104,388
 TILE	At 8% a year | US$169,500
 T	Bad case, all in QQQ: 6% a year to US$132,507, then an 81% fall at the end.
 C	That leaves US$25,073, less than you put in. QQQ fell that far in 2000–02.
-G	Past results look better than you should expect: every 20-year period in the data ends in 2019 or later.
+G	These 20 years start only once your 12 months of living costs are set aside.
 
 B2	What can the V6.6 system add? | It stays on paper
 G	With 10% of the money in it for 20 years, and the rest growing at an assumed 6% a year:
 TILE	System, if 2% a year ahead | +US$3,259
-TILE	HK$1,000 more saved a month | +US$30,769 | The savings are at 0% growth. No test shows such a lead.
-G	Its tests trail Treasury bills so far. Rules in full: 29 Dec ruling on QQQ and savings, part 5.
+TILE	HK$1,000 more saved a month | +US$30,769 | All of it is your own extra money, at 0% growth. No test shows the system 2% ahead.
+G	Its tests trail Treasury bills. John's rules: the same ruling, part 5, and the rules it names.
 T	28 May 2027: John will recommend retiring it if you are below HK$125,000.
-G	This counts all your investments, now about HK$48,600. On current savings, you will still be below.
+G	On current savings you will be: about HK$48,600 in all now. Futu cash and debt: not checked since 16 Dec.
 
 B2	What will you choose on 31 March 2027? | Nothing changes before then
 S	A. All new savings go to cash until QQQ is 35% of your investments.
-G	About 33 savings of HK$2,000, at a flat QQQ price. John's preference on risk alone.
-G	If John keeps the temporary 20% AI limit after 31 March, A takes about 75 savings instead.
-G	Saving the cash is already allowed. A later QQQ buy must still meet the firm's other rules, including an exit price.
-S	B. John's QQQ core, LC-1 to LC-8. This loosens limits for one holding.
+G	About 33 months of HK$2,000 at a flat QQQ price, or about 75 if John keeps the 20% AI limit.
+G	John prefers A on risk alone; the case against B: ruling above, part 7. A's cash misses any QQQ rise.
+G	Saving is allowed now. A later QQQ buy must pass every other rule; the 17 Dec one says "no new buys".
+S	B. More QQQ sooner, under LC-1 to LC-8. This loosens limits for one holding.
 G	It needs your written yes to three things. They and LC-1 to LC-8 are in full on the second sheet.
-C	With 70% in QQQ, a 34% fall costs 23.8% of your investments.
-C	2000–02 again would cost 56.8% of your investments.
-G	You can always buy QQQ outside the firm. The risk is the same; LC-1, LC-2 and LC-5 then matter most.
+C	QQQ −34%: you lose 27.7% now (at 81%), 23.8% in B (70%), 11.9% in A (35%).
+C	2000–02 again (−81%): 66% of your investments now, 56.8% in B, 28.4% in A.
+G	B gets to 70% in about 4 months, A to 35% in about 33. Until then the loss is between today's and that.
+G	You can buy QQQ yourself, outside the firm. The risk is the same; LC-1, LC-2 and LC-5 then matter most.
 
 B2	What costs should you check? | From search extracts only
 G	Webull part-shares: sources disagree. Currency exchange cost: not found. Check both in the app.
