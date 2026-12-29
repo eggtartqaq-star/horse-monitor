@@ -1,0 +1,60 @@
+# 翻譯官, 2026-12-29. Cantonese of reports/owner-summaries/2026-12-29-industry-momentum-en.txt. Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
+# Same rows in the same order as the English. This file's line = the English line - 20 (B1: en :34 -> :14; FOOT: en :77 -> :57).
+# Layout notes, CUT ORDER, number sources and the CRO map are in the English file's comments (:1-33). Not rendered: 翻譯官 has no shell.
+# Punctuation as on the audited 25 and 29 Dec pages: ASCII , : ; ? ( ) with full-width 。「」. Minus signs are U+2212, as in the English.
+# AUDIT FIXES (CEO, 29 Dec): F-1 to F-5 and O-1 to O-4, O-7 of reports/committee/2026-12-29-industry-momentum-audit.md applied; line numbers here are from before them.
+# CRO LINES (for Ai 管理層)
+# - en :51 QUOTE, first sentence of item 6 (the whole condition; the reasons are not printed): "20% is vetoed (the Owner may override)" -> :31 「20% 被否決(你可以推翻)」. Owner -> 你, as audited on 25 Dec for QE-6 (reports/committee/2026-12-25-daily-briefing-audit.md :13).
+# - en :52 POINTER (23 Dec ruling, part 3; 29 Dec ruling, part 5) -> :32. Names the topics (buys, cash) and no clause.
+# - en :62 POINTER (28 Nov ruling, part 2) -> :42. 必須 = required; 連同 John 嘅其他查核 keeps it from reading as the only gate.
+# CHOICES
+# - "Not shown" = 未能證明有 (LEAD and last banner). Never 證實冇 or 失敗.
+# - "Period of report" stays in English with a Chinese gloss, because the SEC page is in English. The label itself has not been seen by the firm.
+# - "the closest one dated before 30 Nov 2022": 最接近嗰份 = closest to the missing filing, not to 30 Nov (2026-12-29-oef-2022-list-steps.md :14).
+#
+B1	美股行業有冇動力效應? | 測試結果,2026年12月29日(星期二)
+LEAD	未能證明有。買最強3個行業,贏唔到持有全部九個行業。
+TILE	每月最強3個行業 | 每年7.77%
+TILE	全部九個行業 | 每年8.14% | 已扣交易成本,未扣股息稅。2000年1月至2026年11月
+S	因此冇任何單要落。今日冇嘢要做;下面有一項可選嘅請求。
+
+B2	呢個測試入面,注碼大啲有冇幫助? | 平均嚟講,賺得少啲
+G	同持有全部九個行業比,每年平均相差幾多個百分點;每種做法計5個測試版本:
+T	1個行業:−2.0;2個行業:−1.4;3個行業:−1.0;4個行業:−0.7
+G	買1個行業,注碼係資金嘅90%。買4個行業,每個係22.5%。
+G	最大跌幅,按月底價格計。月內嘅跌幅更深。
+TILE	最強3個行業 | −38.0%
+TILE	全部九個行業 | −45.2%
+TILE	S&P 500 基金 SPY,佔90% | −46.8%
+
+B2	我有咩建議? | 嚟自 CEO
+S	唔好將 V6.6 改做呢個做法。唔好加大每個倉位。
+T	CRO John,11月24日裁決第6項:「20% 被否決(你可以推翻)」
+G	V6.6 自己嘅回測,用20%倉位:全期回報較高,但2025年之前較低。
+G	John 對買入同對現金嘅規則仍然有效,全文喺:12月23日裁決第3部分;12月29日裁決第5部分。
+
+B2	V6.6 自己嘅測試有幾穩陣? | 太脆弱,證明唔到有真正優勢
+T	淨係更新價格數據,每單平均就由 +0.377% 減到 +0.195%。
+G	12月29日更新之後,一單賺錢交易變成兩單蝕錢交易。冇改過任何規則。
+G	用兩批價格計,都跑輸美國國庫券:先係每年0.23%,之後係每年0.72%。
+
+B2	你可以傳咩畀我? | 可選,冇死線
+T	iShares S&P 100 基金2022年初嘅持股名單,用嚟做第二個測試。
+G	結果好可能係過唔到關(四年數據太少),但可以測試「事後孔明」有冇令38隻股票睇落好過實際。
+G	用任何真錢之前,John 嘅條件(包括呢個測試),全文喺:11月28日裁決第2部分。
+G	測試包括每個倉位20%嘅版本。John 12月29日講到 20% 否決:「過關都唔會解除呢個否決。」
+N	用電腦打開呢個 SEC 網頁。係一個網址,分咗兩行:
+G	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=S000004306&type=NPORT-P
+G	&dateb=&owner=include&count=40
+N	搵2022年1月至3月提交嘅申報文件。撳 Documents。
+N	Period of report(報告期)必須係 2021-12-31。唔係嘅話,試隔籬嗰份。
+N	打開 primary_doc.xml(或者 .html)。儲存個網頁,再喺對話入面上載。
+G	冇呢份文件?傳最接近 2021-12-31 嗰份,日期要喺2022年11月30日前。
+G	本公司開唔到呢個網站,所以呢啲步驟未測試過。
+
+B2	呢個測試有咩限制? | 「未能證明有」唔等於證明咗冇
+G	九個大類行業唔等於全部行業。例如晶片或銀行,呢個測試說明到嘅好少。
+G	細嘅優勢可能測唔到。同全部九個行業嘅真正差距,可能係每年−2.6%至+2.0%(95% 區間)。
+G	其中一隻基金 XLY 嘅股息,核實唔到。嗰度如果有錯,可能有影響。
+
+FOOT	2026年12月29日(星期二)。研究同決策支援,唔係投資建議。市場係冇辦法可靠預測嘅。每一張單都由你自己落,AI 一張都唔會落。詳情:12月29日嘅行業動力報告。

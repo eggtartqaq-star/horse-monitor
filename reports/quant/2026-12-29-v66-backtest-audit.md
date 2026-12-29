@@ -205,7 +205,7 @@ The sample is 130 trades.
 
 **No rule change is proposed.** CRO K-7 and every real-money gate stand. This is research, not advice.
 
-## Addendum, 29 Dec (later the same day): one swapped trade halves the result
+## Addendum, 29 Dec (later the same day): a price refresh halves the result
 
 **What happened.** While preparing the 2022-list run, the CEO re-ran the live settings (HK-2, 10.8 bp a side) on the same 38 stocks and the same dates, with prices downloaded again on 29 Dec.
 
@@ -214,11 +214,21 @@ The sample is 130 trades.
 | On record, 28 Nov (`2026-11-28-v1b-rerun.md`) | 128 | +0.377% | −0.23%/yr |
 | Fresh prices, 29 Dec (`dev_v66.py --dry-run`) | 129 | **+0.195%** | **−0.72%/yr** |
 
-**Why.** No rule and no code changed: the script reproduces the HK-2 trade list exactly on the same prices. Webull re-adjusts old prices for dividends, and Bank of America's 2025 entry price came back 0.67% lower. A BAC trade then entered in February 2025. It took the slot of an MU trade that made +12.0%, and lost 4.7%.
+**Why.** No rule and no code changed: the script reproduces the HK-2 trade list exactly on the same prices. Webull re-adjusts old prices for dividends, and Bank of America's 2025 entry price came back 0.67% lower. That changed three trades, all entered between 26 Feb and 5 Mar 2025:
+
+| Trade | On record | Fresh prices |
+|---|---|---|
+| MU, 4 Mar | +12.8% | not taken |
+| BAC, 26 Feb | not taken | −4.7% |
+| WMT, 5 Mar | not taken | −5.7% |
+
+These three explain 23.1 of the 23.2 points lost. The other 127 trades changed by 0.09 points in total. (Net of 10.8 bp a side.)
+
+**Correction, 29 Dec.** This addendum first said that one swapped trade was the cause. That was wrong: it left out the WMT trade. Ai 管理層 found that the sum did not add up, and the CEO then compared the two trade lists.
 
 **What it means:**
 - **L-2 (price adjustments) is raised from LOW to MEDIUM.** A small data refresh moves the headline by about half a point a year.
-- It supports the verdict above: a result that turns on one trade cannot show an edge.
+- It supports the verdict above: a result that turns on three trades cannot show an edge.
 - Any future comparison must use one saved set of prices for every version. `dev_v66.py` runs all versions on the same files.
 
 **H-2 (no count of trials) is partly closed.** `strategy/v6.6/results/trials.csv` now lists 108 saved results on this data. The true number is higher, because scratch runs were not saved.

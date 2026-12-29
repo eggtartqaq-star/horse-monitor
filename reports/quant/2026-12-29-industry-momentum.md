@@ -13,9 +13,9 @@ Buying the three strongest US sectors each month did **not** beat simply holding
 | P3: at least 14 of 20 variants ahead | **Fail (1 of 20)** | **Fail** (shared count) |
 | P4: worst drop at most 5 points deeper | Pass | Pass |
 | P5: still ahead at 20 bp a side | **Fail** (−0.82) | **Fail** (−2.00) |
-| **Momentum exists?** | **No** | **No** |
+| **Momentum shown?** | **No** | **No** |
 
-- The test ran once, on rules signed beforehand (`2026-12-29-industry-momentum-prereg.md`). Two separately written programs agree on every figure.
+- The test ran once, on rules signed beforehand (`2026-12-29-industry-momentum-prereg.md`). Two separately written programs agree on every figure they both calculate.
 - "Not shown" does not prove that none exists. With 95% confidence, the true difference from holding all nine lies between −2.6% and +2.0% a year. A small edge could hide in that range.
 
 ## The bad numbers first
@@ -36,7 +36,7 @@ Every portfolio except QQQ keeps at least 10% in cash. Drops inside a month were
 ## What it says about each part of the question
 
 **1. Momentum.**
-- Before the extra trading cost, M1 was ahead of all nine by only about 0.2 points a year (simple average). The extra cost was about 0.5 points. **There was nothing to pay the cost with.**
+- Before the extra trading cost, M1 was ahead of all nine by only about 0.2 points a year (simple average). The extra cost was about 0.5 points. **That was too little to pay the extra cost.**
 - M1 beat all nine in 10 of 27 calendar years.
 - Its holdings changed in 184 of 322 months, so it also means a lot of work.
 
@@ -49,7 +49,9 @@ Every portfolio except QQQ keeps at least 10% in cash. Drops inside a month were
 | 3 | 30% | −1.0 |
 | 4 | 22.5% | −0.7 |
 
-**The bigger the bets, the worse the result.** Spreading out helped, and holding all nine did best.
+**On average, the bigger the bets, the lower the return.** The order holds only for the averages, and the differences were not tested. Holding all nine earned more than 19 of the 20 variants. This is about sector funds, not V6.6's stocks.
+
+**Evidence on the other side:** V6.6's own backtest at a 20% size earned more over the full period (5.68% a year against 2.21% at 10%), but less before 2025 (1.01% against 1.82%), with a deeper worst drop (−6.61% against −4.49%). Source: `reports/risk/2026-11-24-swing-notional-cap-cro.md` :68-70, on the costs and data of that date.
 
 **3. The market gate** (go to cash when SPY is weak) cut the worst drop from −45% to −19%. It also cut the return from 8.14% to 6.91%. That is a choice between safety and return, not momentum. This comparison was shown for context only.
 
@@ -58,10 +60,10 @@ Every portfolio except QQQ keeps at least 10% in cash. Drops inside a month were
 ## What this means for the Owner's idea
 
 - **I do not recommend changing V6.6 to an industry momentum system.**
-- **I do not recommend raising the position size.** The 20% size is also vetoed: "20% is vetoed (the Owner may override)" (John, 24 Nov, `reports/risk/2026-11-24-swing-notional-cap-cro.md`, item 6).
+- **I do not recommend raising the position size.** The 20% size is also vetoed: "20% is vetoed (the Owner may override)" (John, 24 Nov, `reports/risk/2026-11-24-swing-notional-cap-cro.md`, item 6). On 29 Dec John added: "A pass does not lift that." (`reports/quant/2026-11-28-v66-development-prereg.md`, addendum 2, CRO item 1)
 - **Overlap with QQQ:** M1 held the technology fund in 44% of months, and its monthly returns moved with QQQ's (correlation 0.68).
 - **At today's size:** with US$1,600, a 30% slot is US$480. Whole shares would fill 21% to 30% of the account per fund at December prices, so even this simple version could not be followed exactly.
-- **No ticket follows from this.** The CRO's QE-2 and QE-3 stand (`reports/risk/2026-12-23-qqq-owner-exception-cro.md` :38-39, in full there).
+- **No ticket follows from this.** The CRO's QE-2, QE-3 and NR-3 stand (`reports/risk/2026-12-23-qqq-owner-exception-cro.md` :38-39 and `reports/risk/2026-12-29-nvda-reward-terms-cro.md` :28, in full there).
 
 ## Stocks from every industry (the second test)
 
@@ -69,7 +71,7 @@ Every portfolio except QQQ keeps at least 10% in cash. Drops inside a month were
 
 - It runs four registered versions once, including three positions at 20% each (H8).
 - **Expect a fail.** With four years of data, Math King estimates that H8 would need to beat T-bills by about 5.7% a year to pass.
-- **It is still worth doing for one reason:** it answers the audit's main finding, that the 38 stocks were picked with hindsight. It is also required before any real money (K-6).
+- **It is still worth doing for one reason:** it answers the audit's main finding, that the 38 stocks were picked with hindsight. John's K-6 makes this run a real-money gate; its terms are in full in `reports/risk/2026-11-28-v1-ruling.md`, part 2, and V1-e below it.
 
 ## Limits
 

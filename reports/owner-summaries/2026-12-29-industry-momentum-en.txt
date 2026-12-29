@@ -12,6 +12,9 @@
 #   (3) Delete "With 1 sector, the bet was 90% ..." (5 mm). IM :47-50.
 #   NEVER CUT: LEAD, the John quote, the two pointer rows, "Likely result: a fail", the limits, the FOOT.
 #
+# AUDIT FIXES (CEO, 29 Dec, after render): F-1 to F-5 and O-1 to O-4 of reports/committee/2026-12-29-industry-momentum-audit.md applied; line numbers above and below refer to the version before them.
+#   F-4 cause checked by comparing both trade lists: MU +12.8% out; BAC -4.7% and WMT -5.7% in; 127 others -0.09 in total (AUD addendum, corrected). O-1: CRO24 :68, :70.
+#
 # READING TIME (estimate): about 340 words outside the footer, about 2 minutes. Top block: 5 rows, about 20 seconds.
 #
 # CRO LINES (for Ai 管理層)
@@ -34,10 +37,10 @@
 B1	Do US sectors show momentum? | Test result, Tue 29 Dec 2026
 LEAD	Not shown. Buying the 3 strongest sectors did not beat holding all nine.
 TILE	3 strongest, each month | 7.77% a year
-TILE	All nine sectors | 8.14% a year | After costs, January 2000 to November 2026
+TILE	All nine sectors | 8.14% a year | After trading costs, before dividend tax. January 2000 to November 2026
 S	No order follows. Nothing to do today; one optional request is below.
 
-B2	Would bigger positions help? | The bigger the bets, the worse the result
+B2	Did bigger bets help in this test? | On average, they earned less
 G	Average gap to holding all nine, in points a year, over 5 test versions each:
 T	1 sector: −2.0; 2 sectors: −1.4; 3 sectors: −1.0; 4 sectors: −0.7
 G	With 1 sector, the bet was 90% of the money. With 4 sectors, each was 22.5%.
@@ -49,29 +52,31 @@ TILE	S&P 500 fund (SPY), 90% | −46.8%
 B2	What do I recommend? | From the CEO
 S	Do not change V6.6 to this. Do not raise the position size.
 T	CRO John, 24 Nov ruling, item 6: "20% is vetoed (the Owner may override)"
+G	V6.6's own backtest at 20%: a higher return over the full period, but a lower one before 2025.
 G	John's rules on buys and on cash still stand, in full there: 23 Dec ruling, part 3; 29 Dec ruling, part 5.
 
 B2	How solid is V6.6's own test? | Too fragile to show a real advantage
-T	One swapped trade cut its average from +0.377% to +0.195% a trade.
-G	Only the price data was refreshed, on 29 Dec. No rule changed.
+T	New price data alone cut its average from +0.377% to +0.195% a trade.
+G	After the 29 Dec refresh, two losing trades replaced one winner. No rule changed.
 G	On both sets of prices it trailed US Treasury bills: by 0.23%, then 0.72%, a year.
 
-B2	What can you send me? | Optional, no deadline, about 10 minutes
+B2	What can you send me? | Optional, no deadline
 T	The iShares S&P 100 fund's company list, early 2022, for a second test.
-G	Likely result: a fail. Still useful: it tests whether hindsight flattered our 38-stock list.
-G	It is also required before any real money, with John's other checks: 28 Nov ruling, part 2.
+G	Likely result: a fail, as four years is little data. It still tests whether hindsight flattered our 38 stocks.
+G	John's conditions before any real money, this test included, in full there: 28 Nov ruling, part 2.
+G	It includes 20% positions. John, 29 Dec, on his 20% veto: "A pass does not lift that."
 N	Open this SEC page on a computer. It is one address, on two lines:
 G	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=S000004306&type=NPORT-P
 G	&dateb=&owner=include&count=40
 N	Find the filing made in January to March 2022. Click Documents.
 N	The period of report must be 2021-12-31. If not, try the one next to it.
 N	Open primary_doc.xml (or .html). Save the page and upload it in our chat.
-G	No such filing? Send the closest one dated before 30 Nov 2022.
+G	No such filing? Send the one closest to 2021-12-31, dated before 30 Nov 2022.
 G	The firm cannot open this site, so these steps are untested.
 
 B2	What are the limits? | "Not shown" is not proof that none exists
 G	Nine broad sectors are not every industry. This says little about chips or banks, for example.
-G	A small advantage could be missed. True gap to all nine: −2.6% to +2.0% a year (95% range).
+G	A small advantage could be missed. The true gap to all nine could be −2.6% to +2.0% a year (95% range).
 G	The dividends of one fund, XLY, could not be checked. An error there could matter.
 
 FOOT	Tue 29 Dec 2026. Research and decision support, not financial advice. Markets cannot be reliably predicted. You place every order; the AI places none. Detail: the 29 Dec industry momentum report.

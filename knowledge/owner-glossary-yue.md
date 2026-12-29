@@ -432,3 +432,35 @@ brackets in the long detail files only. In Owner front pages and PDFs, give no E
 | "highest since <month> <year>" | <year>年<month>月以嚟最高 | e.g. 2024年5月以嚟最高 |
 | "US stocks trade a full day" | 美股全日交易 | the opposite of 半日市 |
 | "<date> ruling, part N, and <date> ruling, part M" (CRO) | CRO <日期>裁決第N部分同<日期>裁決第M部分 | one CRO for both pointers; 同 carries "and" |
+
+## Added 2026-12-29 (sector momentum page)
+
+Page: `reports/owner-summaries/2026-12-29-industry-momentum.txt`.
+
+| English | Cantonese | Note |
+|---|---|---|
+| sector | 行業 | as in GICS 行業比重 (17 Dec). "all nine" = 全部九個行業; "broad sectors" = 大類行業, only where the page contrasts them with narrower industries |
+| momentum | 動力 / 動力效應 | "show momentum" = 有動力效應. Not 動量 or 動能: one word on every page |
+| "Not shown" (a test verdict) | 未能證明有 | **never** 證實冇 or 失敗. "is not proof that none exists" = 唔等於證明咗冇 |
+| "did not beat" / trailed | 贏唔到 / 跑輸 | |
+| bets / "the bigger the bets" | 注碼 / 注碼愈大 | size of each position. **Not 加注**, which means adding to a holding |
+| bigger positions / raise the position size | 倉位大啲 / 加大每個倉位 | each position's size, not the number of positions |
+| gap (between two results) | 相差 / 差距 | in 百分點 |
+| test version (variant) | 測試版本 | |
+| worst drop | 最大跌幅 | plain words for maximum drawdown on Owner pages; 回撤 stays in detail files |
+| month-end prices / within a month | 月底價格 / 月內 | |
+| after costs | 已扣成本 | |
+| "No order follows" | 因此冇任何單要落 | |
+| override (the Owner, a CRO veto) | 推翻 | "the Owner may override" = 你可以推翻 (Owner = 你, audited 25 Dec). 可以 = may; never 應該 |
+| "item N" of a CRO ruling | 裁決第N項 | "part N" stays 第N部分 |
+| "still stand" (rules) | 仍然有效 | |
+| fragile (a test) | 脆弱 | |
+| price data refreshed | 更新咗價格數據 | |
+| hindsight | 「事後孔明」 | "hindsight flattered X" = 「事後孔明」令 X 睇落好過實際 |
+| "Likely result: a fail" | 結果好可能係過唔到關 | likely = 好可能; most likely = 好大機會 (16 Dec) |
+| required (before real money) | 必須 | |
+| filing (SEC) | 申報文件 | |
+| Period of report (SEC page) | Period of report(報告期) | English first, because the SEC page is in English. The label is not yet checked against the screen |
+| 95% range | 95% 區間 | as for 90% 區間 |
+| dividends (of a fund) | 股息 | |
+| "Markets cannot be reliably predicted" | 市場係冇辦法可靠預測嘅 | |

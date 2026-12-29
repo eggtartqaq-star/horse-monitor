@@ -41,7 +41,8 @@ prompt improvements.
   - **What happened:** the CRO's A-9 band re-ruling was due by the US close of Mon 21 Dec (CRO16 T-1). Nothing ran between the Owner's messages of 18 and 23 Dec, so it was delivered late, on 23 Dec (`reports/risk/2026-12-23-qqq-owner-exception-cro.md`). The Owner-side dates in the same ruling (18 and 22 Dec) also passed without a reminder. A third miss of the same kind: the backdated QQQ purchase record that CRO16 :28 asked 腦大裝草 for on 16 Dec was never filed. The first QQQ record is the 23 Dec decision record.
   - **Action:** whenever a ruling sets a date the firm owes, the CEO schedules a `send_later` check-in for it in the same turn, and names the check-in in the chat reply. Owner-side dates get a check-in too, so the firm can remind the Owner. A check-in that fires re-reads the ruling before acting.
 
-- **L-015 (2026-12-29)** — *Compare versions only on one saved set of prices.* Webull re-adjusts old prices after each dividend. The same V6.6 code on freshly downloaded prices went from +0.377% to +0.195% a trade, because one Bank of America trade took the slot of a Micron trade.
+- **L-015 (2026-12-29)** — *Compare versions only on one saved set of prices.* Webull re-adjusts old prices after each dividend. The same V6.6 code on freshly downloaded prices went from +0.377% to +0.195% a trade, because one winner (MU, +12.8%) dropped out and two losers (BAC −4.7%, WMT −5.7%) came in.
   - Save the raw prices with a hash before a run, and run every version on that file.
   - If a result changes sign or halves after a data refresh, report it as fragile.
+  - **When one event is said to explain a change, show that the sum adds up.** The CEO first blamed a single swapped trade; Ai 管理層 found that it explained only part of the drop.
   - Evidence: `reports/quant/2026-12-29-v66-backtest-audit.md` (addendum).
