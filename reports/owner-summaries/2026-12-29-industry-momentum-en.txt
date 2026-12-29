@@ -1,0 +1,77 @@
+# Layout (English): US sector momentum test, Tue 29 Dec 2026. One A4 page. 排版師, 2026-12-29.
+# Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
+# Sources: IM = reports/quant/2026-12-29-industry-momentum.md; AUD = reports/quant/2026-12-29-v66-backtest-audit.md (addendum, :208-222);
+#   STEPS = reports/quant/2026-12-29-oef-2022-list-steps.md; CRO24 = reports/risk/2026-11-24-swing-notional-cap-cro.md;
+#   CRO23 = reports/risk/2026-12-23-qqq-owner-exception-cro.md; CRO28 = reports/risk/2026-11-28-v1-ruling.md.
+#
+# HEIGHT (not rendered: 排版師 has no shell). Model checked against the 29 Dec Cantonese page: footer bottom at about 282 mm of 297, so about 15 mm (55 px) spare before wraps.
+#   Rows most likely to wrap in English: the John quote (T), the bets row (T), "The period of report" (N). Each wrap costs about 6 mm.
+#   CUT ORDER if it overflows (none drops a CRO line; stop as soon as it fits):
+#   (1) Replace the three worst-drop TILE rows with one T row (saves about 9 mm):  3 strongest: −38.0%; all nine: −45.2%; S&P 500 fund (SPY) at 90%: −46.8%
+#   (2) Delete "Only the price data was refreshed, on 29 Dec. No rule changed." (5 mm). AUD :217.
+#   (3) Delete "With 1 sector, the bet was 90% ..." (5 mm). IM :47-50.
+#   NEVER CUT: LEAD, the John quote, the two pointer rows, "Likely result: a fail", the limits, the FOOT.
+#
+# READING TIME (estimate): about 340 words outside the footer, about 2 minutes. Top block: 5 rows, about 20 seconds.
+#
+# CRO LINES (for Ai 管理層)
+# - 24 Nov veto, item 6 (CRO24 :20) -> QUOTED, first sentence, word for word (IM :61 has the same words). The source's reasons after that sentence are not printed.
+# - QE-2, QE-3 (CRO23 :38-39) -> POINTER only: "23 Dec ruling, part 3". The row names the topics (buys, cash) and no clause.
+# - NR-3 (reports/risk/2026-12-29-nvda-reward-terms-cro.md :28) -> POINTER only: "29 Dec ruling, part 5" (CEO, 29 Dec).
+# - K-6 (CRO28 :51-53, :65) -> POINTER: "28 Nov ruling, part 2". "Required before any real money" is IM :72; "with John's other checks" stops it reading as the only gate (CRO28 :56-67).
+#
+# NUMBER SOURCES
+# - 7.77%, 8.14%, after costs, January 2000 to November 2026: IM :7, :28.  "Not shown": IM :5.
+# - Bets row and sizes (90%, 22.5%): IM :45-50. Averages of 5 versions each: 20 variants (IM :13) over 4 sizes; checked against results/variants.csv.
+#   The label says "5 test versions" so that the 3-sector average (−1.0) is not read as the gap between 7.77% and 8.14%.
+# - Worst drops, month-end, deeper within a month, SPY at 90%: IM :25, :34.
+# - +0.377% to +0.195%; behind Treasury bills by 0.23% then 0.72% a year; prices refreshed, no rule changed: AUD :210-217.
+# - Likely fail, hindsight: IM :71-72; AUD :60-76. Steps, dates, address: STEPS :5-14. The 10 minutes is a 排版師 estimate.
+# - Limits: IM :19, :76, :79.
+#
+# NOTES FOR 翻譯官 (if translated): keep tags, tabs and "|". The SEC address stays exactly as it is, in two G rows, split only before "&dateb".
+#   Never drop words from the John quote or the pointer rows. Documents and primary_doc.xml are on-screen labels: leave them in English.
+B1	Do US sectors show momentum? | Test result, Tue 29 Dec 2026
+LEAD	Not shown. Buying the 3 strongest sectors did not beat holding all nine.
+TILE	3 strongest, each month | 7.77% a year
+TILE	All nine sectors | 8.14% a year | After costs, January 2000 to November 2026
+S	No order follows. Nothing to do today; one optional request is below.
+
+B2	Would bigger positions help? | The bigger the bets, the worse the result
+G	Average gap to holding all nine, in points a year, over 5 test versions each:
+T	1 sector: −2.0; 2 sectors: −1.4; 3 sectors: −1.0; 4 sectors: −0.7
+G	With 1 sector, the bet was 90% of the money. With 4 sectors, each was 22.5%.
+G	Worst drops, at month-end prices. Drops within a month were deeper.
+TILE	3 strongest sectors | −38.0%
+TILE	All nine sectors | −45.2%
+TILE	S&P 500 fund (SPY), 90% | −46.8%
+
+B2	What do I recommend? | From the CEO
+S	Do not change V6.6 to this. Do not raise the position size.
+T	CRO John, 24 Nov ruling, item 6: "20% is vetoed (the Owner may override)"
+G	John's rules on buys and on cash still stand, in full there: 23 Dec ruling, part 3; 29 Dec ruling, part 5.
+
+B2	How solid is V6.6's own test? | Too fragile to show a real advantage
+T	One swapped trade cut its average from +0.377% to +0.195% a trade.
+G	Only the price data was refreshed, on 29 Dec. No rule changed.
+G	On both sets of prices it trailed US Treasury bills: by 0.23%, then 0.72%, a year.
+
+B2	What can you send me? | Optional, no deadline, about 10 minutes
+T	The iShares S&P 100 fund's company list, early 2022, for a second test.
+G	Likely result: a fail. Still useful: it tests whether hindsight flattered our 38-stock list.
+G	It is also required before any real money, with John's other checks: 28 Nov ruling, part 2.
+N	Open this SEC page on a computer. It is one address, on two lines:
+G	https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=S000004306&type=NPORT-P
+G	&dateb=&owner=include&count=40
+N	Find the filing made in January to March 2022. Click Documents.
+N	The period of report must be 2021-12-31. If not, try the one next to it.
+N	Open primary_doc.xml (or .html). Save the page and upload it in our chat.
+G	No such filing? Send the closest one dated before 30 Nov 2022.
+G	The firm cannot open this site, so these steps are untested.
+
+B2	What are the limits? | "Not shown" is not proof that none exists
+G	Nine broad sectors are not every industry. This says little about chips or banks, for example.
+G	A small advantage could be missed. True gap to all nine: −2.6% to +2.0% a year (95% range).
+G	The dividends of one fund, XLY, could not be checked. An error there could matter.
+
+FOOT	Tue 29 Dec 2026. Research and decision support, not financial advice. Markets cannot be reliably predicted. You place every order; the AI places none. Detail: the 29 Dec industry momentum report.
