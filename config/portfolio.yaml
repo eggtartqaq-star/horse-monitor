@@ -52,10 +52,10 @@ holdings:
     sleeve: ai
     shares: 0.01415             # free reward from Webull (Owner, 23 Dec); cost 0.00; no order in the history
     cost_basis: 0.00
-    value_usd_approx: 1.93      # last 136.08, Webull read-only pull 23 Dec
-    as_of: 2026-12-23
-    source: webull_readonly     # reports/portfolio/2026-12-23-webull-readonly-log.md
-    status: owner_decision_pending   # hold or sell (CRO 23 Dec §4 recommends a sale, under L-1..L-3); if held, 老詹's 108.00 level is accepted or declined in writing
+    value_usd_approx: 2.01      # last 141.75, Webull read-only pull 29 Dec (shares and USD cash 0.01 unchanged since 23 Dec)
+    as_of: 2026-12-29
+    source: webull_readonly     # reports/portfolio/2026-12-29-webull-nvda-reward-terms.md (pull); 23 Dec log for the first sighting
+    status: owner_decision_pending   # hold or sell; CRO is NEUTRAL since 29 Dec (Webull terms: a sale within 10 months forfeits up to HK$500 of vouchers), reports/risk/2026-12-29-nvda-reward-terms-cro.md NR-1..NR-3; a sale follows CRO 23 Dec §4 (L-1..L-3); if held, 老詹's 108.00 level is accepted or declined in writing (NR-1)
     decision_record: none       # a gift, not an entry; CRO ruling 2026-12-23 §4
 
 cash_balance: 1160.01   # USD, estimate: Futu ~1,160 (Owner, 16 Dec; not updated) + Webull 0.01 (read-only pull 23 Dec). Webull's 660.40 was withdrawn for living expenses (Owner, 23 Dec)

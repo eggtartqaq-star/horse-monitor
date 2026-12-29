@@ -49,6 +49,8 @@ QQQ 7.469 × 677.99 (22 Dec close, WB :11) = **US$5,063.91 (81.3%)** · Futu cas
 
 It is a gift, not an entry, so the 17 Dec veto is not breached; any addition would be. Its risk is immaterial: the worst week on file costs US$0.44 [D]. **Recommendation: sell it, without urgency.** Use a limit order for exactly the quantity on a same-day pull (L-1), with pulls after the fill and after settlement (L-3), and 腦大裝草's record before the ticket. **A pull is required:** L-2 has no minimum size, and I will not create a de minimis exception (17 Nov :318). The CEO's Webull read-only pull meets L-2 at no cost to the Owner. If Webull will not take a limit order for the fraction, it is held. **If held,** it counts as NVDA (Tier A, IT), and `stop_required` applies: 老詹's level is a weekly close below 108.00 (`reports/technical/2026-12-16-googl-nvda-qqq-technicals.md` :59). If the Owner declines it, that is a second Owner-accepted breach. **The Owner decides.**
 
+*Addendum, 29 Dec 2026: Webull's terms (a sale forfeits the vouchers) make this recommendation NEUTRAL (the Owner decides); NR-1 to NR-3 in `reports/risk/2026-12-29-nvda-reward-terms-cro.md`.*
+
 ## 5. Drawdown watch [D]
 
 - **How the peak is measured.** Book = 7.469 × QQQ close + cash + NVDA. Peak = 7.469 × the highest QQQ close since purchase + current cash, so withdrawals and deposits are never counted as losses or gains.

@@ -1,0 +1,4 @@
+{"source": "Webull get_stock_snapshot (read-only), pulled 2026-12-29 ~10:12 UTC by the CEO; last_trade_time 1798491600 s = 2026-12-28 21:00 UTC (16:00 ET close). trade_status PRE (29 Dec pre-market); 'close' fields are the 28 Dec closes",
+ "QQQ": {"close": 678.67, "pre_close": 680.84, "open": 676.189, "high": 679.38, "low": 672.19, "change_ratio": -0.003187, "fifty_two_wk_high": 761.530751, "fifty_two_wk_low": 553.445645},
+ "SPY": {"close": 738.58, "pre_close": 740.23, "change_ratio": -0.002229, "fifty_two_wk_high": 779.080474, "fifty_two_wk_low": 624.074509},
+ "NVDA": {"close": 141.85, "pre_close": 141.83, "change_ratio": 0.000141, "fifty_two_wk_high": 242.981652, "fifty_two_wk_low": 118.25}}
