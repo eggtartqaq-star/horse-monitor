@@ -188,3 +188,39 @@
 - the whole-share version is **left out** (IM-12 allows this), because only adjusted prices are on hand. The report states instead what US$1,600 can buy at current prices.
 
 **Shared input file:** `data/raw_monthly.csv`, columns `symbol,month,open,high,low,close,volume`, exactly as Webull returned them, with its SHA-256 hash recorded. Both versions read that file.
+
+### Addendum 1 (CEO, 2026-12-29, before the data pull): weekly bars for the old gap checks
+
+**Problem.** Webull refuses daily bars that end more than 1,825 days ago, so the daily checks in IM-1 and IM-2 cannot be done for 2016 or earlier.
+
+**Change.** Where daily bars are refused, **weekly** bars are used for the gap checks. A missed payout or split shows as a step between one week's close and the next week's prices, or inside the week. No pass mark, rule, cost or portfolio changes.
+
+**Checks already done on 29 Dec** (Webull, read-only, adjusted prices):
+
+| Check | What the bars show | Result |
+|---|---|---|
+| XLF, September 2016 (IM-1) | Week ending 16 Sep: close 15.888. Week ending 23 Sep: open 16.038, low 15.939, high 16.212, close 16.063. A missed payout would be a drop of US$4.44356 ÷ XLF's unadjusted close before the ex-date. We do not have that close, but the drop is over 10% unless XLF traded above US$44.44. | No gap. The payout is in the prices; no repair needed. |
+| 2-for-1 splits, 5 Dec 2025 (IM-2; daily bars) | Close on 4 Dec to open on 5 Dec: XLB 43.094 to 43.196, XLE 44.534 to 44.457, XLK 144.573 to 145.244, XLU 42.151 to 42.160, XLY 117.827 to 117.936. | No gap in any of the five. |
+
+*(Math King confirms or objects below, before the run.)*
+
+### Math King, addendum 1 (2026-12-29)
+
+**CONFIRMED, with one added check before the run.**
+- **Weekly bars catch the XLF payout on any ex-date from 19 to 23 Sep 2016.** A Monday gap would put the week's prices below the 16 Sep close, but the week's low is above it. A later gap would show inside the week, whose high-to-low range is only 1.7%.
+- **Replace "roughly a fifth" with:** "a drop of US$4.44356 ÷ XLF's unadjusted close before the ex-date. We do not have that close, but the drop is over 10% unless XLF traded above US$44.44."
+- **Added check:** the test uses *monthly* bars, so check `raw_monthly.csv` itself. XLF's September 2016 high-to-low range must be under 10%, which also covers an ex-date up to 30 Sep. Also list any fund month that opens more than 8% away from the previous close (`data_prep.py` already does this part). Anything unexplained stops the run.
+- **Old moves over 15% (IM-2):** if a weekly bar cannot tell a real move from a missed split or payout, the issuer's record decides. Until then, the run waits.
+
+### Data record (CEO, 2026-12-29, before the run)
+
+- **Pull:** Webull, read-only, monthly bars, 29 Dec 2026 at about 13:10 UTC, after the code was committed (`1c28eb9`). Saved unchanged as `reports/quant/models/2026-12-29-industry-momentum/data/raw_monthly.csv`. SHA-256: `210254ed7b7d250b8865827ec7c7ebe0a5e00672a3c9d61d2c67b365f0381869`.
+- **Completeness:** no month missing or repeated. The nine funds run from Dec 1998, SPY from Sep 1993, QQQ from Mar 1999, BIL from May 2007.
+- **XLF, Sep 2016** (Math King's added check): the month's high-to-low range is 5.1%, under the 10% limit. **Pass.**
+- **Month opens:** no fund month opens more than 8% away from the previous close. **Pass.**
+- **Moves above 15% (IM-2):** 57 fund-months, all kept. None has a step like a 2-for-1 split (−50%). The largest weekly step inside them is −17.5% (XLE, March 2020). XLK's +10.6% step on 23 Nov 2026 is real: SPY (+5.0%) and QQQ (+7.8%) jumped at the same open.
+- **Dividends (IM-3):** 10-year return to 30 Sep 2026 against State Street's published NAV return, for eight funds. The largest gap is 0.06 points a year (limit 0.30). **Pass for eight.** The issuer's figures were read as search extracts (`data/issuer_returns.csv`).
+- **XLY could not be checked:** its issuer page cannot be opened from this session. Under IM-3, a PASS would therefore not be a candidate until that check is done.
+- **Extra check, not registered:** the same comparison since launch in Dec 1998 gives gaps of −0.29 to +0.07 points a year. The start dates differ by a few days, so small gaps are expected.
+- **Odd bar, kept:** XLE's May 2000 open is 0.4% below that month's low. The rules allow no change to it.
+
