@@ -1,0 +1,53 @@
+# Decision Record — Owner's long-term plan (goal statement) — 2026-12-29
+
+**Status:** OPEN. A statement of the Owner's goal. **Not a trade decision; no ticket follows.** One item is pending (below). Review **Wed 31 Mar 2027**. Outcome: none yet.
+**Committee minutes:** none. Nothing was proposed for purchase or sale.
+**Sources:** Owner chat and AskUserQuestion, 29 Dec 2026, as given by the CEO · QR = `memory/decisions/2026-12-23-qqq-hold-owner-exception.md`.
+**This record is append-only. Never edit history; add dated updates below.**
+
+## The Owner's words (chat, 29 Dec, verbatim)
+
+> I'm going not to fully put all my money in the system. I just wanted to make some extra return for helping me to save more money. I will invest in QQQ for over 40 years as one of my holdings so the system will not be the only way to gain in invest investing.
+
+## The Owner's answers (AskUserQuestion, 29 Dec)
+
+| Topic | Answer | What the option's text said |
+|---|---|---|
+| QQQ buying | "Keep buying from savings" | "I ask John to review whether, and how, regular QQQ purchases from new savings could fit the rules. Until John rules and you decide, nothing changes." |
+| How long | "Until I am 40" | "About 20 years, as you wrote on 23 Dec." |
+| Savings a month, after living expenses | "HK$1,000 to 3,000" | HK$2,000 a month is used as the example (not a verbatim quote) |
+
+- **Holding period:** "Until I am 40" settles the "over 40 years" in the message. It matches the 23 Dec record (QR :31, :87). No calendar end date is on file.
+- **Plan approved:** the Owner then approved "Your long-term plan: QQQ as the core, the system as a small extra".
+
+## In force, unchanged (pointers only; read the full text there, L-009)
+
+- **QE-1 to QE-7:** `reports/risk/2026-12-23-qqq-owner-exception-cro.md` :37-43.
+- **NR-1 to NR-3:** `reports/risk/2026-12-29-nvda-reward-terms-cro.md` :26-28.
+- **Real-money conditions for the system:** `reports/risk/2026-11-28-v1-ruling.md` part 2 (:44-67), with the conditions it refers to in parts 1 and 3, and V1-e and V1-f (:141-142).
+
+## Pending
+
+- **John's ruling** on regular QQQ buying from savings, then **the Owner's decision** on it. Nothing changes before both. No due date is on file.
+- Outcome: pending (CEO to add)
+
+## NOT decided by the Owner
+
+- any change to `config/risk-limits.yaml`;
+- any purchase, of QQQ or anything else;
+- any real money for the system.
+
+## Scores, dissent, exit criteria
+
+- **Scores:** none; no committee sat. **Dissent:** none recorded on this statement. The CRO's objection to the QQQ weight stands (QR :51-81).
+- **Exit criteria:** none added. The QQQ position's terms stay as recorded (QR :83-94).
+
+## Review
+
+**Wed 31 Mar 2027**, together with QE-7. The check-in is already scheduled (CEO note, QR :92).
+
+## Updates (append-only, dated)
+
+- 2026-12-29 — Created by 腦大裝草 on the CEO's assignment. No other file was edited.
+
+*Limits: the AI cannot predict markets (`knowledge/ai-limitations.md` :5) and does not know the Owner's full finances (:19). Not financial advice. No agent places orders.*
