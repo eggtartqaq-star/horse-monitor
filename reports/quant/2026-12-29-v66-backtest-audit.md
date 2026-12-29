@@ -204,3 +204,23 @@ The sample is 130 trades.
 6. **Re-run without the QE-2 names,** for information only (M-5).
 
 **No rule change is proposed.** CRO K-7 and every real-money gate stand. This is research, not advice.
+
+## Addendum, 29 Dec (later the same day): one swapped trade halves the result
+
+**What happened.** While preparing the 2022-list run, the CEO re-ran the live settings (HK-2, 10.8 bp a side) on the same 38 stocks and the same dates, with prices downloaded again on 29 Dec.
+
+| | Trades | Net return per trade | Against T-bills |
+|---|---|---|---|
+| On record, 28 Nov (`2026-11-28-v1b-rerun.md`) | 128 | +0.377% | −0.23%/yr |
+| Fresh prices, 29 Dec (`dev_v66.py --dry-run`) | 129 | **+0.195%** | **−0.72%/yr** |
+
+**Why.** No rule and no code changed: the script reproduces the HK-2 trade list exactly on the same prices. Webull re-adjusts old prices for dividends, and Bank of America's 2025 entry price came back 0.67% lower. A BAC trade then entered in February 2025. It took the slot of an MU trade that made +12.0%, and lost 4.7%.
+
+**What it means:**
+- **L-2 (price adjustments) is raised from LOW to MEDIUM.** A small data refresh moves the headline by about half a point a year.
+- It supports the verdict above: a result that turns on one trade cannot show an edge.
+- Any future comparison must use one saved set of prices for every version. `dev_v66.py` runs all versions on the same files.
+
+**H-2 (no count of trials) is partly closed.** `strategy/v6.6/results/trials.csv` now lists 108 saved results on this data. The true number is higher, because scratch runs were not saved.
+
+**Date check.** The forward shadow log's first entry was written on 27 Nov 2026 (UTC), for the 25 Nov close (`strategy/v6.6/shadow/shadow_log.csv`).
