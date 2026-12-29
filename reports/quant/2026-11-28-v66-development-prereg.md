@@ -203,3 +203,5 @@ The average trade before 2025 was +0.78% at 2 × 10% and −0.04% at 3 × 20%.
 4. **Three open at once:** planned risk can reach 3% of the base (2% today). The worst pair gap on the 38 names (−24.1%) costs 9.6% at this size; a third such gap (assumed) makes 14.5%, past the −10% breaker overnight. Report peak open risk, nights with three open, and nights with two or three in one sector. Addendum-1 items 1–3 apply. Mario stresses a three-position, same-sector gap before candidate status.
 5. **Limits:** `config/risk-limits.yaml` is unchanged. R-3 (sleeve ≤ 10% of LNW) needs HK$125,000; latest estimate: about HK$48,600.
 6. **Beyond research:** my written ruling on the veto (forward data plus Mario's stress), the V6.7 gates, `reports/risk/2026-11-28-v1-ruling.md` §2, and QE-2, QE-3 and NR-3 as written.
+
+**H4 funding (CRO, 29 Dec 2026):** H4 holds a 40% settled-cash reserve: three 10% positions plus R-1's 10% buffer. Positions due for sale and unsettled sales count as used, at cost. A buy that does not fit, or would make a fourth position before the sales fill, is skipped and counted. The control stays at 30%. No mark changes.

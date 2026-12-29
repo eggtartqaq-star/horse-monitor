@@ -7,7 +7,7 @@ Runs the hypotheses registered in reports/quant/2026-11-28-v66-development-prere
 
   H5     the wider stock list, live settings (this is also the control)
   H3/H7  H5 with engine 1 only (one simulation, one p-value: A1-1)
-  H4     HK-2-slot                         -> NOT RUN until the CRO settles its funding rule (see H4_NOTE)
+  H4     HK-2-slot, 40% settled reserve, at most 3 positions at the open (CRO, 29 Dec 2026)
   H8     H5 with 3 positions at 20% each   -> 20% cap is VETOED for live use (CRO, 24 Nov 2026)
 
 What it does not do: it changes no core file (fingerprint 2b7b62182068 stays), writes no ledger,
@@ -52,8 +52,9 @@ HALVES = [("2023H1", "2023-01-01", "2023-06-30"), ("2023H2", "2023-07-01", "2023
           ("2026H1", "2026-01-01", "2026-06-30")]
 T1_START = pd.Timestamp("2024-05-28")      # US stocks settle T+1 from this date, T+2 before
 STEP = 0.35                                # a daily move larger than this is listed (amendment 12)
-H4_NOTE = ("H4 not run: the CRO's 28 Nov item 4 funds the freed-slot buy 'from settled cash without the pending "
-           "sale's proceeds, with R-1's reserve intact'. The amount of settled cash that means needs their ruling.")
+ASSUMED = ("Funding assumptions: sale proceeds are usable at the open on their settlement day; the reserve is topped up "
+           "from T-bills straight after a loss.")
+NO_EARNINGS = "Trades held over an earnings date: not reported, because no earnings dates are on file."
 
 # Funding patch (CRO addendum 2, item 3): a buy needs settled cash. The pool is the reserve; open positions and
 # sales that have not settled yet use it up. A buy the pool cannot cover is skipped and counted.
@@ -65,10 +66,9 @@ FUND_PATCHES = [
      "    open_pos, pending, trades, equity = [], [], [], []\n    date_no = {x: i for i, x in enumerate(dates)}"),
     ("                if p is not None:\n                    open_pos.append(p)\n                    if manage(p, row, d):",
      "                if p is not None and FUND:\n"
-     "                    lag = 1 if d >= T1_START else 2\n"
      "                    used = sum(q.entry * q.shares for q in open_pos)\n"
-     "                    used += sum(c for i, c in sold_lots if date_no[d] - i < lag)\n"
-     "                    if used + p.entry * p.shares > reserve_usd + 1e-6:\n"
+     "                    used += sum(c for i, c in sold_lots if date_no[d] - i < (1 if dates[i] >= T1_START else 2))\n"
+     "                    if used + p.entry * p.shares > reserve_usd + 1e-6 or len(open_pos) >= 3:\n"
      "                        rejects[\"unfunded\"] = rejects.get(\"unfunded\", 0) + 1\n"
      "                        p = None\n"
      "                if p is not None:\n                    open_pos.append(p)\n                    if manage(p, row, d):"),
@@ -169,22 +169,36 @@ def measure(name, tr, eq, rej, cfg, sig, tb, first, last, sectors, known):
     stop0 = [lab.build_signal(sig[x.ticker].loc[x.sig_date, "sig"], cfg)["stop"] for x in tr.itertuples()]
     tr = tr.assign(risk=(tr["entry"] - stop0) * tr["shares"])
     beyond = done.assign(risk=tr["risk"])
-    row["losses>1R"] = int((beyond["pnl_usd"] < -1.05 * beyond["risk"]).sum())
+    row["losses>1.05R"] = int((beyond["pnl_usd"] < -1.05 * beyond["risk"]).sum())
     row["worst_R"] = (beyond["pnl_usd"] / beyond["risk"]).min()
     row["worst_loss%base"] = beyond["pnl_usd"].min() / base * 100
-    peak = n3 = same = 0
+    peak = expo = n3 = n3_open = same = lost = 0
+    tb_r = tb.pct_change()
+    ctrl_res, own_res = 0.30 * base, cfg.cash_reserve_pct / 100 * base
     for d in e.index:
-        held = tr[(tr["entry_date"] <= d) & (tr["exit_date"] > d)]
-        peak = max(peak, held["risk"].sum() / base * 100)
-        n3 += len(held) >= 3
-        if sectors and len(held) > 1:
-            same += held["ticker"].map(sectors).value_counts().iloc[0] >= 2
-    row.update({"peak_open_risk%": peak, "nights_3_open": n3, "nights_same_sector": same if sectors else None,
-                "names_traded": tr["ticker"].nunique(), "exits/month": len(done) / (len(e) / 21),
+        at_open = tr[(tr["entry_date"] <= d) & (tr["exit_date"] >= d)]       # before that day's sales
+        night = tr[(tr["entry_date"] <= d) & (tr["exit_date"] > d)]          # after them
+        n3_open += len(at_open) >= 3
+        n3 += len(night) >= 3
+        peak = max(peak, at_open["risk"].sum() / base * 100)
+        expo = max(expo, (at_open["entry"] * at_open["shares"]).sum() / base * 100)
+        cost = (night["entry"] * night["shares"]).sum()
+        lost += (max(own_res, cost) - max(ctrl_res, cost)) * tb_r.get(d, 0.0)
+        if sectors and len(night) > 1:
+            same += night["ticker"].map(sectors).value_counts().iloc[0] >= 2
+    by_month = done.groupby(done["exit_date"].dt.to_period("M"))["pnl_usd"].sum()
+    moves = set(tr["entry_date"]) | set(done["exit_date"])
+    years = (e.index[-1] - e.index[0]).days / 365.25
+    row.update({"peak_open_risk%": peak, "peak_exposure%base": expo, "days_3_at_open": n3_open, "nights_3_held": n3,
+                "nights_same_sector": same if sectors else None, "names_traded": tr["ticker"].nunique(),
+                "breaker_months": int((by_month <= -0.10 * base).sum()), "exits/month": len(done) / (len(e) / 21),
+                "days_with_a_trade%": len(moves & set(e.index)) / len(e) * 100,
+                "days_with_a_position%": (eq["n_pos"] > 0).mean() * 100,        # DAY stops re-placed on each of these
+                "idle_cash_cost_pts/yr": lost / (RB.CAP_HKD / RB.FX) / years * 100,
                 "unfunded_skips": rej.get("unfunded", 0)})
     if sectors:
         days = tr.groupby(tr["ticker"].map(sectors))["days"].sum()
-        row["top_sector"], row["top_sector_share%"] = days.idxmax(), days.max() / days.sum() * 100
+        row["sector_position_days%"] = (days / days.sum() * 100).round(1).sort_values(ascending=False).to_dict()
     return row
 
 
@@ -249,17 +263,22 @@ def main():
         if lab.trade_hash(ref) != lab.trade_hash(got):
             sys.exit("STOP: funding switch off should equal HK-2, and does not")
         print("guard: funding switch off = HK-2, same trades")
-        runs = [("H5", live, None, False), ("H3/H7", RB.replace(live, engines=("E1",)), None, False),
-                ("H8", RB.replace(live, max_positions=3, cash_reserve_pct=70.0), 20.0, True)]
-        rows = {}
-        for name, cfg, cap, fund in runs:
+        # name, settings, position cap %, HK-2-slot, funding rule
+        runs = [("H5", live, None, False, False),
+                ("H3/H7", RB.replace(live, engines=("E1",)), None, False, False),
+                ("H4", RB.replace(live, cash_reserve_pct=40.0), None, True, True),
+                ("H8", RB.replace(live, max_positions=3, cash_reserve_pct=70.0), 20.0, False, True)]
+        rows, rejects = {}, {}
+        for name, cfg, cap, slot, fund in runs:
             with Universe(tickers, cap):
-                tr, eq, rej = make_sim(fund=fund)(sig, cfg, first, last)
-                rows[name] = measure(name, tr, eq, rej, cfg, sig, tb, first, last, sectors, known)
+                tr, eq, rej = make_sim(slot, fund)(sig, cfg, first, last)
+                rows[name], rejects[name] = measure(name, tr, eq, rej, cfg, sig, tb, first, last, sectors, known), rej
                 if not a.dry_run:
                     os.makedirs(a.out, exist_ok=True)
-                    tr.to_csv(os.path.join(a.out, f"trades_{name.replace('/', '_')}.csv"), index=False)
-    print(H4_NOTE)
+                    tag = name.replace("/", "_")
+                    tr.to_csv(os.path.join(a.out, f"trades_{tag}.csv"), index=False)
+                    eq.to_csv(os.path.join(a.out, f"equity_{tag}.csv"))
+    print(ASSUMED + "\n" + NO_EARNINGS)
     assert R.TICKERS == known and R.MAX_POSITION_PCT == 10.0
     if CONF.fingerprint() != FINGERPRINT:
         sys.exit("STOP: fingerprint changed during the run")
@@ -270,15 +289,16 @@ def main():
         print("control:", {k: (round(v, 3) if isinstance(v, float) else v) for k, v in c.items()})
         print("on record (V1-b, HK-2): 128 trades, +0.377% a trade, -0.23%/yr against T-bills. "
               "Later dividends re-adjust old prices, so a fresh download can differ by a few trades.")
-        for k in ("H3/H7", "H8"):
+        for k in ("H3/H7", "H4", "H8"):
             print(f"{k}: ran, {rows[k]['trades']} trades, hash {rows[k]['hash']}, "
                   f"unfunded skips {rows[k]['unfunded_skips']} (performance withheld)")
         return
     ok = holm({k: v["p"] for k, v in rows.items()}, FAMILY)
     out = {k: {"marks": (m := verdict(v, rows["H5"], ok[k])), "pass": all(m.values())} for k, v in rows.items()}
     pd.DataFrame(rows.values()).to_csv(os.path.join(a.out, "runs.csv"), index=False)
-    json.dump({"accession": a.accession, "missing": missing, "h4": H4_NOTE, "verdict": out},
-              open(os.path.join(a.out, "verdict.json"), "w"), indent=1)
+    json.dump({"accession": a.accession, "missing": missing, "rejects": rejects,
+               "notes": [ASSUMED, NO_EARNINGS], "verdict": out},
+              open(os.path.join(a.out, "verdict.json"), "w"), indent=1, default=int)
     print(pd.DataFrame(rows.values()).T.to_string())
     print(json.dumps(out, indent=1))
 
