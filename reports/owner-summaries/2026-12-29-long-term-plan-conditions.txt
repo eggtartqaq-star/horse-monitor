@@ -1,0 +1,44 @@
+# 翻譯官, 2026-12-29. Cantonese of reports/owner-summaries/2026-12-29-long-term-plan-conditions-en.txt. Sheet 2 of 2. Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
+# Same rows in the same order as the English. This file's line = the English line - 17 (B1: en :27 -> :10; LC-1 to LC-8: en :30-37 -> :13-20; FOOT: en :61 -> :44).
+# Layout notes, CUT ORDER and the map of plain words to codes are in the English file's comments (:1-26). Not rendered: 翻譯官 has no shell.
+# Punctuation as on the audited 25 and 29 Dec pages: ASCII , : ; ? ( ) with full-width 。「」.
+# LC-1 to LC-8: CRO 原文翻譯, reports/risk/2026-12-29-qqq-savings-core-cro.md :14-21. Every clause is translated. Do not shorten these rows.
+#   the Owner -> 你 in all eight, as audited on 25 Dec (QE-6) and 29 Dec (20% veto). the firm -> 本公司. the book -> 投資組合, defined once in LC-2 as in the English.
+#   LC-3, LC-5, LC-6, LC-8 re-translated 29 Dec from John's clarified text (CRO :16, :18, :19, :21). LC-6: 跌幅達到40% = a fall OF 40%, not to 40%. LC-8: sales are proposed from the 36th birthday on.
+# The block 2 and 3 banners keep the "would" (如果你同意 / 如果同意), so neither reads as approval already given.
+#
+B1	John 對 QQQ 核心持倉嘅條件,全文 | 2026年12月29日
+LEAD	只有你書面同意,呢啲條件先會適用。今日冇任何改變。
+BOX	全部八項條件,逐字翻譯
+G	LC-1 生活費行先。第一次買入之前,你要以書面確認:12個月生活費已經以現金預留,放喺兩個交易戶口以外。如果動用咗呢筆錢,就停止買入,直到補足為止。
+G	LC-2 跟住係現金。新儲蓄要留做現金、一年期或以下嘅美國國庫券,或者政府貨幣市場基金,直到呢啲資產佔整個投資組合(所有投資戶口加埋,唔計生活費)嘅30%。任何 QQQ 買入,都唔可以令呢啲資產低過30%。
+G	LC-3 金額。QQQ 最多只可以用每個月新儲蓄嘅70%,而且每個月最多買一次。如果嗰70%唔夠買完整一股,未用嗰部分可以滾存到之後,直到夠買完整一股為止。按 LC-2、LC-4 或 LC-6 留做現金嘅儲蓄,唔可以咁樣滾存。唔准一筆過大額買入,下跌之後亦唔准額外買入。
+G	LC-4 上限。任何買入,都唔可以令 QQQ 超過整個投資組合嘅70%,亦唔可以令投資組合超過本公司3%嘅單日風險上限。如果會出現其中任何一樣,儲蓄就留做現金。
+G	LC-5 唔准借錢。買入只可以用已交收嘅美元,喺冇孖展嘅戶口進行:關咗孖展嘅 Webull,或者新開嘅現金戶口,永遠唔可以用 Futu。每一次核心持倉嘅買入,L-1 至 L-5 都完整適用。要等到只讀查核顯示任何戶口都冇欠款,先可以第一次買入。
+G	LC-6 大跌之後。如果投資組合由最高位跌20%(唔計新儲蓄),本公司見到嗰日就會話你知。買入會暫停,直到你以書面確認仍然符合 LC-1。如果跌幅達到40%,同樣嘅步驟會再次適用。唔會自動賣出任何嘢。
+G	LC-7 同一個投資組合。核心持倉會分開匯報,但查核任何其他買入時,QQQ 仍然全數計入。呢啲條件唔會開放任何其他科技或 AI 買入。
+G	LC-8 檢討同結束。John 會喺2027年3月31日(星期三)、任何第一次買入之前檢討呢個安排,之後每季都檢討。由你36歲生日至40歲生日,70%上限每逢生日降低7個百分點:36歲63%、37歲56%、38歲49%、39歲42%,40歲起一直係35%。由你36歲生日起,如果 QQQ 高過當時生效嘅上限,本公司會建議賣出 QQQ,降到嗰個上限,由你決定。
+ENDBOX
+
+B2	如果你同意,會有咩改變? | 只限 QQQ 核心持倉嘅買入
+G	35%(單一行業)、40%(互相關連嘅持倉,例如 AI)同20%(John 暫時嘅 AI 上限)呢三個上限:由70%上限取代,之後降到35%(LC-4、LC-8)。
+G	每項持倉都要有離場價位(止蝕),同每筆交易最多1%風險:由 LC-6 取代;冇止蝕。
+G	由最高位計最多跌20%嘅上限:保留,用嚟觸發檢討,但核心持倉可以跌穿呢個上限。
+G	12月23日唔准準備買入單嘅禁令:只有「加買 QQQ」呢部分唔再適用;其餘仍然有效。
+G	12月17日嘅估值規則(「唔准新買入」):唔適用於核心持倉嘅買入。
+G	不變:其他所有上限、John 12月23日嘅其他規則,同12月29日對 Nvidia 碎股嘅規則。
+G	其中兩條講現金可以買咩,唔使改,因為 LC-2 保留咗呢兩條。
+
+B2	如果同意,即係同意啲咩? | 三樣都要,以書面同意
+N	上面嘅改變,只限 QQQ。
+G	呢樣會推翻你12月23日「只作例外」嘅選擇。
+N	LC-1 至 LC-8。
+N	可能出現嘅虧損,以70%放喺 QQQ 計:
+T	QQQ 跌28%,投資組合蝕19.6%;跌34%,蝕23.8%。
+T	2007–09年重演(跌49.7%),蝕34.8%;2000–02年重演(跌81.1%),蝕56.8%。
+G	呢啲係 John 用你自己提供嘅數字計出嚟,未向券商核實,亦唔係預測。
+G	之後:委員會檢討、決策紀錄、修改規則,全部完成先會準備一張單畀你。
+G	全文:John 12月29日有關 QQQ 同儲蓄嘅裁決。反對理由喺第7部分。
+G	LC-5 提到嘅 L-1 至 L-5,全文喺:John 12月16日裁決 F 部分。
+
+FOOT	2026年12月29日(星期二)。研究同決策支援,唔係財務或稅務建議。每一張單都由你自己落,AI 一張都唔會落。

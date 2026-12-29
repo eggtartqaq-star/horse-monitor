@@ -64,8 +64,9 @@ G	This counts all your investments, now about HK$48,600. On current savings, you
 
 B2	What will you choose on 31 March 2027? | Nothing changes before then
 S	A. All new savings go to cash until QQQ is 35% of your investments.
-G	Already allowed. About 33 savings of HK$2,000, at a flat QQQ price. John's preference on risk alone.
-G	If John renews the temporary 20% AI limit on 31 March, A takes about 75 savings instead.
+G	About 33 savings of HK$2,000, at a flat QQQ price. John's preference on risk alone.
+G	If John keeps the temporary 20% AI limit after 31 March, A takes about 75 savings instead.
+G	Saving the cash is already allowed. A later QQQ buy must still meet the firm's other rules, including an exit price.
 S	B. John's QQQ core, LC-1 to LC-8. This loosens limits for one holding.
 G	It needs your written yes to three things. They and LC-1 to LC-8 are in full on the second sheet.
 C	With 70% in QQQ, a 34% fall costs 23.8% of your investments.

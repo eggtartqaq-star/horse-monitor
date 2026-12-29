@@ -7,20 +7,20 @@
 - **Under the limits as written: NO.** QQQ is 81.3% of LNW, against 35% (sector) and 40% (cluster). QE-2 bars the ticket.
 - **As a separate long-term core: YES WITH CONDITIONS, LC-1 to LC-8,** only if the Owner changes the rules in writing (§3). This loosens limits for one holding. I accept it because it improves today's book: living money first, cash back to 30%, no buy above 70% in QQQ. The long horizon is not the reason.
 - **Nothing is urgent.** Under every version, about US$1,011 of savings goes to cash first (3 to 8 months) [D]. The Owner can decide at the 31 Mar 2027 review without missing a buy.
-- **Already allowed, and what I prefer on risk alone:** all new savings go to cash until QQQ is 35% of LNW (US$8,242, or 33 savings of HK$2,000 [D]). My temporary 20% band (A-8, to 31 Mar 2027) needs US$19,094 [D]. A full, dated QQQ holdings list could allow more without changing a limit (RL :14-15).
+- **Already allowed, and what I prefer on risk alone:** all new savings go to cash until QQQ is 35% of LNW (US$8,242, or 33 savings of HK$2,000 [D]). My temporary 20% band (A-8, to 31 Mar 2027) needs US$19,094 [D]. A full, dated QQQ holdings list could allow more without changing a limit (RL :14-15). *Correction, 29 Dec 2026 (CRO): "already allowed" covers the saving. A later QQQ buy on this route must still meet the stop rule (RL :24), 1% risk per trade (:23) and the 17 Dec valuation rule.*
 
 ## 2. Conditions (quote in full, L-009)
 
 > **LC-1 Living money first.** Before the first buy, the Owner confirms in writing that 12 months of living costs are set aside in cash, outside both trading accounts. If that money is used, buying stops until it is refilled.
 > **LC-2 Cash next.** New savings stay in cash, US Treasury bills of one year or less, or a government money fund until these are 30% of the whole book (all investment accounts together, living money not counted). No QQQ buy may take them below 30%.
-> **LC-3 Amount.** QQQ gets at most 70% of each month's new savings, in at most one buy a month. Unused money may be carried forward to buy a whole share. No lump sums, and no extra buying after a fall.
+> **LC-3 Amount.** QQQ gets at most 70% of each month's new savings, in at most one buy a month. If that 70% is too little for a whole share, the unspent part may be carried forward until it buys one. Savings kept in cash under LC-2, LC-4 or LC-6 are not carried forward. No lump sums, and no extra buying after a fall.
 > **LC-4 Cap.** No buy may take QQQ above 70% of the whole book, or the book over the firm's 3% one-day risk limit. If either would happen, the savings stay in cash.
-> **LC-5 No borrowing.** Buys use only settled US dollars, in an account with no margin: Webull with margin turned off, or a new cash account, never Futu. L-1 to L-5 apply there in full. The first buy waits until read-only checks show no debt in any account.
-> **LC-6 After a big fall.** If the book falls 20% from its peak, leaving out new savings, the firm tells the Owner the day it sees it. Buying pauses until the Owner confirms in writing that LC-1 still holds. The same applies at 40%. Nothing is sold automatically.
+> **LC-5 No borrowing.** Buys use only settled US dollars, in an account with no margin: Webull with margin turned off, or a new cash account, never Futu. L-1 to L-5 apply in full to every core buy. The first buy waits until read-only checks show no debt in any account.
+> **LC-6 After a big fall.** If the book falls 20% from its peak, leaving out new savings, the firm tells the Owner the day it sees it. Buying pauses until the Owner confirms in writing that LC-1 still holds. If the fall reaches 40%, the same steps apply again. Nothing is sold automatically.
 > **LC-7 One book.** The core is reported separately, but QQQ still counts in full when any other buy is checked. These conditions open no other technology or AI buy.
-> **LC-8 Review and end.** John reviews this on Wed 31 Mar 2027, before any first buy, and every quarter after. From the Owner's 36th birthday the 70% cap falls 7 points a year, to 35% at 40. From then, if QQQ is above the cap, the firm proposes a sale and the Owner decides.
+> **LC-8 Review and end.** John reviews this on Wed 31 Mar 2027, before any first buy, and every quarter after. The 70% cap falls 7 points on each of the Owner's birthdays from the 36th to the 40th: 63% at 36, 56% at 37, 49% at 38, 42% at 39, and 35% from 40 on. From the 36th birthday on, if QQQ is above the cap in force, the firm proposes a sale down to that cap and the Owner decides.
 
-LC-5 is stricter than today: the Owner waived turning margin off at Webull on 26 Nov (R-7). A US dollar buy paid for with unconverted HKD is how a debit arises there.
+LC-5 is stricter than today: the Owner waived turning margin off at Webull on 26 Nov (R-7). A US dollar buy paid for with unconverted HKD is how a debit arises there. *Clarification, 29 Dec 2026 (CRO): LC-3, LC-5, LC-6 and LC-8 are reworded so that each has one meaning; no number changed. Earlier wording: commit 815a07b.*
 
 ## 3. What changes, and the Owner's yes
 

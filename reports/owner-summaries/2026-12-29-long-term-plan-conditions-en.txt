@@ -29,12 +29,12 @@ LEAD	These apply only if you say yes in writing. Nothing has changed today.
 BOX	All eight conditions, word for word
 G	LC-1 Living money first. Before the first buy, the Owner confirms in writing that 12 months of living costs are set aside in cash, outside both trading accounts. If that money is used, buying stops until it is refilled.
 G	LC-2 Cash next. New savings stay in cash, US Treasury bills of one year or less, or a government money fund until these are 30% of the whole book (all investment accounts together, living money not counted). No QQQ buy may take them below 30%.
-G	LC-3 Amount. QQQ gets at most 70% of each month's new savings, in at most one buy a month. Unused money may be carried forward to buy a whole share. No lump sums, and no extra buying after a fall.
+G	LC-3 Amount. QQQ gets at most 70% of each month's new savings, in at most one buy a month. If that 70% is too little for a whole share, the unspent part may be carried forward until it buys one. Savings kept in cash under LC-2, LC-4 or LC-6 are not carried forward. No lump sums, and no extra buying after a fall.
 G	LC-4 Cap. No buy may take QQQ above 70% of the whole book, or the book over the firm's 3% one-day risk limit. If either would happen, the savings stay in cash.
-G	LC-5 No borrowing. Buys use only settled US dollars, in an account with no margin: Webull with margin turned off, or a new cash account, never Futu. L-1 to L-5 apply there in full. The first buy waits until read-only checks show no debt in any account.
-G	LC-6 After a big fall. If the book falls 20% from its peak, leaving out new savings, the firm tells the Owner the day it sees it. Buying pauses until the Owner confirms in writing that LC-1 still holds. The same applies at 40%. Nothing is sold automatically.
+G	LC-5 No borrowing. Buys use only settled US dollars, in an account with no margin: Webull with margin turned off, or a new cash account, never Futu. L-1 to L-5 apply in full to every core buy. The first buy waits until read-only checks show no debt in any account.
+G	LC-6 After a big fall. If the book falls 20% from its peak, leaving out new savings, the firm tells the Owner the day it sees it. Buying pauses until the Owner confirms in writing that LC-1 still holds. If the fall reaches 40%, the same steps apply again. Nothing is sold automatically.
 G	LC-7 One book. The core is reported separately, but QQQ still counts in full when any other buy is checked. These conditions open no other technology or AI buy.
-G	LC-8 Review and end. John reviews this on Wed 31 Mar 2027, before any first buy, and every quarter after. From the Owner's 36th birthday the 70% cap falls 7 points a year, to 35% at 40. From then, if QQQ is above the cap, the firm proposes a sale and the Owner decides.
+G	LC-8 Review and end. John reviews this on Wed 31 Mar 2027, before any first buy, and every quarter after. The 70% cap falls 7 points on each of the Owner's birthdays from the 36th to the 40th: 63% at 36, 56% at 37, 49% at 38, 42% at 39, and 35% from 40 on. From the 36th birthday on, if QQQ is above the cap in force, the firm proposes a sale down to that cap and the Owner decides.
 ENDBOX
 
 B2	What would change? | For QQQ core buys only

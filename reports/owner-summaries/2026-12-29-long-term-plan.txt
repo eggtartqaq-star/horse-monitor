@@ -1,0 +1,52 @@
+# 翻譯官, 2026-12-29. Cantonese of reports/owner-summaries/2026-12-29-long-term-plan-en.txt. Sheet 1 of 2. Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
+# Same rows in the same order as the English. This file's line = the English line - 29 (B1: en :38 -> :9; FOOT: en :81 -> :52).
+# Layout notes, CUT ORDER, number sources and the CRO map are in the English file's comments (:1-36). Not rendered: 翻譯官 has no shell.
+# Punctuation as on the audited 25 and 29 Dec pages: ASCII , : ; ? ( ) with full-width 。「」. The en dash in 2000–02 is as in the English.
+# CRO LINES (for Ai 管理層): pointers en :46 -> :17, en :61 -> :32, en :71 -> :42 name topics and no clause. QUOTE en :74 (CRO :48) -> :45「風險一樣;嗰陣 LC-1、LC-2 同 LC-5 就最緊要。」
+# CHOICES: 壞情況 = "bad case", never 最壞. 只佔 (:37) shows the share must come DOWN to 35% (it is about 81% now). 系統 is named in the tile note (:31) so "such a lead" cannot attach to the savings.
+#   申報 = "file" (not "pay"). 始終可以 = "can always"; 隨時 would sound like encouragement.
+#
+B1	你嘅長線計劃點樣? | 2026年12月29日(星期二)
+LEAD	計劃嘅大方向合理。大部分效果嚟自定期儲錢。
+S	今日本公司唔可以準備加買 QQQ 嘅單:QQQ 已經超出上限。
+T	冇嘢係急嘅。2027年3月31日(星期三)檢討時,喺下面嘅 A 或 B 揀一個。
+
+B2	而家應該做咩? | 冇死線
+N	首先預留12個月生活費,放喺兩個交易戶口以外。
+N	之後新儲蓄留做現金。無論揀 A 定 B,最初大約 US$1,011 都係留做現金。
+G	檢討之前 John 嘅規則,全文喺:12月29日有關 QQQ 同儲蓄嘅裁決第4部分。
+
+B2	每月儲 HK$2,000,20年後可能變成幾多? | 呢啲係假設,唔係預測
+G	你總共投入 US$66,602:你而家嘅 QQQ(US$5,064)加埋儲蓄。全部未計通脹、費用同稅。
+TILE	每年回報0% | US$66,602
+TILE	每年回報4% | US$104,388
+TILE	每年回報8% | US$169,500
+T	壞情況,全部放喺 QQQ:每年6%升到 US$132,507,到最後跌81%。
+C	咁就淨返 US$25,073,少過你投入嘅錢。QQQ 喺2000–02年跌過咁多。
+G	過去嘅結果,睇落好過你應該預期嘅:數據入面每段20年期,都係2019年或之後先完結。
+
+B2	V6.6 系統可以加到啲乜? | 繼續只做模擬交易
+G	如果10%嘅錢放喺系統20年,其餘嘅錢假設每年增長6%:
+TILE	系統,如果每年領先2% | +US$3,259
+TILE	每月多儲 HK$1,000 | +US$30,769 | 儲蓄以0%增長計。冇測試顯示系統有咁樣嘅領先。
+G	系統嘅測試到目前為止跑輸美國國庫券。規則全文:12月29日有關 QQQ 同儲蓄嘅裁決第5部分。
+T	2027年5月28日:如果你嘅投資低過 HK$125,000,John 會建議系統退役。
+G	呢個數計埋你全部投資,而家大約 HK$48,600。按而家嘅儲蓄,到時你仍然會低過。
+
+B2	2027年3月31日,你會點揀? | 嗰日之前乜都唔會變
+S	A. 所有新儲蓄都留做現金,直到 QQQ 只佔你投資嘅35%。
+G	QQQ 價格不變嘅話,大約要儲33次 HK$2,000。單睇風險,John 傾向呢個做法。
+G	如果 John 喺3月31日之後保留暫時嘅20% AI 上限,A 就變成要儲大約75次。
+G	儲呢啲現金,而家已經容許。之後買 QQQ,仍然必須符合本公司其他規則,包括要有離場價位。
+S	B. John 嘅 QQQ 核心持倉,LC-1 至 LC-8。呢個做法會為一項持倉放寬上限。
+G	必須有你書面同意三樣嘢。呢三樣嘢同 LC-1 至 LC-8,全文都喺第二張。
+C	如果70%放喺 QQQ,QQQ 跌34%,你嘅投資就會蝕23.8%。
+C	如果2000–02年重演,你嘅投資就會蝕56.8%。
+G	你始終可以喺本公司以外自己買 QQQ。風險一樣;嗰陣 LC-1、LC-2 同 LC-5 就最緊要。
+
+B2	有咩費用要查清楚? | 只係嚟自搜尋結果摘錄
+G	Webull 唔夠一股嘅碎股:來源講法唔一致。兌換貨幣費用:搵唔到。兩樣都要喺 App 查清楚。
+G	美國遺產稅:如果你唔係「美國人士」(稅務定義),美國資產超過 US$60,000,你嘅遺產就必須申報。
+G	你嘅總額接近呢個數之前,要問稅務顧問。
+
+FOOT	2026年12月29日(星期二)。研究同決策支援,唔係財務或稅務建議。市場係冇辦法可靠預測嘅。每一張單都由你自己落,AI 一張都唔會落。詳情:12月29日嘅長線計劃報告。

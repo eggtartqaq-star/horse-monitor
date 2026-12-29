@@ -464,3 +464,44 @@ Page: `reports/owner-summaries/2026-12-29-industry-momentum.txt`.
 | 95% range | 95% 區間 | as for 90% 區間 |
 | dividends (of a fund) | 股息 | |
 | "Markets cannot be reliably predicted" | 市場係冇辦法可靠預測嘅 | |
+
+## Added 2026-12-29 (long-term plan sheets)
+
+Pages: `reports/owner-summaries/2026-12-29-long-term-plan.txt` and `reports/owner-summaries/2026-12-29-long-term-plan-conditions.txt`.
+
+| English | Cantonese | Note |
+|---|---|---|
+| long-term plan | 長線計劃 | |
+| core (QQQ core) | 核心持倉 | "core buys" = 核心持倉嘅買入 |
+| the book / the whole book | 投資組合 / 整個投資組合 | all investment accounts together, living money not counted (LC-2). "your investments" on front pages = 你嘅投資 |
+| living costs / living money | 生活費 | "12 months of living costs" = 12個月生活費; "put aside" = 預留 |
+| both trading accounts | 兩個交易戶口 | |
+| new savings | 新儲蓄 | "goes to cash" = 留做現金 |
+| "Assumptions, not forecasts" | 呢啲係假設,唔係預測 | |
+| bad case | 壞情況 | **never 最壞情況** (worst case) |
+| "2000–02 again" | 2000–02年重演 | |
+| ahead / lead (between two returns) | 領先 | opposite of 跑輸. Not 領先對手, which is about a company's rivals (16 Dec) |
+| "loosens limits" | 放寬上限 | |
+| written yes / say yes in writing | 書面同意 | "only if" = 只有…先. Never word it as already given |
+| government money fund | 政府貨幣市場基金 | as in 電腦待辦清單 (R-3) |
+| "US Treasury bills of one year or less" | 一年期或以下嘅美國國庫券 | |
+| lump sum | 一筆過大額買入 | "no lump sums" = 唔准… |
+| carried forward (unspent money) | 滾存到之後 | "not carried forward" = 唔可以咁樣滾存. Not 留落去: it reads like 留做現金 (stay in cash), which is the opposite case in LC-3 |
+| core buy | 核心持倉嘅買入 | |
+| "if the fall reaches 40%" | 如果跌幅達到40% | a fall OF 40%. **Never 跌到40%**, which can read as a fall TO 40% |
+| the cap in force | 當時生效嘅上限 | |
+| whole share | 完整一股 | |
+| one-day risk limit | 單日風險上限 | plain words for VaR on Owner pages |
+| peak (of the book) | 最高位 | |
+| "counts in full" | 全數計入 | |
+| linked holdings (cluster) | 互相關連嘅持倉 | |
+| exit price (stop) | 離場價位(止蝕) | |
+| "falls through" a limit | 跌穿 | |
+| "exception only" (the Owner's 23 Dec choice) | 「只作例外」 | |
+| reverse (an earlier choice) | 推翻 | |
+| order ticket | 單 | "prepare orders" = 準備…嘅單; the Owner places it |
+| the case against | 反對理由 | |
+| US estate tax / your estate must file | 美國遺產稅 / 你嘅遺產必須申報 | 申報 = file; it does not say tax is due |
+| US person (tax) | 「美國人士」(稅務定義) | "not a US person" = 唔係「美國人士」(稅務定義) |
+| tax adviser | 稅務顧問 | |
+| "not financial or tax advice" | 唔係財務或稅務建議 | the plain "not financial advice" stays 唔係投資建議 |
