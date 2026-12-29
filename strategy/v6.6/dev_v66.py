@@ -114,13 +114,36 @@ class Universe:
         R.TICKERS, R.MAX_POSITION_PCT = self.old
 
 
+def t_tail(t, df):
+    """One-sided P(T > t) for Student's t, by the continued fraction of the incomplete beta function."""
+    x, a, b = df / (df + t * t), df / 2, 0.5
+    if t == 0:
+        return 0.5
+
+    def frac(a, b, x):
+        c, d = 1.0, 1 - (a + b) * x / (a + 1)
+        d = 1 / d
+        h = d
+        for m in range(1, 1000):
+            for k in (m * (b - m) * x / ((a + 2 * m - 1) * (a + 2 * m)),
+                      -(a + m) * (a + b + m) * x / ((a + 2 * m) * (a + 2 * m + 1))):
+                d, c = 1 / (1 + k * d), 1 + k / c
+                h *= d * c
+            if abs(d * c - 1) < 1e-14:
+                break
+        return h
+    front = math.exp(math.lgamma(a + b) - math.lgamma(a) - math.lgamma(b) + a * math.log(x) + b * math.log1p(-x))
+    ib = front * frac(a, b, x) / a if x < (a + 1) / (a + b + 2) else 1 - front * frac(b, a, 1 - x) / b
+    return ib / 2 if t > 0 else 1 - ib / 2
+
+
 def nw_p(x, lags=3):
-    """One-sided p-value for mean > 0, Newey-West (Bartlett) standard error, normal distribution."""
+    """One-sided p-value for mean > 0: Newey-West (Bartlett) standard error, Student's t with N-1 (A2-1)."""
     x = np.asarray(x, float)
     n, u = len(x), x - x.mean()
     v = u @ u / n + 2 * sum((1 - k / (lags + 1)) * (u[k:] @ u[:-k]) / n for k in range(1, lags + 1))
     t = x.mean() / math.sqrt(v / n)
-    return t, 0.5 * math.erfc(t / math.sqrt(2))
+    return t, t_tail(t, n - 1)
 
 
 def holm(ps, m):
@@ -159,6 +182,8 @@ def measure(name, tr, eq, rej, cfg, sig, tb, first, last, sectors, known):
     row["t"], row["p"] = t, p
     new = done[~done["ticker"].isin(known)]
     row["new_trades"], row["new_pnl$"] = len(new), new["pnl_usd"].sum()
+    raw_px = [x.entry * lab.raw_factor(x.ticker, x.entry_date) for x in done.itertuples()]
+    row["pnl$_entries_above_128.21"] = done.loc[np.array(raw_px) > 128.21, "pnl_usd"].sum()        # A2-2
     best = done.groupby("ticker")["pnl_usd"].sum().sort_values()
     if len(best):
         e2 = e.copy()
@@ -295,6 +320,8 @@ def main():
         return
     ok = holm({k: v["p"] for k, v in rows.items()}, FAMILY)
     out = {k: {"marks": (m := verdict(v, rows["H5"], ok[k])), "pass": all(m.values())} for k, v in rows.items()}
+    if out["H8"]["pass"] and not out["H5"]["pass"] and rows["H8"]["net%/trade"] <= rows["H5"]["net%/trade"]:
+        out["H8"].update({"pass": False, "size_effect_not_candidate": True})                       # A2-3
     pd.DataFrame(rows.values()).to_csv(os.path.join(a.out, "runs.csv"), index=False)
     json.dump({"accession": a.accession, "missing": missing, "rejects": rejects,
                "notes": [ASSUMED, NO_EARNINGS], "verdict": out},

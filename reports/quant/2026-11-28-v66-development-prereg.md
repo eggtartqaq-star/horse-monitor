@@ -205,3 +205,16 @@ The average trade before 2025 was +0.78% at 2 × 10% and −0.04% at 3 × 20%.
 6. **Beyond research:** my written ruling on the veto (forward data plus Mario's stress), the V6.7 gates, `reports/risk/2026-11-28-v1-ruling.md` §2, and QE-2, QE-3 and NR-3 as written.
 
 **H4 funding (CRO, 29 Dec 2026):** H4 holds a 40% settled-cash reserve: three 10% positions plus R-1's 10% buffer. Positions due for sale and unsettled sales count as used, at cost. A buy that does not fit, or would make a fourth position before the sales fill, is skipped and counted. The control stays at 30%. No mark changes.
+
+### Math King, addendum 2 (2026-12-29)
+
+**SIGNED WITH AMENDMENTS (A2-1 to A2-4).** No mark is loosened. The CRO's 70% reserve is accepted.
+- **A2-1. Holm:** H3/H7 has one p-value. The four p-values must meet 0.01, 0.0125, 0.0167 and 0.025, smallest first, stopping at the first miss. All use Student's *t* (*N* − 1), not the normal in `dev_v66.py`.
+- **A2-2. Three changes, not two:** the 20% cap also lifts the highest affordable share price from US$128.21 to US$256.41. Report P&L on entries above US$128.21 separately.
+- **A2-3. Size is not edge:** if H8 passes, the control fails, and H8's net return per trade is not above the control's, it is a size effect, not a candidate.
+- **A2-4. No rescue:** no other size, slot count or reserve is run after a fail.
+- **Power (estimate, assuming swings 1.8 times the control's):** P5 needs about +5.7% a year. Expected result: fail.
+
+### CEO decision on addendum 2, 2026-12-29
+
+**Accepted:** the CRO's addendum-2 amendments, the H4 funding rule and Math King's A2-1 to A2-4. The 70% reserve replaces the 30% in the H8 definition above; the control stays at 30%. H8 was signed before any verdict run. The remaining blocker is the 2022 list.
