@@ -392,3 +392,43 @@ brackets in the long detail files only. In Owner front pages and PDFs, give no E
 | "extracts from search results" | 搜尋結果摘錄 | |
 | "Research, not investment advice" | 研究,唔係投資建議 | only when the English drops "and decision support"; otherwise 研究同決策支援,唔係投資建議 |
 | "Hong Kong time first" | 先列香港時間 | |
+
+## Added 2026-12-29 (daily briefing, `reports/owner-summaries/2026-12-29-daily-briefing.txt`)
+
+| English | Cantonese | Note |
+|---|---|---|
+| "No market action is needed" | 唔使喺市場做任何嘢 | not a bare 冇 when the top block still holds requests |
+| "Two requests, no rush" | 有兩樣嘢想你傳嚟,唔急 | both requests are things for the Owner to send |
+| arrival date (Webull reward share) | 到帳日期 | Webull's own word (terms §5.2: 「贈股到帳當日」). "the date your Nvidia share arrived" = 你啲 Nvidia 碎股嘅到帳日期 |
+| Webull menu path to the reward | 菜單 → 快捷入口 → 我的獎勵 | on-screen labels: copy character by character, with the arrows and spaces of the English row; add no 【】 or 「」 |
+| "Recorded: you keep … and decline …" (the Owner's decision) | 已記錄你嘅決定:留低…,亦拒絕… | 你嘅決定 keeps it the Owner's recorded decision; a bare 你留低… can read as an instruction |
+| keep (a holding, the Owner's choice) | 留低 | |
+| "decline the 108.00 exit" | 拒絕108.00嘅賣出價位 | see "sell level" = 賣出價位 (17 Dec) |
+| "The CRO's rule for this decision: part N of its <date> ruling, in full there" | CRO 對呢個決定嘅規則,全文喺 CRO <日期>裁決第N部分 | a pointer: print no clause of the rule |
+| voucher (Webull) | 現金券 | Webull's own word (「500現金券禮包」). "Webull vouchers" = Webull 現金券 |
+| "up to" (an amount) | 最多 | |
+| "not guaranteed" | 冇保證 | |
+| "a sale cancels the rest" (vouchers) | 一賣出嗰啲碎股,餘下全部取消 | names what is sold. Webull's terms: 「不能獲發餘下所有現金券」. A Webull term, not a CRO condition |
+| "the CRO's rule on buys that use a voucher" | CRO 對用現金券買入嘅規則 | names the topic only |
+| becomes law | 成為法律 | **never 簽署**: the chip bill becomes law without a signature (as on 25 Dec, audit F-3) |
+| "reports differ" | 報道講法唔一致 | 25 Dec's "reports conflict" = 報道互相矛盾 |
+| countermeasures (not quoted) | 反制措施 | no quote marks unless the line quotes a report (then 「堅決反制措施」, 25 Dec) |
+| "has named none" | 但未講明係乜 | |
+| says (a government or armed force; unconfirmed) | 話 | weaker than 揚言 ("threatens"); never 證實 |
+| "CNBC reports" | CNBC 報道 | |
+| "a search extract only" | 只係搜尋結果摘錄 | |
+| strike (military) | 襲擊 | |
+| Cuba | 古巴 | |
+| "spiked, then settled lower" (oil) | 急升,之後回落 | 回落 = fell back, true on either reading of "settled lower". Use 收低 only when the source means "closed below the day before" |
+| Strait of Hormuz / Hormuz | 荷姆茲海峽 | Hong Kong press form; 霍爾木茲海峽 is also seen. One name per page |
+| Iran's Revolutionary Guard | 伊朗革命衛隊 | |
+| "hit mines" | 觸雷 | |
+| "five more tankers" | 又有五艘油輪 | |
+| UK Maritime Trade Operations (UKMTO) | 英國海事貿易行動辦公室 | CEO, 29 Dec (排版師 proposed 英國海事貿易行動處). Owner pages print the Chinese name only, with no English or code |
+| US Central Command (CENTCOM) | 美軍中央司令部 | the command's Chinese name is 中央司令部; not 中部司令部. Owner pages print the Chinese name only |
+| "Not confirmed by X or Y" | X 同 Y 都未確認 | neither has confirmed |
+| US 2-year bond sale (Treasury auction) | 美國2年期國債拍賣 | the digit is copied, as in 10年期. 排版師 proposed 兩年期 |
+| rate (bond auction) | 息率 | see "bond rate" = 國債息率 |
+| "highest since <month> <year>" | <year>年<month>月以嚟最高 | e.g. 2024年5月以嚟最高 |
+| "US stocks trade a full day" | 美股全日交易 | the opposite of 半日市 |
+| "<date> ruling, part N, and <date> ruling, part M" (CRO) | CRO <日期>裁決第N部分同<日期>裁決第M部分 | one CRO for both pointers; 同 carries "and" |

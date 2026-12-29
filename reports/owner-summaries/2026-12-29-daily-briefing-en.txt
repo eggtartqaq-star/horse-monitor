@@ -1,0 +1,166 @@
+# Layout (English): daily briefing, Tue 29 Dec 2026. One A4 page. 排版師, 2026-12-29. Pattern: reports/owner-summaries/2026-12-25-daily-briefing-en.txt (final, audited).
+# CEO, 29 Dec: Ai 管理層's check (reports/committee/2026-12-29-daily-briefing-audit.md, PASS WITH CORRECTIONS): F-1 to F-3 applied as written. F-4: the line cross-references in the comments are approximate, and the New York bracket note is stale (the bracket was removed). The Hong Kong half day and 1 Jan come from reports/news/2026-12-25-daily-news.md :26.
+# OWNER DECISION APPLIED (CEO's mid-task update, 29 Dec): the Owner keeps the Nvidia reward share and declines the 108.00 exit (AskUserQuestion, 29 Dec; DEC :11; CEO29 :21, :65).
+#   So the top block no longer asks "keep or sell". It states the recorded decision and points to NR-1. The open Owner items are the Futu details and the share's arrival date.
+# Source: reports/owner-summaries/2026-12-29-daily-briefing-ceo.md (CEO29, the updated version with the decision). No fact on this page comes from anywhere else.
+#   CEO29's own inputs: NEWS = reports/news/2026-12-29-daily-news.md; MACRO = reports/macro/2026-12-29-daily-macro.md; GEO = reports/geopolitics/2026-12-29-daily-geopolitics.md;
+#   SNAP = reports/portfolio/2026-12-29-snapshot.md; PX = reports/portfolio/2026-12-29-webull-snapshot.json (Webull read-only, Mon 28 Dec closes);
+#   TERMS = reports/portfolio/2026-12-29-webull-nvda-reward-terms.md; CRO29 = reports/risk/2026-12-29-nvda-reward-terms-cro.md; CRO23 = reports/risk/2026-12-23-qqq-owner-exception-cro.md;
+#   DEC = memory/decisions/2026-12-29-nvda-reward-keep-owner.md (cited at CEO29 :21). Line numbers below are those files' own.
+# Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
+# Order: 翻譯官 translates the text after each TAB (keep tags, tabs and every "|" divider in B1, B2 and TILE rows) -> Ai 管理層 checks the CRO lines -> CEO renders.
+#
+# PAGE ORDER (4 blocks, 37 rows, no BOX or PANEL rows)
+#   Block 1 = top block, 9 printed lines: banner, answer, two requests each with one sub-line, the recorded decision, its CRO pointer, and the amber warning.
+#     Nothing is due today, so there is no red box. NR-1 binds the firm, not the Owner, so the template does not box it.
+#   Block 2 = the top 5. Each item is a numbered line for what happened, then one "For you" line. Item 1 adds China's line and item 3 adds the "not confirmed" line,
+#     because those are the disputed or open facts. Item 5 (the vouchers) carries the pointer to the CRO's voucher rule as its "For you" line.
+#   Block 3 = money: three tiles, then status lines. QE-6 is quoted in full under its own measurement line, as on 25 Dec. One pointer closes the block.
+#   Block 4 = calendar, Hong Kong time first.
+#   WATCH ITEMS (CEO29 :103-110) are placed as follows: 1 (QE-6) -> block 3, quoted; 2 (Nvidia: NR-1, 22 Jan check, arrival date) -> top block (decision, pointer, arrival-date request);
+#     3 (Futu) -> top block; 4 (chip bill, Iran, Cuba) -> top-5 items 1-3; 5 (31 Mar 2027 review) -> left off this page (see NOTES FOR THE CEO).
+#
+# HEIGHT (not rendered: 排版師 has no shell). Same per-element model as 25 Dec: T or N 6.6 mm, G 5.2, S 6.8, LEAD 8.2, AMBER 7.4, B1 14.5, B2 10.1, tile row 15.3, footer 11.6.
+#   Block 1 about 66 (25 Dec: 54), block 2 about 80 (80), block 3 about 59 (59), block 4 about 27 (34), footer about 12 (12).
+#   Net: about +5 mm (about +20 px) against the 25 Dec page, before wraps. 25 Dec had about 120 px spare after its fixes, so expect about 100 px spare.
+#   Known English wraps, the same as on 25 Dec: QE-6's second T (88 characters), tile 3's label, and possibly the AMBER line. The Futu G is now 97 characters (25 Dec: 108), so it adds no new wrap.
+#   Run owner_pdf_render.js; it exits 1 if the page overflows.
+#   CUT ORDER if it overflows (none drops a CRO condition or a dispute marker; stop as soon as it fits):
+#   (1) Block 3: delete "QQQ is US$199, or 3.8%, below what you paid." (about 5 mm). The figure stays at CEO29 :74 and SNAP :14.
+#   (2) Block 4: delete "Fri 1 Jan: US and Hong Kong closed." (about 5 mm). CEO29 :98.
+#   (3) Block 2, item 1: delete China's G (about 5 mm). CEO29 :28.
+#   (4) Block 3: shorten tile 3's label to "Cash, not checked" (about 5 mm, only if it wraps). US$1,160 stays at CEO29 :75.
+#   (5) FOOT: delete the last sentence, "Detail: ..." (about 3 mm). The CEO then names the detail file in chat.
+#   NEVER CUT: any top-block row; item 1's N (the date dispute); item 2's N (the search-extract label); item 3's "not confirmed" G; the 15.0% G; QE-6's two T rows;
+#   the cash G; the three pointer rows (top block, item 5's "For you", block 3's last G); the FOOT's sentences on prediction, sourcing, advice and orders.
+#
+# READING TIME (estimate). English about 390 words outside the footer: about 2 minutes. Top block about 105 words: 30 to 40 seconds.
+#   Cantonese about 700 characters outside the footer: under 2 minutes at 400 a minute. Top block about 170 characters: about 30 seconds.
+#
+# NOTES FOR 翻譯官
+# - Glossary terms reused: total liquid assets = 流動資產淨值 (gloss it once, in the AMBER line, as 流動資產淨值(Webull 加 Futu), as on 25 Dec); Futu, Webull in Latin letters; "by chat" = 喺對話入面傳;
+#   details = 資料; cash per currency = 每種貨幣現金; settled or not = 交收咗定未; debit = 欠款; margin interest = 孖展利息; "QQQ buy date" = QQQ 買入日 (the glossary's "the date QQQ was bought");
+#   reward share = Webull 送嘅 Nvidia 碎股 (first mention; then 嗰啲碎股); ruling = 裁決; "part N of its <date> ruling" = CRO <日期>裁決第N部分; "in full" = 全文; sell level = 賣出價位;
+#   watch level = 警戒價位; floor = 下限; "what you paid" = 你嘅成本; "not checked" = 未核實; "no new risk alert" = 冇新嘅風險警報; minutes (central bank) = 會議紀錄; US central bank = 聯儲局;
+#   half day = 半日市; "extracts from search results" = 搜尋結果摘錄; "For you:" = 對你:; "Peterson's view, not a forecast" = Peterson 嘅睇法,唔係預測; chip-export bill = 晶片出口法案.
+# - Copy the 25 Dec Cantonese wording unchanged for these rows, which are identical in English: the AMBER line; QE-6's two T rows; "Cash is 18.6%, above the CRO's 10% floor.";
+#   "For you: QQQ holds the large US AI chip makers."; "For you: higher oil means inflation, ..."; the minutes S row; the FOOT (dates changed). Audited 25 Dec: reports/committee/2026-12-25-daily-briefing-audit.md.
+# - NEW terms (please add them to knowledge/owner-glossary-yue.md):
+#   "Two requests, no rush" = 有兩樣嘢想你傳嚟,唔急 (or similar). "the date your Nvidia share arrived" = Nvidia 碎股嘅到帳日期 (Webull's own word 到帳, TERMS :35).
+#   "Recorded:" = 已記錄:. "keep" = 留低. "decline the 108.00 exit" = 拒絕108.00嘅賣出價位 (glossary "sell level" = 賣出價位, as for the 589 level on 17 Dec).
+#   "The CRO's rule for this decision" = CRO 對呢個決定嘅規則. "in full there" = 全文喺嗰度.
+#   Webull vouchers = Webull 現金券 (Webull's own word, 「500現金券禮包」, TERMS :5). "not guaranteed" = 冇保證. "a sale cancels the rest" = 一賣出,餘下嘅現金券就全部取消 (TERMS :37: 「不能獲發餘下所有現金券」).
+#   "the CRO's rule on buys that use a voucher" = CRO 對用現金券買入嘅規則.
+#   "becomes law" = 成為法律 (as on the 25 Dec Cantonese page). "reports differ" = 報道講法唔一致. countermeasures = 反制措施 (no quote marks: today's line quotes no report). "has named none" = 但未講明係乜.
+#   "CNBC reports" = CNBC 報道. "a search extract only" = 只係搜尋結果摘錄. strike = 襲擊. Cuba = 古巴. "oil spiked after the strike, then settled lower" = 油價喺襲擊之後急升,之後回落.
+#   Hormuz = 荷姆茲海峽. Iran's Revolutionary Guard = 伊朗革命衛隊. "hit mines" = 觸雷. "five more tankers" = 再多五艘油輪.
+#   UK Maritime Trade Operations = 英國海事貿易行動處; US Central Command = 美軍中央司令部. They are the full names of UKMTO and CENTCOM (CEO29 :37). Print the Chinese names, with no English in brackets.
+#   "US 2-year bond sale" = 美國兩年期國債拍賣. "rate 4.864%" = 息率4.864%. "the highest since May 2024" = 2024年5月以嚟最高.
+#   "US stocks trade a full day" = 美股全日交易. "US and Hong Kong closed" = 美國同香港休市 (as on 25 Dec).
+# - Copy exactly, untranslated: QQQ, Nvidia, Futu, Webull, CRO, CEO, AI, CNBC, Peterson, 老詹 (not on this page), the menu labels 菜單, 快捷入口 and 我的獎勵 (on-screen labels, TERMS :26; keep the arrows), and every number.
+#   The full number list: 81%, 81.4%, 18.6%, US$6,231, US$5,069, US$1,160, US$199, 3.8%, 15.0%, 576.61, 10%, 108.00, HK$500, 4.864%, five, 2-year, 10 and 2 (minutes).
+#   "about" before a figure = 大約.
+# - Dates and times: 2026年12月29日(星期二), 12月23日, 12月28日, 12月29日, 12月30日(星期三), 12月31日(星期四), 1月1日(星期五), 1月2日, 2024年5月.
+#   Hong Kong time first, then New York in Chinese brackets (glossary): 12月31日(星期四)凌晨3點(紐約12月30日下午2點); 晚上10:30至1月1日(星期五)凌晨5點.
+# - Top block N rows keep the template form 「{action} —— 冇死線(大約 N 分鐘)」. The minutes are 排版師 estimates.
+# - Widths: about 35 full-width characters for T, S and LEAD; about 34 for N and AMBER; about 45 for G; about 13 for a tile label; about 20 for a banner's right-hand text.
+#   NEVER split an N row into two N rows, because that adds a number. A T or G row may become two rows with the same tag, never dropping words, but each split costs about 6 mm.
+#   Most at risk in Cantonese: the S decision row (about 33), the Futu G (about 38), block 3's last G (about 42), block 4's 31 Dec G (about 40).
+# - Never drop words from: any top-block row; item 1's N; item 2's N; item 3's second row; QE-6's two T rows and their label; the three pointer rows; FOOT's sentences before "Detail".
+#
+# NOTES FOR THE CEO (before rendering)
+# - NR-1: POINTER, not quoted. Your update asked for a full quote if space allows. It does not, for two reasons:
+#   (a) Height. NR-1 is about 256 characters. Quoted like QE-6, that is a label plus four T rows, about +28 mm (about 105 px) on a page budgeted at about 120 px spare.
+#       The page would also need cuts (1) to (3) and more, and the top block cannot hold it within 12 lines.
+#   (b) Wording. The verbatim text prints `stop_required`, a config key (config/risk-limits.yaml :24), with backticks. The Owner's 27 Nov rules 1 and 4 bar both.
+#       Replacing the key with a plain name would reword a CRO condition, which 排版師 may not do (L-009).
+#   If you still want the quote, ask the CRO for an Owner-text version of the key, or approve "the firm's exit-level rule" for it. Drop-in rows for block 3, after the cash G (Owner -> you only):
+#     S  The CRO's rule on your Nvidia decision, in full:
+#     T  If you keep the share and decline 老詹's 108.00 level in writing,
+#     T  that is a second Owner-accepted breach of [CRO-approved name], and the firm tells you
+#     T  of any NVDA weekly close below 108.00 on the day it sees it,
+#     T  with nothing sold unless you decide.
+#   With these rows, the top-block pointer becomes "The CRO's rule for this decision is quoted in full below." Also apply cuts (1) to (3).
+# - CEO29 :104's watch-item wording ("reported to you on the day the firm sees it, and nothing is sold unless you decide") reads as a summary of NR-1, so it is NOT used on this page.
+# - "No deadline" for the arrival date: TERMS :77 lists it as an open question with no date, and CRO29 :19 has the firm ask again at its 22 Jan 2027 read-only check.
+# - Chip bill: the N says "becomes law on 1 or 2 Jan; reports differ" (GEO :7; NEWS :6). Trump's "will not sign it" and the 24 Dec reversal (CEO29 :26) are left off, to keep one idea per line.
+#   The page never says "signed". No QQQ weights are printed (GEO :16, not fetched).
+# - Cuba: attributed as "CNBC reports ...: a search extract only" (CEO29 :31; NEWS :8). Hormuz: "Iran's Revolutionary Guard says", then "Not confirmed by ..." (CEO29 :37; GEO :11). Neither is shown as settled.
+# - 31 Dec US hours come from search extracts of the exchanges' pages, which were not fetched (CEO29 :95). The FOOT carries that. To flag it on the line itself, add ", per search results" (it may wrap).
+# - Left off this page (rows or reading time; none is a CRO condition the Owner must act on today), all in CEO29:
+#   Trump's non-signature (:26); Mon's QQQ close of 678.67, -0.32% (:29); "market sentiment" for Cuba (:33); CENTCOM's 13 Dec rejection (:37); the Treasury Secretary (:38); Iran talks via Pakistan and Qatar (:39);
+#   the unconfirmed transit figure (:40, never printed); the minutes in item 4 (in block 4 instead, as on 25 Dec); the voucher timing, the 60-day limit and Webull's right to end the offer (:50, :52, :54; "not guaranteed" carries the last);
+#   the CRO's neutral reasoning (:55-58); NVDA's 141.85 close (:69); the Webull read-only balances (:77); drift (:78); the 8.8% drawdown (:82); Case-Shiller, the 7-year sale, Chicago PMI, jobless claims and the bond close (:88-96);
+#   no results before 14 Jan (:99); the 22 Jan 2027 read-only check (:104); the 31 Mar 2027 review (:110). Each costs one G row, about 5 mm.
+# - MACRO §4's longer-dated bond figure is not an input (MACRO :27). It is not on this page or in these notes.
+# - The FOOT's detail file is the English CEO29.
+#
+# NOTES FOR Ai 管理層 (CRO mapping)
+# - QE-6 (CRO23 :42) -> QUOTED IN FULL, block 3, the two T rows. Identical to the audited 25 Dec rows (Owner -> you only). The G above it (15.0%, SNAP :31) is a measurement.
+# - NR-1 (CRO29 :26) -> POINTER, top block G: "The CRO's rule for this decision: part 5 of its 29 Dec ruling, in full there." The S row above it states the Owner's decision
+#   (DEC :11; CEO29 :21, :65: keep, decline the 108.00 exit). It says nothing about what the firm does at 108.00, so no NR-1 clause is printed or paraphrased.
+#   "Part 5" = CRO29 :24 "5. Conditions", followed by the NR block at :26-28.
+# - NR-2 (CRO29 :27) -> POINTER, block 2 item 5's "For you" G: "the CRO's rule on buys that use a voucher: part 5 of its 29 Dec ruling". It names the topic only, with no clause.
+# - NR-3 (CRO29 :28) -> POINTER, block 3's last G ("QQQ and cash ... 29 Dec ruling, part 5"). CRO29 :24: "NR-3 extends QE-3 to Webull cash", so it is a cash rule, and the pointer names cash visibly (25 Dec audit F-1).
+# - QE-1 to QE-5 and QE-7 (CRO23 :37-41, :43) -> POINTER, the same G ("23 Dec ruling, part 3"). QE-4 also has the status line "Cash is 18.6%, above the CRO's 10% floor."
+#   This is the 25 Dec F-1 text, from SNAP :32. No breach or withdrawal wording.
+# - CRO23 §4 (:50, how a sale must be done) -> not printed. The share is kept, and §4 applies only to a later sale (CRO29 :7). The FOOT's "Detail" covers it.
+# - Not CRO conditions: "not guaranteed" (TERMS :49; CEO29 :57) and "a sale cancels the rest" (TERMS :36-38; CEO29 :53) are Webull's terms. The AMBER's 81% is SNAP :9.
+#
+# NUMBER SOURCES (CEO29 first, then its cited source)
+# - No market action needed; Owner decision, keep and decline the 108.00 exit: CEO29 :21, :65; DEC :3, :11. Arrival date, 我的獎勵 path: CEO29 :104; TERMS :26, :77; DEC :45.
+# - Futu list, "No account number": CEO29 :105.
+# - QQQ about 81% / 81.4%, US$5,069; total about US$6,231; cash about US$1,160, 18.6%, not verified: CEO29 :73-75; SNAP :9, :11, :12 (81.35%, 5,068.99, 6,231.00, 1,160.01, 18.62%).
+# - QQQ US$199 (3.8%) below cost: CEO29 :74; SNAP :14 (-199.41, -3.79%). 15.0% fall to 576.61: CEO29 :80; SNAP :31 (15.04%); CRO23 :42. Cash above the 10% floor: CEO29 :81; SNAP :32.
+#   No CRO escalation (banner "no new risk alert"): CEO29 :83; SNAP :38. Prices are 28 Dec closes: PX :1-2.
+# - Chip bill, law on 1 or 2 Jan, reports differ: CEO29 :27; GEO :7; NEWS :6. China, countermeasures, none named: CEO29 :28; GEO :8; NEWS :7. QQQ holds the large US AI chip makers: CEO29 :29; GEO :16.
+# - Cuba strike 28 Dec, CNBC, search extract; oil spiked then settled lower: CEO29 :31-32; NEWS :8.
+# - Five more tankers, the Revolutionary Guard's claim, not confirmed by UKMTO or CENTCOM: CEO29 :37; GEO :11 (two on 28 Dec, three on 29 Dec; NEWS :9 has the 29 Dec three). Oil -> inflation -> rates -> QQQ: CEO29 :41.
+# - 2-year sale 28 Dec, 4.864%, highest since May 2024: CEO29 :44; MACRO :19 (search extract). Peterson's view, not a forecast: CEO29 :46; MACRO :24.
+# - Vouchers up to HK$500, not guaranteed, a sale cancels the rest: CEO29 :50, :53, :57; TERMS :34, :36-38, :49.
+# - Minutes Thu 31 Dec 03:00 Hong Kong = Wed 30 Dec 14:00 ET: CEO29 :92; MACRO :13. US full session 09:30-16:00 ET = 22:30 Thu to 05:00 Fri Hong Kong: CEO29 :95; MACRO :14; NEWS :19.
+#   Hong Kong half day 31 Dec; US and Hong Kong closed 1 Jan: CEO29 :97-98; MACRO :15 (US). Times: December is EST (UTC-5) and Hong Kong is UTC+8, so Hong Kong = New York + 13 hours.
+# - FOOT: AI cannot predict prices; search extracts because official sites were blocked; prices from Webull; not advice; the Owner places every order: CEO29 :19, :112; NEWS :3; MACRO :5; GEO :3.
+# - Minutes (10, 2): 排版師 estimates.
+B1	Anything to do today? | Daily briefing, Tue 29 Dec 2026
+LEAD	No market action is needed. Two requests, no rush:
+N	Send your Futu details by chat — no deadline (about 10 min)
+G	Cash per currency, settled or not; any debit or margin interest; QQQ buy date. No account number.
+N	Send the date your Nvidia share arrived — no deadline (about 2 min)
+G	Webull shows it under 菜單 → 快捷入口 → 我的獎勵.
+S	Recorded: you keep the Nvidia reward share and decline the 108.00 exit.
+G	The CRO's rule for this decision: part 5 of its 29 Dec ruling, in full there.
+AMBER	Your biggest exposure: QQQ is about 81% of your total liquid assets, on your estimates.
+
+B2	What matters today? | From news searches; official sites were blocked
+N	The chip-export bill becomes law on 1 or 2 Jan; reports differ.
+G	China says it will take countermeasures, but has named none.
+G	For you: QQQ holds the large US AI chip makers.
+N	CNBC reports a US strike on Cuba on 28 Dec: a search extract only.
+G	For you: oil spiked after the strike, then steadied.
+N	Hormuz: Iran's Revolutionary Guard says five more tankers hit mines.
+G	No confirmation found from UK Maritime Trade Operations or US Central Command.
+G	For you: higher oil means inflation, then higher rates, which pressure QQQ.
+N	US 2-year bond sale, 28 Dec: rate 4.864%, highest since May 2024.
+G	For you: Peterson's view, not a forecast: rates are QQQ's main pressure.
+N	Webull vouchers: up to HK$500, not guaranteed; a sale cancels the rest.
+G	Holding fewer than 0.01415 Nvidia shares on any day also cancels the rest.
+G	For you: the CRO's rule on buys that use a voucher: part 5 of its 29 Dec ruling.
+
+B2	How is your money? | Webull prices, 28 Dec closes; no new risk alert
+TILE	Total liquid assets | about US$6,231
+TILE	QQQ, about US$5,069 | 81.4%
+TILE	Cash, about US$1,160, not checked | 18.6%
+G	QQQ is US$199, or 3.8%, below what you paid.
+G	QQQ would have to fall 15.0% to reach the CRO's watch level, 576.61.
+T	The CRO's rule, in full: if QQQ closes at or below 576.61,
+T	the firm tells you the same day it sees it; you decide; nothing is sold automatically.
+G	Cash is 18.6%, above the CRO's 10% floor.
+G	All the CRO's rules on QQQ and cash: 23 Dec ruling, part 3, and 29 Dec ruling, part 5.
+
+B2	What is coming up? | Hong Kong time first. Key date: the minutes
+S	Thu 31 Dec, 3 am: US central bank minutes (Wed 30 Dec, 2 pm New York).
+G	Thu 31 Dec: US stocks trade a full day, 10:30 pm to 5 am Fri. Hong Kong: half day.
+G	Fri 1 Jan: US and Hong Kong closed.
+
+FOOT	Tue 29 Dec 2026. The AI cannot predict prices. Official sites were blocked, so news and economic items are extracts from search results; prices are from Webull. Research, not investment advice. You place every order; the AI places none. Detail: the CEO's 29 Dec briefing.
