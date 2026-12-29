@@ -51,3 +51,5 @@
 - 2026-12-29 — Created by 腦大裝草 on the CEO's assignment. No other file was edited.
 
 *Limits: the AI cannot predict markets (`knowledge/ai-limitations.md` :5) and does not know the Owner's full finances (:19). Not financial advice. No agent places orders.*
+
+- **2026-12-29 (CEO):** John's ruling is filed: `reports/risk/2026-12-29-qqq-savings-core-cro.md`. Under the limits as written: no. As a separate long-term core: yes with conditions, LC-1 to LC-8 (§2, in full there), only if the Owner accepts the three things in §3. **The Owner has not decided.** The CEO suggests deciding at the 31 Mar 2027 review. Report: `reports/portfolio/2026-12-29-long-term-plan.md`.
