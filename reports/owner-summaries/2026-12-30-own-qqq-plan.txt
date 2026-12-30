@@ -1,0 +1,52 @@
+# 翻譯官, 2026-12-30. Cantonese of reports/owner-summaries/2026-12-30-own-qqq-plan-en.txt. Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
+# Same rows in the same order as the English. This file's line = the English line - 27 (B1: en :38 -> :11; LC rows: en :71-73 -> :44-46; FOOT: en :78 -> :51).
+# Layout notes, CUT ORDER, number sources and the CRO map are in the English file's comments (:1-37). Not rendered: 翻譯官 has no shell. ASCII , : ; ? ( ) with full-width 。「」, as on the 29 Dec pages.
+# LC-1, LC-2, LC-5: copied unchanged from reports/owner-summaries/2026-12-29-long-term-plan-conditions.txt :13, :14, :17 (CRO 原文翻譯, reports/risk/2026-12-29-qqq-savings-core-cro.md :14, :15, :18). Do not edit.
+# BOX label: "advice" = 意見, not 建議, so it cannot read as John advising a buy. 冇約束力 = "does not bind".
+# "buying power" and "cross-currency purchasing power" (:23, :24) are described in plain words, with no quote marks: the firm has not seen the app's Chinese labels.
+# 如果買 (:13) keeps "Pay with new savings" from reading as "buy now". 好可能 = "probably" (:19, :48). 賣出持倉 (:27): "or sell" means a holding, not a currency. 警戒價位 (:30) is never a sell price.
+# OPTIONAL ROW, only as the English comment allows (last in the "seven steps" block):
+#   G	唔好郁 Webull 送嘅 Nvidia 碎股。唔好只係為咗用現金券而買入。
+#
+# AUDIT FIXES (CEO, 30 Dec): F-1 to F-7 of reports/committee/2026-12-30-own-qqq-plan-audit.md applied word for word; line numbers in the comments above are from before them.
+B1	你自己嘅 QQQ 計劃 | 2026年12月30日。唔係建議你買入。
+LEAD	QQQ 係由你自己買。本公司會記錄為超出上限,亦唔會準備任何單。
+S	如果買,就用新儲蓄,唔好用 Futu 嘅現金(大約 US$1,000)。
+G	現金低過你投資嘅10%,就違反本公司規則。用嗰筆錢買,可能即刻咁樣。
+
+B2	應該用邊個戶口? | 用借唔到錢嘅戶口
+S	最安全:另一間券商嘅現金戶口。開之前,先確認佢冇孖展。
+T	你現有嘅兩個戶口之中:用 Webull,唔好用 Futu。
+G	Webull 嘅孖展(借錢)好可能關唔到:呢點嚟自 Webull 嘅說明頁,只係透過搜尋睇過。
+
+B2	每次買入要點做? | 七個步驟,次次都要做
+N	自己手動將港元兌換做美元。等到美元顯示已交收為止。
+N	App 問你用唔用其他貨幣餘額去買(字眼可能唔同),答唔用;用咗可能會欠款。
+N	唔好理 App 話你可以買到幾多。嗰個數包括借嚟嘅錢。
+N	每次只落一張限價單。扣除全部成本後,最少要剩 US$10 已交收美元。
+N	第二朝查每種貨幣嘅餘額,交收之後再查一次。
+N	如果有貨幣低過零,當日就要清:存入儲蓄(唔好用生活費)再兌換。
+G	做唔到,就賣啱啱夠嘅股數。任何欠款都違反本公司規則。未清之前,乜都唔好買。
+N	傳畀我:日期、券商名、股數、價格、費用,同嗰個戶口剩返幾多現金。
+G	永遠唔好傳戶口號碼。我會覆你新嘅警戒價位:今日係580.90,唔係賣出價位。
+
+B2	點樣分配儲蓄,風險低啲? | 呢個唔係建議你買入
+T	首先:儲現金到你投資嘅30%,每月儲 HK$2,000 大約要5個月。
+T	之後每個月:最多70%放入 QQQ,最少30%留做現金。
+G	每月儲 HK$2,000,12個月之後嘅虧損,佔你全部投資嘅比例:
+C	QQQ 跌34%:全部放入 QQQ 會蝕30.3%,先儲現金會蝕23.5%。
+C	2000–02年重演:全部放入 QQQ 會蝕72.2%,先儲現金會蝕56.0%。
+G	全部放入 QQQ:現金大約喺第16個月低過10%。假設買到唔夠一股嘅碎股、價格不變;唔係預測。
+
+B2	如果你全部投資跌20%或40%,點算? | 由最高位計,唔計新儲蓄
+T	先暫停買入,直到確認生活費嗰筆錢仲喺度。永遠唔好借錢。
+T	如果買,唔好多過平時嘅金額。唔會自動賣出任何嘢,由你決定。
+BOX	你自己買嗰陣,John 嘅意見,逐字翻譯。呢三項對你自己嘅買入冇約束力。
+G	LC-1 生活費行先。第一次買入之前,你要以書面確認:12個月生活費已經以現金預留,放喺兩個交易戶口以外。如果動用咗呢筆錢,就停止買入,直到補足為止。
+G	LC-2 跟住係現金。新儲蓄要留做現金、一年期或以下嘅美國國庫券,或者政府貨幣市場基金,直到呢啲資產佔整個投資組合(所有投資戶口加埋,唔計生活費)嘅30%。任何 QQQ 買入,都唔可以令呢啲資產低過30%。
+G	LC-5 唔准借錢。買入只可以用已交收嘅美元,喺冇孖展嘅戶口進行:關咗孖展嘅 Webull,或者新開嘅現金戶口,永遠唔可以用 Futu。每一次核心持倉嘅買入,L-1 至 L-5 都完整適用。要等到只讀查核顯示任何戶口都冇欠款,先可以第一次買入。
+ENDBOX
+G	關於 LC-5:除非 Webull 書面確認可以關孖展,否則你兩個戶口都唔符合。
+G	全文:LC-3(金額)、LC-6(大跌)喺12月29日嘅條件頁;L-1 至 L-5 喺 John 12月16日裁決 F 部分。
+
+FOOT	2026年12月30日(星期三)。研究,唔係投資建議。市場係冇辦法可靠預測嘅。每一張單都由你自己落,AI 一張都唔會落。

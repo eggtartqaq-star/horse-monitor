@@ -120,6 +120,7 @@ None. This is a hold, so there is no ticket. Original purchase: at Futu, date un
 
 - 2026-12-23 — Created by 腦大裝草 on the CEO's assignment. QE-1 to QE-7 were copied from CRO :37-43. No other file was edited.
 - 2026-12-29 (CEO) — **QE-6's level is now 580.90, not 576.61** (537.47 if the peak is the cost). The Owner stated Futu cash of about US$1,000 and no debt, and CRO §5 recomputes the level when cash changes. Any app alert at 576.61 should move to 580.90. CRO update of 29 Dec: CRO :47, in full there. The Owner's statement is not broker-verified; L-2 pulls and L-5 statements are still owed.
+- 2026-12-30 (腦大裝草) — The Owner will buy more QQQ alone, outside the firm; the firm records the buys and prepares no order. This record's 7.469 shares and QE-1 to QE-7 are unchanged. See `memory/decisions/2026-12-30-owner-buys-qqq-directly.md`.
 
 ## Close-out (left blank for `/post-mortem`)
 

@@ -505,3 +505,25 @@ Pages: `reports/owner-summaries/2026-12-29-long-term-plan.txt` and `reports/owne
 | US person (tax) | 「美國人士」(稅務定義) | "not a US person" = 唔係「美國人士」(稅務定義) |
 | tax adviser | 稅務顧問 | |
 | "not financial or tax advice" | 唔係財務或稅務建議 | the plain "not financial advice" stays 唔係投資建議 |
+
+## Added 2026-12-30 (own QQQ plan)
+
+Page: `reports/owner-summaries/2026-12-30-own-qqq-plan.txt`.
+
+| English | Cantonese | Note |
+|---|---|---|
+| "Not advice to buy" | 唔係建議你買入 | keep it wherever the English has it |
+| advice (the CRO's, on the Owner's own buys) | 意見 | not 建議: 「John 嘅建議」 on a buying page can read as John advising a buy |
+| "does not bind your own buys" | 對你自己嘅買入冇約束力 | |
+| probably | 好可能 | not certain; never 一定 |
+| buying power (Webull app label) | App 話你可以買到幾多 | a plain description, no quote marks. The app's Chinese label has not been seen; replace this once the Owner's screen shows it |
+| cross-currency purchasing power (Webull app label) | 用其他貨幣餘額去買 | as above; add (字眼可能唔同) |
+| change HKD to USD by hand | 自己手動將港元兌換做美元 | |
+| "shows as settled" | 顯示已交收 | |
+| "below zero" (a currency) | 低過零 | "clear it that day" = 當日就要清 |
+| add money and convert it, or sell | 存錢再兌換,或者賣出持倉 | 持倉 is named so "sell" cannot read as selling a currency |
+| help pages (a broker's) | 說明頁 | "read through search only" = 只係透過搜尋睇過 |
+| cash minimum (CRO) | 下限 | as "floor" (25 Dec) |
+| all into QQQ / cash first (ways to split savings) | 全部放入 QQQ / 先儲現金 | |
+| the usual amount | 平時嘅金額 | |
+| conditions sheet | 條件頁 | the 29 Dec sheet with LC-1 to LC-8 |

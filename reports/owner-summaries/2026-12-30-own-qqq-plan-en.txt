@@ -1,0 +1,79 @@
+# Layout (English): "Your own QQQ plan", a guide for the Owner's own QQQ buys, Wed 30 Dec 2026. One A4 page. 排版師, 2026-12-30.
+# Renderer: scripts/owner_pdf_generic.py. Lines starting with # are never printed.
+# Sources: OD = reports/risk/2026-12-30-owner-direct-qqq-cro.md; WB = reports/portfolio/2026-12-30-webull-hk-account-facts.md;
+#   SUMS = reports/portfolio/models/2026-12-30-owner-buys-qqq/own_buys.json; CRO = reports/risk/2026-12-29-qqq-savings-core-cro.md.
+#
+# HEIGHT (not rendered: 排版師 has no shell). 35 rows; the three LC rows print as about 9 lines in the box.
+#   Model: about 289 mm of 297, so about 8 mm (29 px) spare. One wrap (5 to 6 mm) fits; two do not.
+#   Most likely to wrap: step 4; the last two G rows; "All into QQQ: cash under 10% ...".
+#   CUT ORDER if it overflows (stop as soon as it fits; none touches an LC row, a buying step or a loss figure):
+#   (1) Delete "What you lose after 12 months ..." and start the first C row with it (about 5 mm):  After 12 months, if QQQ falls 34%: all into QQQ loses 30.3%, cash first 23.5%.
+#   (2) Join the two T rows on splitting savings (about 6.5 mm):  First cash to 30% (about 5 months at HK$2,000), then at most 70% to QQQ.
+#   (3) Last resort: MOVE the red box out (about 53 mm) and point to the 29 Dec conditions sheet, which already prints LC-1, LC-2 and LC-5 in full, in the same wording. Never shorten a condition.
+#   NEVER CUT: the first two blocks, the seven steps, "Never an account number", "not a sell price", the two C rows, the LC-5 note, the last pointer row.
+#   OPTIONAL ROW, only if the render shows at least 45 px spare. Put it last in the "How do you make each buy?" block:
+#     G  Leave the Nvidia reward share alone. Do not buy just to use a voucher.
+#
+# READING TIME (estimate): about 430 words outside the footer, about 2.5 minutes. Top block: 8 rows (first two banners), about 25 seconds.
+#
+# CRO LINES (for Ai 管理層)
+# - LC-1, LC-2, LC-5 (CRO :14, :15, :18, wording in force on 30 Dec) -> QUOTED IN FULL, one row each, only "> " and ** removed. Do not edit these rows.
+# - "It does not bind your own buys": OD :30 ("advice; not binding on the Owner"); CRO :48 for why these three are the ones shown.
+# - LC-3 and LC-6 -> POINTER, the 29 Dec conditions sheet (its wording matches CRO :16 and :19). L-1 to L-5 -> POINTER, reports/risk/2026-12-16-owner-portfolio-cro.md part F (:125-129).
+# - OD-1 to OD-4 bind the firm, so they are not printed. The page names no number of shares, no price and no date for a buy (OD-4, OD :10).
+#   For that reason the top block says "Buying with that cash can take you below ...", not "one share ...". OD :28: only about US$393 of it can be used.
+# - The seven steps: OD :34-37 (1 to 6) and OD :7 (7). "It is borrowing": OD :35 (a currency below zero is a debt).
+#
+# NUMBER SOURCES
+# - US$1,000 at Futu; 10% minimum: OD :9, :28. US$10: OD :36. 580.90, a warning only: OD :8, :20.
+# - Webull margin: OD :32, :45; WB :7 (search extracts, not opened). Neither account meets LC-5: OD :45. Webull before Futu: OD :39.
+# - Cash first, about 5 months: CRO :11; SUMS others/cash_first_70_30, month 5 = 31.06% cash. "At most 70%": OD :46.
+# - 30.3%, 72.2%, 23.5%, 56.0%: SUMS table_12m (0.3027, 0.7219, 0.235, 0.5605; 56.0 is John's rounding, decision record :73). HK$2,000 a month, flat price, part-shares.
+# - Month 16: OD :27; SUMS. It is month 24 in whole shares, 31 at HK$1,000 and 11 at HK$3,000 (OD :27); these three are not printed.
+# - After a big fall: the CEO's instruction, 30 Dec. 20% and 40%, the whole book: CRO :19.
+#
+# CEO, 30 Dec, after the first render (39 px spare): step 6 now says how to clear a balance (L-4, reports/risk/2026-12-16-owner-portfolio-cro.md :128: "deposit and convert, or sell").
+# NOTES FOR 翻譯官: keep tags, tabs and "|". Reuse the 29 Dec conditions sheet's Cantonese for LC-1, LC-2 and LC-5 unchanged. "warning price" = 警戒價位, as on the 29 Dec sheet.
+#   "buying power" and "cross-currency purchasing power" are on-screen labels: use the words the Webull app shows in Chinese, if known. Never split an N row.
+# AUDIT FIXES (CEO, 30 Dec): F-1 to F-7 of reports/committee/2026-12-30-own-qqq-plan-audit.md applied word for word; line numbers in the comments above are from before them.
+B1	Your own QQQ plan | 30 Dec 2026. Not advice to buy.
+LEAD	You buy QQQ yourself. We record it as over our limits and prepare no order.
+S	If you buy, pay with new savings, not the cash at Futu (about US$1,000).
+G	Cash under 10% of your investments breaks the firm's rules. Using that cash can do so at once.
+
+B2	Which account should you use? | One that cannot borrow
+S	Safest: a cash account at another broker. Confirm first that it has no margin.
+T	Of the two accounts you have: Webull, not Futu.
+G	Webull's margin (borrowing) probably cannot be turned off: its help pages, read through search only.
+
+B2	How do you make each buy? | Seven steps, every time
+N	Change HKD to USD by hand. Wait until the USD shows as settled.
+N	Say no to "cross-currency purchasing power" if asked. It can leave a debt.
+N	Ignore "buying power". It includes borrowed money.
+N	One limit order at a time. After its full cost, keep at least US$10 settled.
+N	Check every currency the next morning, and again after settlement.
+N	Below zero? That day, add savings, not living-cost money, and convert.
+G	Cannot? Sell just enough. Any debt breaks the firm's rules. Buy nothing until it is cleared.
+N	Send me the date, broker's name, shares, price, fees, and cash left there.
+G	Never an account number. I send back the new warning price: 580.90 today, and not a sell price.
+
+B2	What is the lower-risk way to split savings? | This is not advice to buy
+T	First: cash to 30% of your investments, about 5 months at HK$2,000 a month.
+T	Then, each month: at most 70% to QQQ, and at least 30% to cash.
+G	What you lose after 12 months of saving HK$2,000 a month, as a share of all your investments:
+C	QQQ falls 34%: all into QQQ loses 30.3%, cash first loses 23.5%.
+C	2000–02 repeats: all into QQQ loses 72.2%, cash first loses 56.0%.
+G	All into QQQ: cash under 10% in about month 16. Assumes part-shares and a flat price; not a forecast.
+
+B2	What if all your investments fall 20% or 40%? | From the peak, new savings left out
+T	Pause buying until your living-cost money is checked. Never borrow.
+T	If you buy, no more than usual. Nothing is sold automatically; you decide.
+BOX	John's advice when you buy alone, word for word. These three do not bind your own buys.
+G	LC-1 Living money first. Before the first buy, the Owner confirms in writing that 12 months of living costs are set aside in cash, outside both trading accounts. If that money is used, buying stops until it is refilled.
+G	LC-2 Cash next. New savings stay in cash, US Treasury bills of one year or less, or a government money fund until these are 30% of the whole book (all investment accounts together, living money not counted). No QQQ buy may take them below 30%.
+G	LC-5 No borrowing. Buys use only settled US dollars, in an account with no margin: Webull with margin turned off, or a new cash account, never Futu. L-1 to L-5 apply in full to every core buy. The first buy waits until read-only checks show no debt in any account.
+ENDBOX
+G	On LC-5: unless Webull confirms in writing that margin can be off, neither of your accounts meets it.
+G	In full: LC-3 (amounts), LC-6 (big falls), 29 Dec conditions sheet; L-1 to L-5, 16 Dec ruling, part F.
+
+FOOT	Wed 30 Dec 2026. Research, not financial advice. Markets cannot be reliably predicted. You place every order; the AI places none.

@@ -37,6 +37,10 @@ rebalance_cadence: quarterly
 #   wants to keep buying QQQ from savings; can save HK$1,000 to 3,000 a month after living expenses (example used: HK$2,000).
 #   NOT YET ALLOWED: QE-2, QE-3 and NR-3 stand until John rules and the Owner decides. No target or limit changed.
 #   Record: memory/decisions/2026-12-29-owner-long-term-plan.md.
+# 30 Dec (Owner): will buy more QQQ alone, OUTSIDE the firm. The firm records each buy and prepares no ticket (QE-2 stands); no target
+#   or limit changed. 12 months of living costs: cash in a bank, apart from Futu and Webull (Owner's statement). Margin at Webull:
+#   probably cannot be turned off (Webull help pages, search extracts; reports/portfolio/2026-12-30-webull-hk-account-facts.md). Add shares below only when the Owner reports a buy (date, shares, price, cash left).
+#   Record: memory/decisions/2026-12-30-owner-buys-qqq-directly.md. CRO: reports/risk/2026-12-30-owner-direct-qqq-cro.md.
 holdings:
   - ticker: QQQ                 # at Futu
     sleeve: etf
